@@ -1,4 +1,4 @@
-const CACHE_NAME = "trip-pwa-a6dde897";
+const CACHE_NAME = "trip-pwa-4973cfb7";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
