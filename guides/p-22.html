@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#164E63">
 <link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
-<title>01-30 09:00:00 约潮博初一票 ＋ 02-01–04 开漫游与盯英歌排期 · 抢票图文指南</title>
+<title>潮博小程序 · 初一免费票 · 图文视频指南</title>
 <style>
 :root{
   --bg:#F6F4EF;
@@ -37,43 +37,69 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--ink);font-family:var(--font-sans)}
-.sg-wrap{max-width:860px;margin:0 auto;padding:16px 16px 36px;display:flex;flex-direction:column;gap:14px}
-.sg-top-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.sg-wrap{max-width:960px;margin:0 auto;padding:14px 16px 32px;display:flex;flex-direction:column;gap:12px}
+.sg-top-bar{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
 .sg-top-badges{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.sg-kicker{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--brand);color:var(--inv);font-size:12px;font-weight:700}
-.sg-idx{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--sub);font-family:var(--font-mono);font-size:12px;font-weight:700}
+.sg-top-actions{display:flex;align-items:center;gap:6px}
+.sg-kicker{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:12px;font-weight:700}
 .sg-cd{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--sand-tint);border:1px solid var(--sand);color:var(--sand);font-family:var(--font-mono);font-size:12px;font-weight:700}
-.sg-home-link{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);font-size:12.5px;font-weight:700;text-decoration:none}
+.sg-home-link{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
 .sg-home-link:hover{background:var(--brand);color:var(--inv)}
-.sg-title{margin:0;font-size:22px;line-height:1.35;font-weight:800;color:var(--ink)}
-.sg-meta-box{background:var(--sand-tint);border:1px solid var(--line);border-radius:12px;padding:10px 13px;font-size:13.5px;line-height:1.55;color:var(--ink)}
-.sg-meta-box strong{color:var(--sand);display:block;margin-bottom:2px;font-family:var(--font-mono);font-size:13px}
-.sg-eli5{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:11px 14px;font-size:14.5px;line-height:1.6;color:var(--ink)}
+.sg-title{margin:0;font-size:24px;line-height:1.25;font-weight:800;color:var(--ink);letter-spacing:-0.01em}
+.sg-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sg-fact-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.sg-fact-card.is-warn{background:var(--err-tint);border-color:var(--err)}
+.sg-fact-k{font-size:11px;font-weight:700;color:var(--sub)}
+.sg-fact-v{font-family:var(--font-mono);font-size:16px;line-height:1.2;font-weight:800;color:var(--ink);word-break:break-word}
+.sg-fact-card.is-warn .sg-fact-v{color:var(--err)}
+.sg-fact-s{font-size:11.5px;color:var(--muted);line-height:1.35}
+.sg-hero-grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:14px;align-items:start}
+.sg-stage-col,.sg-guide-col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.sg-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.sg-panel-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.sg-h2{margin:0;font-size:15px;font-weight:800;color:var(--brand)}
+.sg-step-hint{font-size:11.5px;color:var(--muted)}
+.sg-steps-list{display:flex;flex-direction:column;gap:8px}
+.sg-step-card{border:1px solid var(--line);border-radius:11px;background:var(--bg);padding:10px 12px;display:flex;align-items:flex-start;gap:10px;cursor:pointer;transition:border-color 0.15s ease,background-color 0.15s ease}
+.sg-step-card.is-active{background:var(--brand-tint);border:1.5px solid var(--brand)}
+.sg-step-num{flex-shrink:0;min-width:26px;height:24px;padding:0 7px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.sg-step-main{flex:1;min-width:0}
+.sg-step-title{margin:0;font-size:14.5px;line-height:1.4;font-weight:700;color:var(--ink)}
+.sg-step-more{margin-top:4px}
+.sg-step-more-sum{list-style:none;cursor:pointer;display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;color:var(--brand)}
+.sg-step-more-sum::-webkit-details-marker{display:none}
+.sg-step-more-body{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line-s)}
+.sg-step-body{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
+.sg-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.sg-tag{display:inline-flex;align-items:center;padding:2px 7px;border-radius:6px;background:var(--subtle);color:var(--sub);font-family:var(--font-mono);font-size:11.5px;font-weight:600}
+.sg-avoid-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sg-avoid-pill{border-radius:11px;padding:9px 11px;border:1px solid var(--line);font-size:12.5px;line-height:1.45;display:flex;flex-direction:column;gap:3px;min-width:0}
+.sg-avoid-pill.is-bad{background:var(--err-tint);border-color:var(--err)}
+.sg-avoid-pill.is-good{background:var(--ok-bg);border-color:var(--ok-ink)}
+.sg-avoid-pill b{font-size:12px}
+.sg-avoid-pill.is-bad b{color:var(--err)}
+.sg-avoid-pill.is-good b{color:var(--ok-ink)}
+.sg-bg-details{padding:10px 14px}
+.sg-bg-sum{list-style:none;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--sub)}
+.sg-bg-sum::-webkit-details-marker{display:none}
+.sg-bg-body{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.sg-meta-box{background:var(--sand-tint);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.5;color:var(--ink)}
+.sg-meta-box strong{color:var(--sand);display:block;margin-bottom:2px;font-family:var(--font-mono);font-size:12px}
+.sg-eli5{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55;color:var(--ink)}
 .sg-eli5 strong{color:var(--brand)}
-.sg-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:11px}
-.sg-h2{margin:0;font-size:15px;font-weight:700;color:var(--brand)}
+.sg-avoid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sg-avoid-card{border-radius:10px;padding:9px 11px;border:1px solid var(--line);font-size:12.5px;line-height:1.5}
+.sg-avoid-card.is-bad{background:var(--err-tint);border-color:var(--err)}
+.sg-avoid-card.is-good{background:var(--ok-bg);border-color:var(--ok-ink)}
+.sg-avoid-label{font-size:12px;font-weight:700;margin-bottom:3px}
+.sg-avoid-card.is-bad .sg-avoid-label{color:var(--err)}
+.sg-avoid-card.is-good .sg-avoid-label{color:var(--ok-ink)}
 .sg-pills{display:flex;flex-wrap:wrap;gap:6px}
-.sg-step-pill{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.sg-step-pill{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
 .sg-step-pill.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
 .sg-svg-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--gv-canvas)}
 .sg-svg-frame svg{display:block;width:100%;height:auto}
 .sg-svg-frame[hidden]{display:none}
-.sg-steps-list{display:flex;flex-direction:column;gap:9px}
-.sg-step-card{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px 14px;cursor:pointer;transition:border-color 0.15s ease,background-color 0.15s ease}
-.sg-step-card.is-active{background:var(--brand-tint);border:1.5px solid var(--brand)}
-.sg-step-head{display:flex;align-items:center;gap:8px;margin-bottom:5px}
-.sg-step-num{min-width:26px;height:24px;padding:0 7px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
-.sg-step-title{margin:0;font-size:15.5px;font-weight:700;color:var(--ink)}
-.sg-step-body{margin:0;font-size:14px;line-height:1.62;color:var(--ink)}
-.sg-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
-.sg-tag{display:inline-flex;align-items:center;padding:2px 8px;border-radius:7px;background:var(--subtle);color:var(--sub);font-family:var(--font-mono);font-size:12px;font-weight:600}
-.sg-avoid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.sg-avoid-card{border-radius:12px;padding:11px 13px;border:1px solid var(--line);font-size:13.5px;line-height:1.55}
-.sg-avoid-card.is-bad{background:var(--err-tint);border-color:var(--err)}
-.sg-avoid-card.is-good{background:var(--ok-bg);border-color:var(--ok-ink)}
-.sg-avoid-label{font-size:12.5px;font-weight:700;margin-bottom:4px}
-.sg-avoid-card.is-bad .sg-avoid-label{color:var(--err)}
-.sg-avoid-card.is-good .sg-avoid-label{color:var(--ok-ink)}
 .sg-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
 .sg-nav-link,.sg-nav-primary{display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;border-radius:10px;font-size:13px;font-weight:700;text-decoration:none}
 .sg-nav-link{background:var(--card);border:1px solid var(--line);color:var(--ink)}
@@ -231,36 +257,44 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .ui-fb-banner{border:1.5px solid #9E2A2B;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;align-self:flex-start;background:#FFF7F7}
 .ui-fb-card{background:#FFFFFF;border:1px solid #DBD5C9;border-radius:10px;padding:9px 10px;font-size:11.5px;line-height:1.5;color:#182226}
 
-.wt-dir-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 13px}
-.wt-dir-sum{cursor:pointer;font-size:13px;font-weight:700;color:var(--brand)}
-.wt-dir-grid{display:flex;flex-direction:column;gap:8px;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)}
+.wt-dir-box{position:relative}
+.wt-dir-sum{list-style:none;cursor:pointer;display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:700}
+.wt-dir-sum::-webkit-details-marker{display:none}
+.wt-dir-box[open] .wt-dir-grid{position:static;margin-top:8px}
+.wt-dir-grid{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .wt-dir-row{display:flex;flex-direction:column;gap:5px}
 .wt-dir-grp{font-size:11.5px;font-weight:800;color:var(--sand)}
 .wt-dir-links{display:flex;flex-wrap:wrap;gap:6px}
 .wt-dir-pill{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink);font-size:11.5px;font-weight:700;text-decoration:none}
 .wt-dir-pill.is-cur{background:var(--brand);border-color:var(--brand);color:var(--inv)}
-.wt-pair-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--brand-tint);border:1px solid var(--brand);border-radius:11px;padding:8px 12px;font-size:12.5px;font-weight:700;color:var(--brand)}
-.wt-pair-link{display:inline-flex;align-items:center;padding:4px 9px;border-radius:8px;background:var(--card);border:1px solid var(--brand);color:var(--brand);text-decoration:none;font-size:12px;font-weight:700}
-.wt-lab-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
-.wt-disclaimer{margin:4px 0 0;font-size:12px;color:var(--sub);line-height:1.45}
-.wt-mode-bar{display:flex;flex-wrap:wrap;gap:6px}
-.wt-ctl-btn{border:1px solid var(--line-s);background:var(--bg);color:var(--ink);border-radius:9px;padding:6px 10px;font-size:12px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-pair-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub);padding-top:2px}
+.wt-pair-link{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);text-decoration:none;font-size:12px;font-weight:700}
+.wt-stage-tabs{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}
+.wt-seg-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:10px;
+  padding:8px 8px;font-size:12.5px;font-weight:800;cursor:pointer;font-family:var(--font-sans);text-align:center;
+}
+.wt-seg-btn.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
+.wt-seg-btn.is-warn{padding:8px 10px;color:var(--sand);border-color:var(--sand);background:var(--sand-tint)}
+.wt-seg-btn.is-warn.is-fallback-on{background:var(--err);border-color:var(--err);color:var(--inv)}
+.wt-pane{display:flex;flex-direction:column;gap:8px}
+.wt-pane[hidden]{display:none}
+.wt-sim-toolbar{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.wt-sim-actions{display:flex;gap:5px;flex-shrink:0}
+.wt-ctl-btn{border:1px solid var(--line-s);background:var(--bg);color:var(--ink);border-radius:9px;padding:5px 9px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
 .wt-ctl-btn.is-primary{background:var(--brand);border-color:var(--brand);color:var(--inv)}
-.wt-ctl-btn.is-active{background:var(--err-tint);border-color:var(--err);color:var(--err)}
-.wt-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.92fr);gap:14px;align-items:start}
-.wt-phone-col,.wt-video-col{display:flex;flex-direction:column;gap:8px;min-width:0}
-.wt-scene-pills,.wt-chap-list{display:flex;flex-wrap:wrap;gap:5px}
+.wt-scene-pills,.wt-chap-list{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}
 .wt-scene-pill,.wt-chap-btn{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:4px 9px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
 .wt-scene-pill.is-active,.wt-chap-btn.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
 .wt-phone-shell{
-  width:100%;max-width:348px;margin:0 auto;background:#1E2930;border-radius:26px;padding:9px;
-  box-shadow:0 10px 24px rgba(24,34,38,0.16);
+  width:100%;max-width:324px;margin:0 auto;background:#1E2930;border-radius:24px;padding:8px;
+  box-shadow:0 8px 20px rgba(24,34,38,0.14);
 }
-.wt-phone-notch{width:76px;height:12px;border-radius:999px;background:#0F172A;margin:0 auto 6px}
-.wt-phone-url{background:#EEF2F3;border-radius:7px;padding:4px 8px;margin-bottom:6px;font-family:var(--font-mono);font-size:10.5px;font-weight:700;color:var(--sub);text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wt-phone-notch{width:68px;height:10px;border-radius:999px;background:#0F172A;margin:0 auto 5px}
+.wt-phone-url{background:#EEF2F3;border-radius:6px;padding:3px 8px;margin-bottom:5px;font-family:var(--font-mono);font-size:10px;font-weight:700;color:var(--sub);text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .wt-phone-screen{
-  position:relative;background:var(--gv-canvas);border-radius:16px;padding:10px;min-height:390px;
-  display:flex;flex-direction:column;gap:7px;overflow:hidden;
+  position:relative;background:var(--gv-canvas);border-radius:15px;padding:9px;min-height:360px;
+  display:flex;flex-direction:column;gap:6px;overflow:hidden;
 }
 .sim-state{display:flex;flex-direction:column;gap:6px}
 .sim-state[hidden]{display:none}
@@ -276,22 +310,27 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-finger::after{content:"";position:absolute;inset:7px;border-radius:999px;background:#DB0011}
 .wt-finger.is-show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .wt-finger.is-tap{transform:translate(-50%,-50%) scale(0.75);box-shadow:0 0 0 12px rgba(219,0,17,0.2)}
-.wt-caption-bar{background:#182226;color:#FFFFFF;border-radius:11px;padding:9px 11px;display:flex;flex-direction:column;gap:3px;font-size:12px;line-height:1.45}
-.wt-caption-bar strong{font-size:13px}
-.wt-caption-bar span{color:#D1D5DB;font-size:11.5px}
-.wt-video-label{font-size:12.5px;color:var(--brand)}
+.wt-caption-bar{background:#182226;color:#FFFFFF;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;font-size:12px;line-height:1.4}
+.wt-caption-bar strong{font-size:12.5px}
+.wt-caption-bar span{color:#D1D5DB;font-size:11px}
 .wt-video-frame{width:100%;max-width:300px;margin:0 auto;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#182226}
 .wt-video-frame video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#182226}
-.wt-video-offline{background:var(--sand-tint);border:1px solid var(--sand);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.45;color:var(--sand);font-weight:700}
-@media (max-width:780px){
-  .wt-grid{grid-template-columns:1fr}
-  .wt-video-frame{max-width:320px}
-}
+.wt-video-offline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:var(--sand-tint);border:1px solid var(--sand);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--sand);font-weight:700}
+.wt-disclaimer{margin:0;text-align:center;font-size:11px;color:var(--muted)}
 
+.sg-top-bar .wt-dir-box{position:static}
+.sg-top-bar .wt-dir-box[open] .wt-dir-grid{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:30;margin-top:0;box-shadow:0 12px 28px rgba(24,34,38,0.16)}
+@media (max-width:879px){
+  .sg-hero-grid{grid-template-columns:minmax(0,1fr)}
+}
 @media (max-width:600px){
-  .sg-wrap{padding:12px 12px 28px}
-  .sg-title{font-size:19px}
-  .sg-avoid-grid{grid-template-columns:1fr}
+  .sg-wrap{padding:12px 12px 28px;gap:10px}
+  .sg-title{font-size:20px}
+  .sg-facts{gap:6px}
+  .sg-fact-card{padding:8px 8px}
+  .sg-fact-v{font-size:13.5px}
+  .sg-fact-s{font-size:10.5px}
+  .sg-avoid-strip,.sg-avoid-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -299,82 +338,96 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 <main class="sg-wrap">
   <div class="sg-top-bar">
     <div class="sg-top-badges">
-      <span class="sg-kicker">阶段六 · 潮博与漫游</span>
-      <span class="sg-idx">10 / 12</span>
+      <span class="sg-kicker">10 / 12</span>
       <span class="sg-cd" id="sg-countdown">计算倒计时...</span>
     </div>
-    <a class="sg-home-link" href="../index.html#guide=p-22">打开完整手帐 →</a>
-  </div>
-  <details class="wt-dir-box"><summary class="wt-dir-sum">全部 12 份手把手拟真教程＋视频目录（展开直达任意预约或抢票页）</summary><div class="wt-dir-grid"><div class="wt-dir-row"><span class="wt-dir-grp">香港双银行预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-5.html">汇丰香港 eTicketing（旺角 673 号）</a><a class="wt-dir-pill" href="./p-18.html">中银香港旺角 589 号预约（零点两窗）</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">微信小程序预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-24.html">汕头初二海上焰火预约（自选）</a><a class="wt-dir-pill is-cur" href="./p-22.html">潮博官方小程序抢票＋开漫游</a><a class="wt-dir-pill" href="./p-25.html">微信「美丽深圳」除夕灯光秀预约</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">跨境票与高铁值机</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-15.html">香港故宫（Cityline / 飞猪）抢票</a><a class="wt-dir-pill" href="./p-14.html">12306 · D1 深圳北→汕头 T6348</a><a class="wt-dir-pill" href="./p-16.html">12306 · D4 汕头→深圳北比价双抢</a><a class="wt-dir-pill" href="./p-17.html">12306 · 深港四轮跨境票（68 元）</a><a class="wt-dir-pill" href="./p-19.html">海航 HU7705 满 7 天复核</a><a class="wt-dir-pill" href="./p-20.html">12306 · 初七返京双节点决战</a><a class="wt-dir-pill" href="./p-6.html">海航 HU7705 值机抢连座</a></div></div></div></details>
-  
-  <h1 class="sg-title">01-30 09:00:00 约潮博初一票 ＋ 02-01–04 开漫游与盯英歌排期</h1>
-  <div class="sg-meta-box"><strong>2027-01-30 09:00:00 · 潮博小程序抢初一下午场</strong>提前填妥双人身份证与内地手机号（内馆 16:30:00 停进）</div>
-  <div class="sg-eli5"><strong>一句话看懂：</strong>01-30 早上在小程序把初一潮博免费门票约好；02-01 到 02-04 开通两张手机卡港澳台漫游、查好近郊英歌舞表（选方案 A 时）并整理行李。</div>
-  <section class="sg-panel wt-lab" id="wt-lab" data-brand="#07C160">
-  <div class="wt-lab-head">
-    <div>
-      <h2 class="sg-h2">高保真拟真手把手演练＋演示视频（微信小程序）</h2>
-      <p class="wt-disclaimer">拟真教学界面 · 仅作步骤演练（不含证件号与手机号；按钮文案以 2027 年官方开放页面为准）</p>
-    </div>
-    <div class="wt-mode-bar">
-      <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-autoplay">▶ 自动演示全流程</button>
-      <button type="button" class="wt-ctl-btn" id="wt-btn-fallback">演练：01-30 未放转 02-03 补放</button>
-      <button type="button" class="wt-ctl-btn" id="wt-btn-reset" hidden>↺ 回到第 1 步</button>
+    <div class="sg-top-actions">
+      <details class="wt-dir-box"><summary class="wt-dir-sum">12 教程目录 ▾</summary><div class="wt-dir-grid"><div class="wt-dir-row"><span class="wt-dir-grp">香港双银行预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-5.html">汇丰 · 旺角 673 号</a><a class="wt-dir-pill" href="./p-18.html">中银 · 旺角分行</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">微信小程序预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-24.html">初二海上焰火</a><a class="wt-dir-pill is-cur" href="./p-22.html">潮博免费票＋漫游</a><a class="wt-dir-pill" href="./p-25.html">美丽深圳灯光秀</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">跨境票与高铁值机</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-15.html">香港故宫门票</a><a class="wt-dir-pill" href="./p-14.html">D1 深汕 T6348</a><a class="wt-dir-pill" href="./p-16.html">D4 汕深比价抢</a><a class="wt-dir-pill" href="./p-17.html">深港四轮 ¥68</a><a class="wt-dir-pill" href="./p-19.html">HU7705 满 7 天复核</a><a class="wt-dir-pill" href="./p-20.html">D7 返京 G302 / 兜底</a><a class="wt-dir-pill" href="./p-6.html">HU7705 值机连座</a></div></div></div></details>
+      <a class="sg-home-link" href="../index.html#guide=p-22">← 完整手帐</a>
     </div>
   </div>
-  <div class="wt-grid">
-    <div class="wt-phone-col">
-      <div class="wt-scene-pills" id="wt-scene-pills"><button type="button" class="wt-scene-pill is-active" data-sim-nav="0">01 先加 2 位参观人</button><button type="button" class="wt-scene-pill" data-sim-nav="1">02 选正月初一 02-06</button><button type="button" class="wt-scene-pill" data-sim-nav="2">03 锁下午场一键约</button><button type="button" class="wt-scene-pill" data-sim-nav="3">04 保存入馆二维码</button><button type="button" class="wt-scene-pill" data-sim-nav="4">05 开港澳漫游收码</button></div>
-      <div class="wt-phone-shell" id="wt-phone-shell">
-        <div class="wt-phone-notch"></div>
-        <div class="wt-phone-url">微信 · 潮汕历史文化博览中心</div>
-        <div class="wt-phone-screen" id="wt-phone-screen">
-          <div class="sim-state" data-sim-scene="0" data-sim-phase="pre"><div class="ui-wx-bar"><span>‹</span><strong>潮汕历史文化博览中心</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">我的 → 常用参观人（至多加 2 名随行）</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">张** · 主申请人</div><div class="ui-card-s">身份证 110101 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">李** · 随行人员</div><div class="ui-card-s">身份证 110102 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-note-pill">开抢前预先存好 2 人，1 单一次勾选不手抖</div><button type="button" class="ui-btn is-hot" style="--btn-bg:#07C160" data-sim-hotspot="1">完成添加并返回预约</button></div><div class="sim-state" data-sim-scene="0" data-sim-phase="post" hidden><div class="ui-wx-bar"><span>‹</span><strong>潮汕历史文化博览中心</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">我的 → 常用参观人（至多加 2 名随行）</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">张** · 主申请人</div><div class="ui-card-s">身份证 110101 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">李** · 随行人员</div><div class="ui-card-s">身份证 110102 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-note-pill">开抢前预先存好 2 人，1 单一次勾选不手抖</div><button type="button" class="ui-btn is-done" style="--btn-bg:#07C160">2 位参观人已就绪</button></div><div class="sim-state" data-sim-scene="1" data-sim-phase="pre" hidden><div class="ui-wx-bar"><span>‹</span><strong>潮博 · 免费参观预约</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">选择入馆日期（D1 初一下午场）</div><div class="ui-date-row"><div class="ui-date-chip">02-05<br><small>除夕</small></div><div class="ui-date-chip is-target" data-sim-hotspot="1">02-06<br><small>初一 ★</small></div><div class="ui-date-chip">02-07<br><small>初二</small></div><div class="ui-date-chip">02-08<br><small>初三</small></div></div><div class="ui-alert-strip">红线提示：外馆 17:30 闭馆 · 内馆 16:30:00 停止入场</div><div class="ui-note-pill">若 01-30 09:00 未放出，兼查 01-30 00:00 与 02-03 补放</div></div><div class="sim-state" data-sim-scene="1" data-sim-phase="post" hidden><div class="ui-wx-bar"><span>‹</span><strong>潮博 · 免费参观预约</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">选择入馆日期（D1 初一下午场）</div><div class="ui-date-row"><div class="ui-date-chip">02-05<br><small>除夕</small></div><div class="ui-date-chip is-selected">02-06<br><small>初一 ★</small></div><div class="ui-date-chip">02-07<br><small>初二</small></div><div class="ui-date-chip">02-08<br><small>初三</small></div></div><div class="ui-alert-strip">红线提示：外馆 17:30 闭馆 · 内馆 16:30:00 停止入场</div><div class="ui-note-pill">若 01-30 09:00 未放出，兼查 01-30 00:00 与 02-03 补放</div></div><div class="sim-state" data-sim-scene="2" data-sim-phase="pre" hidden><div class="ui-wx-bar"><span>‹</span><strong>确认场次与参观人</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">上午场 09:00–12:00</div><div class="ui-card-s">D1 当日上午在深圳北站赴汕途</div></div><span class="ui-pill-tag">跳过</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">下午场 13:30–16:30 ✓</div><div class="ui-card-s">含免费常设展 ＋ 馆前英歌舞参考展演</div></div><span class="ui-pill-tag">¥0 × 2</span></div><div class="ui-summary-strip">已勾选：张** ＋ 李**（共 2 人）</div><button type="button" class="ui-btn is-hot" style="--btn-bg:#07C160" data-sim-hotspot="1">确认提交预约</button></div><div class="sim-state" data-sim-scene="2" data-sim-phase="post" hidden><div class="ui-wx-bar"><span>‹</span><strong>确认场次与参观人</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">上午场 09:00–12:00</div><div class="ui-card-s">D1 当日上午在深圳北站赴汕途</div></div><span class="ui-pill-tag">跳过</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">下午场 13:30–16:30 ✓</div><div class="ui-card-s">含免费常设展 ＋ 馆前英歌舞参考展演</div></div><span class="ui-pill-tag">¥0 × 2</span></div><div class="ui-summary-strip">已勾选：张** ＋ 李**（共 2 人）</div><button type="button" class="ui-btn is-done" style="--btn-bg:#07C160">出票成功：2 人免费</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="pre" hidden><div class="ui-done-banner" style="background:#07C160">潮博入馆凭证 · 初一下午场</div><div class="ui-qr-box"><svg viewBox="0 0 83 83" width="82" height="82" aria-hidden="true"><rect width="83" height="83" fill="#FFFFFF" rx="4"/><g fill="#182226"><rect x="4" y="4" width="5" height="5"/><rect x="9" y="4" width="5" height="5"/><rect x="14" y="4" width="5" height="5"/><rect x="19" y="4" width="5" height="5"/><rect x="24" y="4" width="5" height="5"/><rect x="54" y="4" width="5" height="5"/><rect x="59" y="4" width="5" height="5"/><rect x="64" y="4" width="5" height="5"/><rect x="69" y="4" width="5" height="5"/><rect x="74" y="4" width="5" height="5"/><rect x="4" y="9" width="5" height="5"/><rect x="24" y="9" width="5" height="5"/><rect x="39" y="9" width="5" height="5"/><rect x="44" y="9" width="5" height="5"/><rect x="54" y="9" width="5" height="5"/><rect x="74" y="9" width="5" height="5"/><rect x="4" y="14" width="5" height="5"/><rect x="14" y="14" width="5" height="5"/><rect x="24" y="14" width="5" height="5"/><rect x="34" y="14" width="5" height="5"/><rect x="54" y="14" width="5" height="5"/><rect x="64" y="14" width="5" height="5"/><rect x="74" y="14" width="5" height="5"/><rect x="4" y="19" width="5" height="5"/><rect x="24" y="19" width="5" height="5"/><rect x="34" y="19" width="5" height="5"/><rect x="39" y="19" width="5" height="5"/><rect x="44" y="19" width="5" height="5"/><rect x="54" y="19" width="5" height="5"/><rect x="74" y="19" width="5" height="5"/><rect x="4" y="24" width="5" height="5"/><rect x="9" y="24" width="5" height="5"/><rect x="14" y="24" width="5" height="5"/><rect x="19" y="24" width="5" height="5"/><rect x="24" y="24" width="5" height="5"/><rect x="34" y="24" width="5" height="5"/><rect x="39" y="24" width="5" height="5"/><rect x="44" y="24" width="5" height="5"/><rect x="54" y="24" width="5" height="5"/><rect x="59" y="24" width="5" height="5"/><rect x="64" y="24" width="5" height="5"/><rect x="69" y="24" width="5" height="5"/><rect x="74" y="24" width="5" height="5"/><rect x="34" y="29" width="5" height="5"/><rect x="44" y="29" width="5" height="5"/><rect x="9" y="34" width="5" height="5"/><rect x="19" y="34" width="5" height="5"/><rect x="24" y="34" width="5" height="5"/><rect x="34" y="34" width="5" height="5"/><rect x="54" y="34" width="5" height="5"/><rect x="64" y="34" width="5" height="5"/><rect x="69" y="34" width="5" height="5"/><rect x="74" y="34" width="5" height="5"/><rect x="9" y="39" width="5" height="5"/><rect x="19" y="39" width="5" height="5"/><rect x="29" y="39" width="5" height="5"/><rect x="34" y="39" width="5" height="5"/><rect x="39" y="39" width="5" height="5"/><rect x="49" y="39" width="5" height="5"/><rect x="64" y="39" width="5" height="5"/><rect x="9" y="44" width="5" height="5"/><rect x="14" y="44" width="5" height="5"/><rect x="34" y="44" width="5" height="5"/><rect x="44" y="44" width="5" height="5"/><rect x="34" y="49" width="5" height="5"/><rect x="39" y="49" width="5" height="5"/><rect x="49" y="49" width="5" height="5"/><rect x="54" y="49" width="5" height="5"/><rect x="64" y="49" width="5" height="5"/><rect x="4" y="54" width="5" height="5"/><rect x="9" y="54" width="5" height="5"/><rect x="14" y="54" width="5" height="5"/><rect x="19" y="54" width="5" height="5"/><rect x="24" y="54" width="5" height="5"/><rect x="34" y="54" width="5" height="5"/><rect x="44" y="54" width="5" height="5"/><rect x="54" y="54" width="5" height="5"/><rect x="59" y="54" width="5" height="5"/><rect x="64" y="54" width="5" height="5"/><rect x="69" y="54" width="5" height="5"/><rect x="74" y="54" width="5" height="5"/><rect x="4" y="59" width="5" height="5"/><rect x="24" y="59" width="5" height="5"/><rect x="34" y="59" width="5" height="5"/><rect x="4" y="64" width="5" height="5"/><rect x="14" y="64" width="5" height="5"/><rect x="24" y="64" width="5" height="5"/><rect x="39" y="64" width="5" height="5"/><rect x="49" y="64" width="5" height="5"/><rect x="54" y="64" width="5" height="5"/><rect x="59" y="64" width="5" height="5"/><rect x="74" y="64" width="5" height="5"/><rect x="4" y="69" width="5" height="5"/><rect x="24" y="69" width="5" height="5"/><rect x="34" y="69" width="5" height="5"/><rect x="39" y="69" width="5" height="5"/><rect x="49" y="69" width="5" height="5"/><rect x="54" y="69" width="5" height="5"/><rect x="69" y="69" width="5" height="5"/><rect x="74" y="69" width="5" height="5"/><rect x="4" y="74" width="5" height="5"/><rect x="9" y="74" width="5" height="5"/><rect x="14" y="74" width="5" height="5"/><rect x="19" y="74" width="5" height="5"/><rect x="24" y="74" width="5" height="5"/><rect x="39" y="74" width="5" height="5"/><rect x="54" y="74" width="5" height="5"/><rect x="69" y="74" width="5" height="5"/><rect x="74" y="74" width="5" height="5"/></g></svg><div class="ui-qr-code">编号：CB-20270206-PM</div></div><div class="ui-kv-list"><div class="ui-kv"><span>参观人</span><strong>张** ＋ 李**（共 2 人 · ¥0）</strong></div><div class="ui-kv"><span>入馆时段</span><strong>2027-02-06 13:30–16:30</strong></div><div class="ui-kv"><span>内馆红线</span><strong>16:30:00 停止入场 / 外馆 17:30</strong></div><div class="ui-kv"><span>补放时间</span><strong>兼查 01-30 00:00 及 02-03 09:00</strong></div></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#07C160" data-sim-hotspot="1">存二维码并去开漫游</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="post" hidden><div class="ui-done-banner" style="background:#07C160">潮博入馆凭证 · 初一下午场</div><div class="ui-qr-box"><svg viewBox="0 0 83 83" width="82" height="82" aria-hidden="true"><rect width="83" height="83" fill="#FFFFFF" rx="4"/><g fill="#182226"><rect x="4" y="4" width="5" height="5"/><rect x="9" y="4" width="5" height="5"/><rect x="14" y="4" width="5" height="5"/><rect x="19" y="4" width="5" height="5"/><rect x="24" y="4" width="5" height="5"/><rect x="54" y="4" width="5" height="5"/><rect x="59" y="4" width="5" height="5"/><rect x="64" y="4" width="5" height="5"/><rect x="69" y="4" width="5" height="5"/><rect x="74" y="4" width="5" height="5"/><rect x="4" y="9" width="5" height="5"/><rect x="24" y="9" width="5" height="5"/><rect x="39" y="9" width="5" height="5"/><rect x="44" y="9" width="5" height="5"/><rect x="54" y="9" width="5" height="5"/><rect x="74" y="9" width="5" height="5"/><rect x="4" y="14" width="5" height="5"/><rect x="14" y="14" width="5" height="5"/><rect x="24" y="14" width="5" height="5"/><rect x="34" y="14" width="5" height="5"/><rect x="54" y="14" width="5" height="5"/><rect x="64" y="14" width="5" height="5"/><rect x="74" y="14" width="5" height="5"/><rect x="4" y="19" width="5" height="5"/><rect x="24" y="19" width="5" height="5"/><rect x="34" y="19" width="5" height="5"/><rect x="39" y="19" width="5" height="5"/><rect x="44" y="19" width="5" height="5"/><rect x="54" y="19" width="5" height="5"/><rect x="74" y="19" width="5" height="5"/><rect x="4" y="24" width="5" height="5"/><rect x="9" y="24" width="5" height="5"/><rect x="14" y="24" width="5" height="5"/><rect x="19" y="24" width="5" height="5"/><rect x="24" y="24" width="5" height="5"/><rect x="34" y="24" width="5" height="5"/><rect x="39" y="24" width="5" height="5"/><rect x="44" y="24" width="5" height="5"/><rect x="54" y="24" width="5" height="5"/><rect x="59" y="24" width="5" height="5"/><rect x="64" y="24" width="5" height="5"/><rect x="69" y="24" width="5" height="5"/><rect x="74" y="24" width="5" height="5"/><rect x="34" y="29" width="5" height="5"/><rect x="44" y="29" width="5" height="5"/><rect x="9" y="34" width="5" height="5"/><rect x="19" y="34" width="5" height="5"/><rect x="24" y="34" width="5" height="5"/><rect x="34" y="34" width="5" height="5"/><rect x="54" y="34" width="5" height="5"/><rect x="64" y="34" width="5" height="5"/><rect x="69" y="34" width="5" height="5"/><rect x="74" y="34" width="5" height="5"/><rect x="9" y="39" width="5" height="5"/><rect x="19" y="39" width="5" height="5"/><rect x="29" y="39" width="5" height="5"/><rect x="34" y="39" width="5" height="5"/><rect x="39" y="39" width="5" height="5"/><rect x="49" y="39" width="5" height="5"/><rect x="64" y="39" width="5" height="5"/><rect x="9" y="44" width="5" height="5"/><rect x="14" y="44" width="5" height="5"/><rect x="34" y="44" width="5" height="5"/><rect x="44" y="44" width="5" height="5"/><rect x="34" y="49" width="5" height="5"/><rect x="39" y="49" width="5" height="5"/><rect x="49" y="49" width="5" height="5"/><rect x="54" y="49" width="5" height="5"/><rect x="64" y="49" width="5" height="5"/><rect x="4" y="54" width="5" height="5"/><rect x="9" y="54" width="5" height="5"/><rect x="14" y="54" width="5" height="5"/><rect x="19" y="54" width="5" height="5"/><rect x="24" y="54" width="5" height="5"/><rect x="34" y="54" width="5" height="5"/><rect x="44" y="54" width="5" height="5"/><rect x="54" y="54" width="5" height="5"/><rect x="59" y="54" width="5" height="5"/><rect x="64" y="54" width="5" height="5"/><rect x="69" y="54" width="5" height="5"/><rect x="74" y="54" width="5" height="5"/><rect x="4" y="59" width="5" height="5"/><rect x="24" y="59" width="5" height="5"/><rect x="34" y="59" width="5" height="5"/><rect x="4" y="64" width="5" height="5"/><rect x="14" y="64" width="5" height="5"/><rect x="24" y="64" width="5" height="5"/><rect x="39" y="64" width="5" height="5"/><rect x="49" y="64" width="5" height="5"/><rect x="54" y="64" width="5" height="5"/><rect x="59" y="64" width="5" height="5"/><rect x="74" y="64" width="5" height="5"/><rect x="4" y="69" width="5" height="5"/><rect x="24" y="69" width="5" height="5"/><rect x="34" y="69" width="5" height="5"/><rect x="39" y="69" width="5" height="5"/><rect x="49" y="69" width="5" height="5"/><rect x="54" y="69" width="5" height="5"/><rect x="69" y="69" width="5" height="5"/><rect x="74" y="69" width="5" height="5"/><rect x="4" y="74" width="5" height="5"/><rect x="9" y="74" width="5" height="5"/><rect x="14" y="74" width="5" height="5"/><rect x="19" y="74" width="5" height="5"/><rect x="24" y="74" width="5" height="5"/><rect x="39" y="74" width="5" height="5"/><rect x="54" y="74" width="5" height="5"/><rect x="69" y="74" width="5" height="5"/><rect x="74" y="74" width="5" height="5"/></g></svg><div class="ui-qr-code">编号：CB-20270206-PM</div></div><div class="ui-kv-list"><div class="ui-kv"><span>参观人</span><strong>张** ＋ 李**（共 2 人 · ¥0）</strong></div><div class="ui-kv"><span>入馆时段</span><strong>2027-02-06 13:30–16:30</strong></div><div class="ui-kv"><span>内馆红线</span><strong>16:30:00 停止入场 / 外馆 17:30</strong></div><div class="ui-kv"><span>补放时间</span><strong>兼查 01-30 00:00 及 02-03 09:00</strong></div></div><button type="button" class="ui-btn is-done" style="--btn-bg:#07C160">已存码 → 切运营商设置</button></div><div class="sim-state" data-sim-scene="4" data-sim-phase="pre" hidden><div class="ui-app-head">运营商营业厅 · 02-01–04 行前必办</div><div class="ui-h3">双主卡 · 港澳台漫游设置</div><div class="ui-row-card is-selected" style="justify-content:space-between"><div><div class="ui-card-t">港澳台漫游通话与短信（零月租）</div><div class="ui-card-s">赴港收汇丰 / 中银验证码与来电提醒</div></div><div class="ui-switch is-target" data-sim-hotspot="1">关闭 → 点开启</div></div><div class="ui-row-card is-muted" style="justify-content:space-between"><div><div class="ui-card-t">内地卡漫游移动数据</div><div class="ui-card-s">保持关闭，全程用物理流量副卡上网</div></div><div class="ui-switch is-off">保持关闭</div></div><div class="ui-note-pill">两部手机主卡都要开通免费漫游收短信</div></div><div class="sim-state" data-sim-scene="4" data-sim-phase="post" hidden><div class="ui-app-head">运营商营业厅 · 02-01–04 行前必办</div><div class="ui-h3">双主卡 · 港澳台漫游设置</div><div class="ui-row-card is-selected" style="justify-content:space-between"><div><div class="ui-card-t">港澳台漫游通话与短信（零月租）</div><div class="ui-card-s">赴港收汇丰 / 中银验证码与来电提醒</div></div><div class="ui-switch is-on">ON ✓</div></div><div class="ui-row-card is-muted" style="justify-content:space-between"><div><div class="ui-card-t">内地卡漫游移动数据</div><div class="ui-card-s">保持关闭，全程用物理流量副卡上网</div></div><div class="ui-switch is-off">保持关闭</div></div><div class="ui-note-pill">两部手机主卡都要开通免费漫游收短信</div></div><div class="sim-state" data-sim-scene="fallback" data-sim-phase="fallback" hidden><div class="ui-fb-banner" style="border-color:#07C160;color:#07C160">前 3 日 · 02-03 补抢</div><div class="ui-h3">异常兜底：01-30 未见放号或下午约满</div><div class="ui-fb-card">潮博放号可能走提前 7 天（01-30 00:00/09:00）或提前 3 天（02-03 00:00/09:00）补放；若 D1 已选方案 A，D3 也可灵活互换</div><div class="ui-note-pill">切回上方「正常抢号主线」可继续点击每步按钮演练</div></div>
-          <div class="wt-finger" id="wt-finger" aria-hidden="true"></div>
-        </div>
-      </div>
-      <div class="wt-caption-bar" id="wt-caption-bar">
-        <strong id="wt-cap-title">第1步：在「我的→常用参观人」预先加齐双人身份信息</strong>
-        <span id="wt-cap-sub">每单最多可加 2 名随行，开抢时一键全选不手打（点击手机红框高亮处可一步步模拟操作）</span>
+  <h1 class="sg-title">潮博小程序 · 初一免费票</h1>
+  <div class="sg-facts"><div class="sg-fact-card"><span class="sg-fact-k">放号时间</span><strong class="sg-fact-v">01-30 09:00</strong><span class="sg-fact-s">兼查 00:00 / 02-03</span></div><div class="sg-fact-card"><span class="sg-fact-k">锁定时段</span><strong class="sg-fact-v">02-06 下午</strong><span class="sg-fact-s">1 单约齐 2 人免费</span></div><div class="sg-fact-card is-warn"><span class="sg-fact-k">入馆红线</span><strong class="sg-fact-v">16:30 停进</strong><span class="sg-fact-s">顺开港澳漫游收码</span></div></div>
+  <div class="sg-hero-grid">
+    <div class="sg-stage-col"><section class="sg-panel wt-lab" id="wt-lab" data-brand="#07C160">
+  <div class="wt-stage-tabs" role="tablist" aria-label="切换观看模式">
+    <button type="button" class="wt-seg-btn is-active" id="wt-tab-video" role="tab" aria-selected="true">🎬 20 秒演示视频</button>
+    <button type="button" class="wt-seg-btn" id="wt-tab-sim" role="tab" aria-selected="false">📱 动手点一遍</button>
+    <button type="button" class="wt-seg-btn is-warn" id="wt-btn-fallback">⚠ 兜底</button>
+  </div>
+  <div class="wt-pane" id="wt-pane-video">
+    <div class="wt-video-frame">
+      <video id="wt-video" controls playsinline muted preload="metadata" width="540" height="960" poster="./videos/p-22-poster.jpg">
+        <source src="./videos/p-22.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="wt-video-offline" id="wt-video-offline" hidden>
+      <span>离线未加载视频，可直接点下方按钮动手演练：</span>
+      <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-offline-sim">切到离线动手演练 →</button>
+    </div>
+    <div class="wt-chap-list" id="wt-chap-list"><button type="button" class="wt-chap-btn is-active" data-vid-seek="0.0" data-sim-nav-sync="0" title="00:00">1 加参观人</button><button type="button" class="wt-chap-btn" data-vid-seek="3.8" data-sim-nav-sync="1" title="00:03">2 选初一</button><button type="button" class="wt-chap-btn" data-vid-seek="7.88" data-sim-nav-sync="2" title="00:07">3 约下午场</button><button type="button" class="wt-chap-btn" data-vid-seek="11.96" data-sim-nav-sync="3" title="00:11">4 存凭证</button><button type="button" class="wt-chap-btn" data-vid-seek="16.04" data-sim-nav-sync="4" title="00:16">5 开漫游</button></div>
+  </div>
+  <div class="wt-pane" id="wt-pane-sim" hidden>
+    <div class="wt-sim-toolbar">
+      <div class="wt-scene-pills" id="wt-scene-pills"><button type="button" class="wt-scene-pill is-active" data-sim-nav="0">1 加参观人</button><button type="button" class="wt-scene-pill" data-sim-nav="1">2 选初一</button><button type="button" class="wt-scene-pill" data-sim-nav="2">3 约下午场</button><button type="button" class="wt-scene-pill" data-sim-nav="3">4 存凭证</button><button type="button" class="wt-scene-pill" data-sim-nav="4">5 开漫游</button></div>
+      <div class="wt-sim-actions">
+        <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-autoplay">▶ 自动</button>
+        <button type="button" class="wt-ctl-btn" id="wt-btn-reset" hidden>↺</button>
       </div>
     </div>
-    <div class="wt-video-col">
-      <div class="wt-video-label">
-        <strong>手把手操作视频（5 步 · 约 20 秒 · 支持离线点左栏演练）</strong>
+    <div class="wt-phone-shell" id="wt-phone-shell">
+      <div class="wt-phone-notch"></div>
+      <div class="wt-phone-url">微信 · 潮汕历史文化博览中心</div>
+      <div class="wt-phone-screen" id="wt-phone-screen">
+        <div class="sim-state" data-sim-scene="0" data-sim-phase="pre"><div class="ui-wx-bar"><span>‹</span><strong>潮汕历史文化博览中心</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">我的 → 常用参观人（至多加 2 名随行）</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">张** · 主申请人</div><div class="ui-card-s">身份证 110101 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">李** · 随行人员</div><div class="ui-card-s">身份证 110102 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-note-pill">开抢前预先存好 2 人，1 单一次勾选不手抖</div><button type="button" class="ui-btn is-hot" style="--btn-bg:#07C160" data-sim-hotspot="1">完成添加返回</button></div><div class="sim-state" data-sim-scene="0" data-sim-phase="post" hidden><div class="ui-wx-bar"><span>‹</span><strong>潮汕历史文化博览中心</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">我的 → 常用参观人（至多加 2 名随行）</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">张** · 主申请人</div><div class="ui-card-s">身份证 110101 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">李** · 随行人员</div><div class="ui-card-s">身份证 110102 •••• ••••</div></div><span class="ui-pill-tag">已录入</span></div><div class="ui-note-pill">开抢前预先存好 2 人，1 单一次勾选不手抖</div><button type="button" class="ui-btn is-done" style="--btn-bg:#07C160">2 人已就绪 ✓</button></div><div class="sim-state" data-sim-scene="1" data-sim-phase="pre" hidden><div class="ui-wx-bar"><span>‹</span><strong>潮博 · 免费参观预约</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">选择入馆日期（D1 初一下午场）</div><div class="ui-date-row"><div class="ui-date-chip">02-05<br><small>除夕</small></div><div class="ui-date-chip is-target" data-sim-hotspot="1">02-06<br><small>初一 ★</small></div><div class="ui-date-chip">02-07<br><small>初二</small></div><div class="ui-date-chip">02-08<br><small>初三</small></div></div><div class="ui-alert-strip">红线提示：外馆 17:30 闭馆 · 内馆 16:30:00 停止入场</div><div class="ui-note-pill">若 01-30 09:00 未放出，兼查 01-30 00:00 与 02-03 补放</div></div><div class="sim-state" data-sim-scene="1" data-sim-phase="post" hidden><div class="ui-wx-bar"><span>‹</span><strong>潮博 · 免费参观预约</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-h3">选择入馆日期（D1 初一下午场）</div><div class="ui-date-row"><div class="ui-date-chip">02-05<br><small>除夕</small></div><div class="ui-date-chip is-selected">02-06<br><small>初一 ★</small></div><div class="ui-date-chip">02-07<br><small>初二</small></div><div class="ui-date-chip">02-08<br><small>初三</small></div></div><div class="ui-alert-strip">红线提示：外馆 17:30 闭馆 · 内馆 16:30:00 停止入场</div><div class="ui-note-pill">若 01-30 09:00 未放出，兼查 01-30 00:00 与 02-03 补放</div></div><div class="sim-state" data-sim-scene="2" data-sim-phase="pre" hidden><div class="ui-wx-bar"><span>‹</span><strong>确认场次与参观人</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">上午场 09:00–12:00</div><div class="ui-card-s">D1 当日上午在深圳北站赴汕途</div></div><span class="ui-pill-tag">跳过</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">下午场 13:30–16:30 ✓</div><div class="ui-card-s">含免费常设展 ＋ 馆前英歌舞参考展演</div></div><span class="ui-pill-tag">¥0 × 2</span></div><div class="ui-summary-strip">已勾选：张** ＋ 李**（共 2 人）</div><button type="button" class="ui-btn is-hot" style="--btn-bg:#07C160" data-sim-hotspot="1">确认提交预约</button></div><div class="sim-state" data-sim-scene="2" data-sim-phase="post" hidden><div class="ui-wx-bar"><span>‹</span><strong>确认场次与参观人</strong><span class="ui-wx-cap">••• | ◉</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">上午场 09:00–12:00</div><div class="ui-card-s">D1 当日上午在深圳北站赴汕途</div></div><span class="ui-pill-tag">跳过</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">下午场 13:30–16:30 ✓</div><div class="ui-card-s">含免费常设展 ＋ 馆前英歌舞参考展演</div></div><span class="ui-pill-tag">¥0 × 2</span></div><div class="ui-summary-strip">已勾选：张** ＋ 李**（共 2 人）</div><button type="button" class="ui-btn is-done" style="--btn-bg:#07C160">出票 2 人 ¥0 ✓</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="pre" hidden><div class="ui-done-banner" style="background:#07C160">潮博入馆码 · 初一下午</div><div class="ui-qr-box"><svg viewBox="0 0 83 83" width="82" height="82" aria-hidden="true"><rect width="83" height="83" fill="#FFFFFF" rx="4"/><g fill="#182226"><rect x="4" y="4" width="5" height="5"/><rect x="9" y="4" width="5" height="5"/><rect x="14" y="4" width="5" height="5"/><rect x="19" y="4" width="5" height="5"/><rect x="24" y="4" width="5" height="5"/><rect x="54" y="4" width="5" height="5"/><rect x="59" y="4" width="5" height="5"/><rect x="64" y="4" width="5" height="5"/><rect x="69" y="4" width="5" height="5"/><rect x="74" y="4" width="5" height="5"/><rect x="4" y="9" width="5" height="5"/><rect x="24" y="9" width="5" height="5"/><rect x="39" y="9" width="5" height="5"/><rect x="44" y="9" width="5" height="5"/><rect x="54" y="9" width="5" height="5"/><rect x="74" y="9" width="5" height="5"/><rect x="4" y="14" width="5" height="5"/><rect x="14" y="14" width="5" height="5"/><rect x="24" y="14" width="5" height="5"/><rect x="34" y="14" width="5" height="5"/><rect x="54" y="14" width="5" height="5"/><rect x="64" y="14" width="5" height="5"/><rect x="74" y="14" width="5" height="5"/><rect x="4" y="19" width="5" height="5"/><rect x="24" y="19" width="5" height="5"/><rect x="34" y="19" width="5" height="5"/><rect x="39" y="19" width="5" height="5"/><rect x="44" y="19" width="5" height="5"/><rect x="54" y="19" width="5" height="5"/><rect x="74" y="19" width="5" height="5"/><rect x="4" y="24" width="5" height="5"/><rect x="9" y="24" width="5" height="5"/><rect x="14" y="24" width="5" height="5"/><rect x="19" y="24" width="5" height="5"/><rect x="24" y="24" width="5" height="5"/><rect x="34" y="24" width="5" height="5"/><rect x="39" y="24" width="5" height="5"/><rect x="44" y="24" width="5" height="5"/><rect x="54" y="24" width="5" height="5"/><rect x="59" y="24" width="5" height="5"/><rect x="64" y="24" width="5" height="5"/><rect x="69" y="24" width="5" height="5"/><rect x="74" y="24" width="5" height="5"/><rect x="34" y="29" width="5" height="5"/><rect x="44" y="29" width="5" height="5"/><rect x="9" y="34" width="5" height="5"/><rect x="19" y="34" width="5" height="5"/><rect x="24" y="34" width="5" height="5"/><rect x="34" y="34" width="5" height="5"/><rect x="54" y="34" width="5" height="5"/><rect x="64" y="34" width="5" height="5"/><rect x="69" y="34" width="5" height="5"/><rect x="74" y="34" width="5" height="5"/><rect x="9" y="39" width="5" height="5"/><rect x="19" y="39" width="5" height="5"/><rect x="29" y="39" width="5" height="5"/><rect x="34" y="39" width="5" height="5"/><rect x="39" y="39" width="5" height="5"/><rect x="49" y="39" width="5" height="5"/><rect x="64" y="39" width="5" height="5"/><rect x="9" y="44" width="5" height="5"/><rect x="14" y="44" width="5" height="5"/><rect x="34" y="44" width="5" height="5"/><rect x="44" y="44" width="5" height="5"/><rect x="34" y="49" width="5" height="5"/><rect x="39" y="49" width="5" height="5"/><rect x="49" y="49" width="5" height="5"/><rect x="54" y="49" width="5" height="5"/><rect x="64" y="49" width="5" height="5"/><rect x="4" y="54" width="5" height="5"/><rect x="9" y="54" width="5" height="5"/><rect x="14" y="54" width="5" height="5"/><rect x="19" y="54" width="5" height="5"/><rect x="24" y="54" width="5" height="5"/><rect x="34" y="54" width="5" height="5"/><rect x="44" y="54" width="5" height="5"/><rect x="54" y="54" width="5" height="5"/><rect x="59" y="54" width="5" height="5"/><rect x="64" y="54" width="5" height="5"/><rect x="69" y="54" width="5" height="5"/><rect x="74" y="54" width="5" height="5"/><rect x="4" y="59" width="5" height="5"/><rect x="24" y="59" width="5" height="5"/><rect x="34" y="59" width="5" height="5"/><rect x="4" y="64" width="5" height="5"/><rect x="14" y="64" width="5" height="5"/><rect x="24" y="64" width="5" height="5"/><rect x="39" y="64" width="5" height="5"/><rect x="49" y="64" width="5" height="5"/><rect x="54" y="64" width="5" height="5"/><rect x="59" y="64" width="5" height="5"/><rect x="74" y="64" width="5" height="5"/><rect x="4" y="69" width="5" height="5"/><rect x="24" y="69" width="5" height="5"/><rect x="34" y="69" width="5" height="5"/><rect x="39" y="69" width="5" height="5"/><rect x="49" y="69" width="5" height="5"/><rect x="54" y="69" width="5" height="5"/><rect x="69" y="69" width="5" height="5"/><rect x="74" y="69" width="5" height="5"/><rect x="4" y="74" width="5" height="5"/><rect x="9" y="74" width="5" height="5"/><rect x="14" y="74" width="5" height="5"/><rect x="19" y="74" width="5" height="5"/><rect x="24" y="74" width="5" height="5"/><rect x="39" y="74" width="5" height="5"/><rect x="54" y="74" width="5" height="5"/><rect x="69" y="74" width="5" height="5"/><rect x="74" y="74" width="5" height="5"/></g></svg><div class="ui-qr-code">编号：CB-20270206-PM</div></div><div class="ui-kv-list"><div class="ui-kv"><span>人数</span><strong>张** ＋ 李**（2 人 ¥0）</strong></div><div class="ui-kv"><span>时段</span><strong>2027-02-06 13:30–16:30</strong></div><div class="ui-kv"><span>红线</span><strong>内馆 16:30:00 停进</strong></div><div class="ui-kv"><span>补放</span><strong>01-30 00:00 / 02-03 09:00</strong></div></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#07C160" data-sim-hotspot="1">存码去开漫游</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="post" hidden><div class="ui-done-banner" style="background:#07C160">潮博入馆码 · 初一下午</div><div class="ui-qr-box"><svg viewBox="0 0 83 83" width="82" height="82" aria-hidden="true"><rect width="83" height="83" fill="#FFFFFF" rx="4"/><g fill="#182226"><rect x="4" y="4" width="5" height="5"/><rect x="9" y="4" width="5" height="5"/><rect x="14" y="4" width="5" height="5"/><rect x="19" y="4" width="5" height="5"/><rect x="24" y="4" width="5" height="5"/><rect x="54" y="4" width="5" height="5"/><rect x="59" y="4" width="5" height="5"/><rect x="64" y="4" width="5" height="5"/><rect x="69" y="4" width="5" height="5"/><rect x="74" y="4" width="5" height="5"/><rect x="4" y="9" width="5" height="5"/><rect x="24" y="9" width="5" height="5"/><rect x="39" y="9" width="5" height="5"/><rect x="44" y="9" width="5" height="5"/><rect x="54" y="9" width="5" height="5"/><rect x="74" y="9" width="5" height="5"/><rect x="4" y="14" width="5" height="5"/><rect x="14" y="14" width="5" height="5"/><rect x="24" y="14" width="5" height="5"/><rect x="34" y="14" width="5" height="5"/><rect x="54" y="14" width="5" height="5"/><rect x="64" y="14" width="5" height="5"/><rect x="74" y="14" width="5" height="5"/><rect x="4" y="19" width="5" height="5"/><rect x="24" y="19" width="5" height="5"/><rect x="34" y="19" width="5" height="5"/><rect x="39" y="19" width="5" height="5"/><rect x="44" y="19" width="5" height="5"/><rect x="54" y="19" width="5" height="5"/><rect x="74" y="19" width="5" height="5"/><rect x="4" y="24" width="5" height="5"/><rect x="9" y="24" width="5" height="5"/><rect x="14" y="24" width="5" height="5"/><rect x="19" y="24" width="5" height="5"/><rect x="24" y="24" width="5" height="5"/><rect x="34" y="24" width="5" height="5"/><rect x="39" y="24" width="5" height="5"/><rect x="44" y="24" width="5" height="5"/><rect x="54" y="24" width="5" height="5"/><rect x="59" y="24" width="5" height="5"/><rect x="64" y="24" width="5" height="5"/><rect x="69" y="24" width="5" height="5"/><rect x="74" y="24" width="5" height="5"/><rect x="34" y="29" width="5" height="5"/><rect x="44" y="29" width="5" height="5"/><rect x="9" y="34" width="5" height="5"/><rect x="19" y="34" width="5" height="5"/><rect x="24" y="34" width="5" height="5"/><rect x="34" y="34" width="5" height="5"/><rect x="54" y="34" width="5" height="5"/><rect x="64" y="34" width="5" height="5"/><rect x="69" y="34" width="5" height="5"/><rect x="74" y="34" width="5" height="5"/><rect x="9" y="39" width="5" height="5"/><rect x="19" y="39" width="5" height="5"/><rect x="29" y="39" width="5" height="5"/><rect x="34" y="39" width="5" height="5"/><rect x="39" y="39" width="5" height="5"/><rect x="49" y="39" width="5" height="5"/><rect x="64" y="39" width="5" height="5"/><rect x="9" y="44" width="5" height="5"/><rect x="14" y="44" width="5" height="5"/><rect x="34" y="44" width="5" height="5"/><rect x="44" y="44" width="5" height="5"/><rect x="34" y="49" width="5" height="5"/><rect x="39" y="49" width="5" height="5"/><rect x="49" y="49" width="5" height="5"/><rect x="54" y="49" width="5" height="5"/><rect x="64" y="49" width="5" height="5"/><rect x="4" y="54" width="5" height="5"/><rect x="9" y="54" width="5" height="5"/><rect x="14" y="54" width="5" height="5"/><rect x="19" y="54" width="5" height="5"/><rect x="24" y="54" width="5" height="5"/><rect x="34" y="54" width="5" height="5"/><rect x="44" y="54" width="5" height="5"/><rect x="54" y="54" width="5" height="5"/><rect x="59" y="54" width="5" height="5"/><rect x="64" y="54" width="5" height="5"/><rect x="69" y="54" width="5" height="5"/><rect x="74" y="54" width="5" height="5"/><rect x="4" y="59" width="5" height="5"/><rect x="24" y="59" width="5" height="5"/><rect x="34" y="59" width="5" height="5"/><rect x="4" y="64" width="5" height="5"/><rect x="14" y="64" width="5" height="5"/><rect x="24" y="64" width="5" height="5"/><rect x="39" y="64" width="5" height="5"/><rect x="49" y="64" width="5" height="5"/><rect x="54" y="64" width="5" height="5"/><rect x="59" y="64" width="5" height="5"/><rect x="74" y="64" width="5" height="5"/><rect x="4" y="69" width="5" height="5"/><rect x="24" y="69" width="5" height="5"/><rect x="34" y="69" width="5" height="5"/><rect x="39" y="69" width="5" height="5"/><rect x="49" y="69" width="5" height="5"/><rect x="54" y="69" width="5" height="5"/><rect x="69" y="69" width="5" height="5"/><rect x="74" y="69" width="5" height="5"/><rect x="4" y="74" width="5" height="5"/><rect x="9" y="74" width="5" height="5"/><rect x="14" y="74" width="5" height="5"/><rect x="19" y="74" width="5" height="5"/><rect x="24" y="74" width="5" height="5"/><rect x="39" y="74" width="5" height="5"/><rect x="54" y="74" width="5" height="5"/><rect x="69" y="74" width="5" height="5"/><rect x="74" y="74" width="5" height="5"/></g></svg><div class="ui-qr-code">编号：CB-20270206-PM</div></div><div class="ui-kv-list"><div class="ui-kv"><span>人数</span><strong>张** ＋ 李**（2 人 ¥0）</strong></div><div class="ui-kv"><span>时段</span><strong>2027-02-06 13:30–16:30</strong></div><div class="ui-kv"><span>红线</span><strong>内馆 16:30:00 停进</strong></div><div class="ui-kv"><span>补放</span><strong>01-30 00:00 / 02-03 09:00</strong></div></div><button type="button" class="ui-btn is-done" style="--btn-bg:#07C160">已存码 ✓</button></div><div class="sim-state" data-sim-scene="4" data-sim-phase="pre" hidden><div class="ui-app-head">运营商营业厅 · 02-01–04 行前必办</div><div class="ui-h3">双主卡 · 港澳台漫游设置</div><div class="ui-row-card is-selected" style="justify-content:space-between"><div><div class="ui-card-t">港澳台漫游通话与短信（零月租）</div><div class="ui-card-s">赴港收汇丰 / 中银验证码与来电提醒</div></div><div class="ui-switch is-target" data-sim-hotspot="1">关闭 → 点开启</div></div><div class="ui-row-card is-muted" style="justify-content:space-between"><div><div class="ui-card-t">内地卡漫游移动数据</div><div class="ui-card-s">保持关闭，全程用物理流量副卡上网</div></div><div class="ui-switch is-off">保持关闭</div></div><div class="ui-note-pill">两部手机主卡都要开通免费漫游收短信</div></div><div class="sim-state" data-sim-scene="4" data-sim-phase="post" hidden><div class="ui-app-head">运营商营业厅 · 02-01–04 行前必办</div><div class="ui-h3">双主卡 · 港澳台漫游设置</div><div class="ui-row-card is-selected" style="justify-content:space-between"><div><div class="ui-card-t">港澳台漫游通话与短信（零月租）</div><div class="ui-card-s">赴港收汇丰 / 中银验证码与来电提醒</div></div><div class="ui-switch is-on">ON ✓</div></div><div class="ui-row-card is-muted" style="justify-content:space-between"><div><div class="ui-card-t">内地卡漫游移动数据</div><div class="ui-card-s">保持关闭，全程用物理流量副卡上网</div></div><div class="ui-switch is-off">保持关闭</div></div><div class="ui-note-pill">两部手机主卡都要开通免费漫游收短信</div></div><div class="sim-state" data-sim-scene="fallback" data-sim-phase="fallback" hidden><div class="ui-fb-banner" style="border-color:#07C160;color:#07C160">前 3 日 · 02-03 补抢</div><div class="ui-h3">01-30 未见放号或下午约满</div><div class="ui-fb-card">兼查 01-30 00:00 与前 3 日 02-03 00:00/09:00 补放名额</div><div class="ui-note-pill">切回上方「正常抢号主线」可继续点击每步按钮演练</div></div>
+        <div class="wt-finger" id="wt-finger" aria-hidden="true"></div>
       </div>
-      <div class="wt-video-frame">
-        <video id="wt-video" controls playsinline muted preload="metadata" width="540" height="960" poster="./videos/p-22-poster.jpg">
-          <source src="./videos/p-22.mp4" type="video/mp4">
-        </video>
-      </div>
-      <div class="wt-video-offline" id="wt-video-offline" hidden>
-        当前处于离线模式或视频尚未加载：左侧高保真拟真手机演练与下方分步操作 100% 离线可用。
-      </div>
-      <div class="wt-chap-list" id="wt-chap-list"><button type="button" class="wt-chap-btn is-active" data-vid-seek="0.0" data-sim-nav-sync="0">00:00 · 01 先加 2 位参观人</button><button type="button" class="wt-chap-btn" data-vid-seek="3.8" data-sim-nav-sync="1">00:03 · 02 选正月初一 02-06</button><button type="button" class="wt-chap-btn" data-vid-seek="7.88" data-sim-nav-sync="2">00:07 · 03 锁下午场一键约</button><button type="button" class="wt-chap-btn" data-vid-seek="11.96" data-sim-nav-sync="3">00:11 · 04 保存入馆二维码</button><button type="button" class="wt-chap-btn" data-vid-seek="16.04" data-sim-nav-sync="4">00:16 · 05 开港澳漫游收码</button></div>
+    </div>
+    <div class="wt-caption-bar" id="wt-caption-bar">
+      <strong id="wt-cap-title">① 常用参观人先加齐 2 人</strong>
+      <span id="wt-cap-sub">每单至多加 2 名随行一键勾选</span>
     </div>
   </div>
+  <p class="wt-disclaimer">拟真教学界面 · 不含证件与手机号（以 2027 官方页面为准）</p>
 </section>
 <script>
 window.__WT_CFG__ = {
-  scenes: [{"caption": "第1步：在「我的→常用参观人」预先加齐双人身份信息", "subcap": "每单最多可加 2 名随行，开抢时一键全选不手打", "stepIdx": 0, "ts": 0.0}, {"caption": "第2步：点「免费参观预约」并选定日期 02-06（初一）", "subcap": "注意春节外馆 17:30 闭馆，内厅 16:30 停止进入", "stepIdx": 0, "ts": 3.8}, {"caption": "第3步：选「下午场 13:30–16:30 入馆」，勾 2 人点提交", "subcap": "兼看潮博广场/馆内新春英歌舞定点展演", "stepIdx": 0, "ts": 7.88}, {"caption": "第4步：截存免费入馆二维码，顺接开通内地卡港澳漫游", "subcap": "D1 14:40–16:40 游潮博，记得 16:30 前进内馆", "stepIdx": 0, "ts": 11.96}, {"caption": "第5步：运营商开「港澳台漫游通话短信」，关漫游数据", "subcap": "零月租收汇丰/中银短信验证码；流量全程走物理副卡", "stepIdx": 1, "ts": 16.04}],
-  fallbackCaption: "异常兜底：若 01-30 09:00 暂未放号或约满，于 01-30 00:00 及前 3 日 02-03 00:00/09:00 复查"
+  scenes: [{"caption": "① 常用参观人先加齐 2 人", "subcap": "每单至多加 2 名随行一键勾选", "stepIdx": 0, "ts": 0.0}, {"caption": "② 选 02-06 初一（周六）", "subcap": "记牢内馆 16:30 停止进场", "stepIdx": 0, "ts": 3.8}, {"caption": "③ 勾齐 2 人提交下午场", "subcap": "13:30–16:30 免费入馆", "stepIdx": 0, "ts": 7.88}, {"caption": "④ 截存入馆码，顺切开漫游", "subcap": "外馆 17:30 闭 · 内厅 16:30 停进", "stepIdx": 0, "ts": 11.96}, {"caption": "⑤ 开漫游短信 · 关漫游数据", "subcap": "零月租收汇丰/中银验证码", "stepIdx": 1, "ts": 16.04}],
+  fallbackCaption: "01-30 09:00 未见或约满，于 01-30 00:00 及前 3 日 02-03 00:00/09:00 补抢"
 };
-</script>
-  <section class="sg-panel">
-    <h2 class="sg-h2">流程示意图与分步切换</h2>
-    <div class="sg-pills" role="tablist" aria-label="切换示意图步骤"><button type="button" class="sg-step-pill is-active" data-step-btn="0" aria-pressed="true">01 · 01-30 与 02-03 锁定潮博初一下午场</button><button type="button" class="sg-step-pill" data-step-btn="1" aria-pressed="false">02 · 02-01 至 02-04 开通双主卡港澳漫游收短信</button><button type="button" class="sg-step-pill" data-step-btn="2" aria-pressed="false">03 · 按已选 AB 方案跟进英歌舞</button></div>
+</script></div>
+    <div class="sg-guide-col">
+      <section class="sg-panel sg-steps-panel">
+        <div class="sg-panel-head">
+          <h2 class="sg-h2">3 步操作清单</h2>
+          <span class="sg-step-hint">点某步同步高亮演示</span>
+        </div>
+        <div class="sg-steps-list"><div class="sg-step-card is-active" data-step-card="0" role="button" tabindex="0"><span class="sg-step-num">01</span><div class="sg-step-main"><h3 class="sg-step-title">常用参观人加齐 2 人 · 约 02-06 下午场</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 01-30 与 02-03 锁定潮博初一下午场 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">微信打开「潮汕历史文化博览中心」官方小程序，预先在常用联系人填好双人身份证信息，01-30 09:00:00（兼查 00:00 及 02-03）约 02-06 下午场，记住内馆 16:30 停进。</p><div class="sg-tags"><span class="sg-tag">每单至多加 2 名随行</span></div></div></details></div></div><div class="sg-step-card" data-step-card="1" role="button" tabindex="0"><span class="sg-step-num">02</span><div class="sg-step-main"><h3 class="sg-step-title">02-01–04 运营商开零月租港澳漫游收短信</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 02-01 至 02-04 开通双主卡港澳漫游收短信 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">用运营商 App 为两部手机的内地主卡开通「港澳台漫游通话与短信功能」（不买贵价漫游流量包，因为赴港只用物理流量副卡，主卡关漫游数据专心收银行验证码）。</p><div class="sg-tags"><span class="sg-tag">收港银短信验证码</span></div></div></details></div></div><div class="sg-step-card" data-step-card="2" role="button" tabindex="0"><span class="sg-step-num">03</span><div class="sg-step-main"><h3 class="sg-step-title">按 AB 方案：A 盯本地宝英歌舞 / B 免追</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 按已选 AB 方案跟进英歌舞 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">选方案 A 则在 01-28、02-02、02-04 晚刷「汕头本地宝」回复「英歌舞」拉近郊表并小红书/抖音查最新发布；选方案 B 则无需追村居排期，只看 D1 潮博专场。</p><div class="sg-tags"><span class="sg-tag">AB 方案已全站联动</span></div></div></details></div></div></div>
+      </section>
+      <div class="sg-avoid-strip"><div class="sg-avoid-pill is-bad"><b>✕ 忌</b><span>忘开内地卡港澳漫游，到港收不到银行验证码</span></div><div class="sg-avoid-pill is-good"><b>✓ 宜</b><span>行前开零月租漫游短信，流量走物理副卡</span></div></div>
+      
+      <details class="sg-panel sg-bg-details">
+        <summary class="sg-bg-sum">背景说明与白话提示 ▾</summary>
+        <div class="sg-bg-body">
+          <div class="sg-meta-box"><strong>2027-01-30 09:00:00 · 潮博小程序抢初一下午场</strong>提前填妥双人身份证与内地手机号（内馆 16:30:00 停进）</div>
+          <div class="sg-eli5"><strong>一句白话：</strong>01-30 早上在小程序把初一潮博免费门票约好；02-01 到 02-04 开通两张手机卡港澳台漫游、查好近郊英歌舞表（选方案 A 时）并整理行李。</div>
+          <div class="sg-avoid-grid"><div class="sg-avoid-card is-bad"><div class="sg-avoid-label">✕ 不要这样办</div><div class="sg-avoid-text">忘了开内地卡港澳漫游，到旺角汇丰/中银收不到银行发回内地手机号的短信验证码。</div></div><div class="sg-avoid-card is-good"><div class="sg-avoid-label">✓ 正确做法</div><div class="sg-avoid-text">行前开通免费/零月租港澳台漫游只收短信，到港后副卡走流量、主卡稳收验证码。</div></div></div>
+        </div>
+      </details>
+    </div>
+  </div>
+  <section class="sg-panel sg-flow-panel">
+    <div class="sg-panel-head">
+      <h2 class="sg-h2">流程示意图</h2>
+      <div class="sg-pills" role="tablist" aria-label="切换示意图步骤"><button type="button" class="sg-step-pill is-active" data-step-btn="0" aria-pressed="true">01 · 01-30 与 02-03 锁定潮博初一下午场</button><button type="button" class="sg-step-pill" data-step-btn="1" aria-pressed="false">02 · 02-01 至 02-04 开通双主卡港澳漫游收短信</button><button type="button" class="sg-step-pill" data-step-btn="2" aria-pressed="false">03 · 按已选 AB 方案跟进英歌舞</button></div>
+    </div>
     <div class="sg-svg-wrap"><div class="sg-svg-frame" data-step-frame="0"><svg viewBox="0 0 520 240" role="img" aria-label="步骤交互示意图"><rect x="0" y="0" width="520" height="240" rx="10" class="gv-bg"></rect><line x1="132" y1="52" x2="142" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="0"><rect x="24" y="20" width="108" height="64" rx="9" class="gv-card-active"></rect><text x="78" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-30 00:00/09:00</text><text x="78" y="64" class="gv-text-title" text-anchor="middle">查约初一潮博票</text></g><line x1="250" y1="52" x2="260" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="1"><rect x="142" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="196" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-03 00:00/09:00</text><text x="196" y="64" class="gv-text-sub" text-anchor="middle">前 3 日补抢复查</text></g><line x1="368" y1="52" x2="378" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="2"><rect x="260" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="314" y="42" class="gv-text-mono" text-anchor="middle">02-01 至 02-04</text><text x="314" y="64" class="gv-text-sub" text-anchor="middle">开漫游+查英歌表</text></g><g class="gv-clickable" data-step-pick="3"><rect x="378" y="20" width="108" height="64" rx="9" class="gv-bad"></rect><text x="432" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-06 16:30:00</text><text x="432" y="64" class="gv-text-sub" text-anchor="middle">潮博内馆停进线</text></g><g class="gv-clickable" data-step-pick="0"><rect x="18" y="112" width="152" height="110" rx="10" class="gv-card-active"></rect><text x="94" y="134" class="gv-text-title" text-anchor="middle">主手机（本人）</text><text x="94" y="160" class="gv-text-sub" text-anchor="middle">小程序加好 2 名联系人</text><text x="94" y="184" class="gv-text-mono" text-anchor="middle">1 单直接约齐 2 张免费票</text></g><g class="gv-clickable" data-step-pick="1"><rect x="184" y="118" width="152" height="98" rx="10" class="gv-sand"></rect><text x="260" y="142" class="gv-text-title" text-anchor="middle">D1 02-06 下午潮博</text><text x="260" y="168" class="gv-text-mono" text-anchor="middle">外馆延至 17:30 闭</text><text x="260" y="192" class="gv-text-sub" text-anchor="middle">内厅 16:30:00 停进</text></g><g class="gv-clickable" data-step-pick="2"><rect x="350" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="426" y="134" class="gv-text-title" text-anchor="middle">伴侣手机（同步）</text><text x="426" y="160" class="gv-text-sub" text-anchor="middle">按 AB 方案区别准备</text><text x="426" y="184" class="gv-text-mono" text-anchor="middle">A 盯本地宝 / B 免盯</text></g><line x1="170" y1="167" x2="184" y2="167" class="gv-line-active"></line><line x1="336" y1="167" x2="350" y2="167" class="gv-line-active"></line></svg></div>
 <div class="sg-svg-frame" data-step-frame="1" hidden><svg viewBox="0 0 520 240" role="img" aria-label="步骤交互示意图"><rect x="0" y="0" width="520" height="240" rx="10" class="gv-bg"></rect><line x1="132" y1="52" x2="142" y2="52" class="gv-line-active"></line><g class="gv-clickable" data-step-pick="0"><rect x="24" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="78" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-30 00:00/09:00</text><text x="78" y="64" class="gv-text-sub" text-anchor="middle">查约初一潮博票</text></g><line x1="250" y1="52" x2="260" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="1"><rect x="142" y="20" width="108" height="64" rx="9" class="gv-card-active"></rect><text x="196" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-03 00:00/09:00</text><text x="196" y="64" class="gv-text-title" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">前 3 日补抢复查</text></g><line x1="368" y1="52" x2="378" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="2"><rect x="260" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="314" y="42" class="gv-text-mono" text-anchor="middle">02-01 至 02-04</text><text x="314" y="64" class="gv-text-sub" text-anchor="middle">开漫游+查英歌表</text></g><g class="gv-clickable" data-step-pick="3"><rect x="378" y="20" width="108" height="64" rx="9" class="gv-bad"></rect><text x="432" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-06 16:30:00</text><text x="432" y="64" class="gv-text-sub" text-anchor="middle">潮博内馆停进线</text></g><g class="gv-clickable" data-step-pick="0"><rect x="18" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="94" y="134" class="gv-text-title" text-anchor="middle">主手机（本人）</text><text x="94" y="160" class="gv-text-sub" text-anchor="middle">小程序加好 2 名联系人</text><text x="94" y="184" class="gv-text-mono" text-anchor="middle">1 单直接约齐 2 张免费票</text></g><g class="gv-clickable" data-step-pick="1"><rect x="184" y="118" width="152" height="98" rx="10" class="gv-card-active"></rect><text x="260" y="142" class="gv-text-title" text-anchor="middle">D1 02-06 下午潮博</text><text x="260" y="168" class="gv-text-mono" text-anchor="middle">外馆延至 17:30 闭</text><text x="260" y="192" class="gv-text-sub" text-anchor="middle">内厅 16:30:00 停进</text></g><g class="gv-clickable" data-step-pick="2"><rect x="350" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="426" y="134" class="gv-text-title" text-anchor="middle">伴侣手机（同步）</text><text x="426" y="160" class="gv-text-sub" text-anchor="middle">按 AB 方案区别准备</text><text x="426" y="184" class="gv-text-mono" text-anchor="middle">A 盯本地宝 / B 免盯</text></g><line x1="170" y1="167" x2="184" y2="167" class="gv-line-active"></line><line x1="336" y1="167" x2="350" y2="167" class="gv-line-active"></line></svg></div>
 <div class="sg-svg-frame" data-step-frame="2" hidden><svg viewBox="0 0 520 240" role="img" aria-label="步骤交互示意图"><rect x="0" y="0" width="520" height="240" rx="10" class="gv-bg"></rect><line x1="132" y1="52" x2="142" y2="52" class="gv-line-active"></line><g class="gv-clickable" data-step-pick="0"><rect x="24" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="78" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-30 00:00/09:00</text><text x="78" y="64" class="gv-text-sub" text-anchor="middle">查约初一潮博票</text></g><line x1="250" y1="52" x2="260" y2="52" class="gv-line-active"></line><g class="gv-clickable" data-step-pick="1"><rect x="142" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="196" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-03 00:00/09:00</text><text x="196" y="64" class="gv-text-sub" text-anchor="middle">前 3 日补抢复查</text></g><line x1="368" y1="52" x2="378" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="2"><rect x="260" y="20" width="108" height="64" rx="9" class="gv-card-active"></rect><text x="314" y="42" class="gv-text-mono" text-anchor="middle">02-01 至 02-04</text><text x="314" y="64" class="gv-text-title" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">开漫游+查英歌表</text></g><g class="gv-clickable" data-step-pick="3"><rect x="378" y="20" width="108" height="64" rx="9" class="gv-bad"></rect><text x="432" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-06 16:30:00</text><text x="432" y="64" class="gv-text-sub" text-anchor="middle">潮博内馆停进线</text></g><g class="gv-clickable" data-step-pick="0"><rect x="18" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="94" y="134" class="gv-text-title" text-anchor="middle">主手机（本人）</text><text x="94" y="160" class="gv-text-sub" text-anchor="middle">小程序加好 2 名联系人</text><text x="94" y="184" class="gv-text-mono" text-anchor="middle">1 单直接约齐 2 张免费票</text></g><g class="gv-clickable" data-step-pick="1"><rect x="184" y="118" width="152" height="98" rx="10" class="gv-sand"></rect><text x="260" y="142" class="gv-text-title" text-anchor="middle">D1 02-06 下午潮博</text><text x="260" y="168" class="gv-text-mono" text-anchor="middle">外馆延至 17:30 闭</text><text x="260" y="192" class="gv-text-sub" text-anchor="middle">内厅 16:30:00 停进</text></g><g class="gv-clickable" data-step-pick="2"><rect x="350" y="112" width="152" height="110" rx="10" class="gv-card-active"></rect><text x="426" y="134" class="gv-text-title" text-anchor="middle">伴侣手机（同步）</text><text x="426" y="160" class="gv-text-sub" text-anchor="middle">按 AB 方案区别准备</text><text x="426" y="184" class="gv-text-mono" text-anchor="middle">A 盯本地宝 / B 免盯</text></g><line x1="170" y1="167" x2="184" y2="167" class="gv-line-active"></line><line x1="336" y1="167" x2="350" y2="167" class="gv-line-active"></line></svg></div></div>
   </section>
-  <section class="sg-panel">
-    <h2 class="sg-h2">操作步骤</h2>
-    <div class="sg-steps-list"><div class="sg-step-card is-active" data-step-card="0" role="button" tabindex="0"><div class="sg-step-head"><span class="sg-step-num">01</span><h3 class="sg-step-title">01-30 与 02-03 锁定潮博初一下午场</h3></div><p class="sg-step-body">微信打开「潮汕历史文化博览中心」官方小程序，预先在常用联系人填好双人身份证信息，01-30 09:00:00（兼查 00:00 及 02-03）约 02-06 下午场，记住内馆 16:30 停进。</p><div class="sg-tags"><span class="sg-tag">每单至多加 2 名随行</span></div></div><div class="sg-step-card" data-step-card="1" role="button" tabindex="0"><div class="sg-step-head"><span class="sg-step-num">02</span><h3 class="sg-step-title">02-01 至 02-04 开通双主卡港澳漫游收短信</h3></div><p class="sg-step-body">用运营商 App 为两部手机的内地主卡开通「港澳台漫游通话与短信功能」（不买贵价漫游流量包，因为赴港只用物理流量副卡，主卡关漫游数据专心收银行验证码）。</p><div class="sg-tags"><span class="sg-tag">收港银短信验证码</span></div></div><div class="sg-step-card" data-step-card="2" role="button" tabindex="0"><div class="sg-step-head"><span class="sg-step-num">03</span><h3 class="sg-step-title">按已选 AB 方案跟进英歌舞</h3></div><p class="sg-step-body">选方案 A 则在 01-28、02-02、02-04 晚刷「汕头本地宝」回复「英歌舞」拉近郊表并小红书/抖音查最新发布；选方案 B 则无需追村居排期，只看 D1 潮博专场。</p><div class="sg-tags"><span class="sg-tag">AB 方案已全站联动</span></div></div></div>
-  </section>
-  <section class="sg-panel"><h2 class="sg-h2">避坑与建议</h2><div class="sg-avoid-grid"><div class="sg-avoid-card is-bad"><div class="sg-avoid-label">✕ 不要这样办</div><div class="sg-avoid-text">忘了开内地卡港澳漫游，到旺角汇丰/中银收不到银行发回内地手机号的短信验证码。</div></div><div class="sg-avoid-card is-good"><div class="sg-avoid-label">✓ 正确做法</div><div class="sg-avoid-text">行前开通免费/零月租港澳台漫游只收短信，到港后副卡走流量、主卡稳收验证码。</div></div></div></section>
   <nav class="sg-footer" aria-label="窗口导航">
     <a class="sg-nav-link" href="./p-20.html">← 上一窗口</a>
-    <a class="sg-nav-primary" href="../index.html#guide=p-22">返回完整行程手帐</a>
+    <a class="sg-nav-primary" href="../index.html#guide=p-22">返回完整手帐</a>
     <a class="sg-nav-link" href="./p-25.html">下一窗口 →</a>
   </nav>
 </main>
@@ -434,6 +487,9 @@ window.__WT_CFG__ = {
       }
     });
   });
+  document.querySelectorAll(".sg-step-more").forEach(function (el) {
+    el.addEventListener("click", function (ev) { ev.stopPropagation(); });
+  });
   document.querySelectorAll("[data-step-pick]").forEach(function (el) {
     el.addEventListener("click", function (ev) {
       ev.stopPropagation();
@@ -450,6 +506,10 @@ window.__WT_CFG__ = {
   var curScene = 0;
   var isFallback = false;
   var autoTimer = null;
+  var tabVideo = document.getElementById("wt-tab-video");
+  var tabSim = document.getElementById("wt-tab-sim");
+  var paneVideo = document.getElementById("wt-pane-video");
+  var paneSim = document.getElementById("wt-pane-sim");
   var states = document.querySelectorAll(".sim-state");
   var navPills = document.querySelectorAll("[data-sim-nav]");
   var chapBtns = document.querySelectorAll("[data-vid-seek]");
@@ -458,17 +518,32 @@ window.__WT_CFG__ = {
   var fbBtn = document.getElementById("wt-btn-fallback");
   var autoBtn = document.getElementById("wt-btn-autoplay");
   var resetBtn = document.getElementById("wt-btn-reset");
+  var offlineSimBtn = document.getElementById("wt-btn-offline-sim");
   var finger = document.getElementById("wt-finger");
   var screenEl = document.getElementById("wt-phone-screen");
   var videoEl = document.getElementById("wt-video");
   var offlineEl = document.getElementById("wt-video-offline");
+
+  function setStageTab(tab) {
+    var showSim = tab === "sim";
+    if (paneVideo) paneVideo.hidden = showSim;
+    if (paneSim) paneSim.hidden = !showSim;
+    if (tabVideo) {
+      tabVideo.classList.toggle("is-active", !showSim);
+      tabVideo.setAttribute("aria-selected", showSim ? "false" : "true");
+    }
+    if (tabSim) {
+      tabSim.classList.toggle("is-active", showSim);
+      tabSim.setAttribute("aria-selected", showSim ? "true" : "false");
+    }
+  }
 
   function stopAuto() {
     if (autoTimer) {
       window.clearTimeout(autoTimer);
       autoTimer = null;
     }
-    if (autoBtn) autoBtn.textContent = "▶ 自动演示全流程";
+    if (autoBtn) autoBtn.textContent = "▶ 自动";
   }
 
   function showPhase(sceneKey, phase) {
@@ -489,7 +564,7 @@ window.__WT_CFG__ = {
     stopAuto();
     isFallback = false;
     curScene = Math.max(0, Math.min(cfg.scenes.length - 1, Number(idx) || 0));
-    if (fbBtn) fbBtn.classList.remove("is-active");
+    if (fbBtn) fbBtn.classList.remove("is-fallback-on");
     if (resetBtn) resetBtn.hidden = curScene === 0;
     if (finger) {
       finger.classList.remove("is-show");
@@ -504,7 +579,7 @@ window.__WT_CFG__ = {
     });
     var sc = cfg.scenes[curScene];
     if (capTitle) capTitle.textContent = sc.caption;
-    if (capSub) capSub.textContent = sc.subcap + "（点手机红框高亮处继续）";
+    if (capSub) capSub.textContent = sc.subcap;
     if (syncOutside !== false) syncStepOutside(sc.stepIdx);
   }
 
@@ -514,11 +589,12 @@ window.__WT_CFG__ = {
       setScene(curScene, true);
       return;
     }
+    setStageTab("sim");
     isFallback = true;
-    if (fbBtn) fbBtn.classList.add("is-active");
+    if (fbBtn) fbBtn.classList.add("is-fallback-on");
     if (resetBtn) resetBtn.hidden = false;
     showPhase("fallback", "fallback");
-    if (capTitle) capTitle.textContent = "异常演练与兜底对策";
+    if (capTitle) capTitle.textContent = "异常兜底对策";
     if (capSub) capSub.textContent = cfg.fallbackCaption || "";
   }
 
@@ -563,7 +639,7 @@ window.__WT_CFG__ = {
     }
     isFallback = false;
     curScene = idx;
-    if (fbBtn) fbBtn.classList.remove("is-active");
+    if (fbBtn) fbBtn.classList.remove("is-fallback-on");
     showPhase(idx, "pre");
     navPills.forEach(function (el) {
       el.classList.toggle("is-active", Number(el.getAttribute("data-sim-nav")) === idx);
@@ -581,20 +657,26 @@ window.__WT_CFG__ = {
     }, 850);
   }
 
+  if (tabVideo) tabVideo.addEventListener("click", function () { setStageTab("video"); });
+  if (tabSim) tabSim.addEventListener("click", function () { setStageTab("sim"); });
+  if (offlineSimBtn) offlineSimBtn.addEventListener("click", function () { setStageTab("sim"); setScene(0, true); });
+
   navPills.forEach(function (el) {
     el.addEventListener("click", function () {
+      setStageTab("sim");
       setScene(el.getAttribute("data-sim-nav"), true);
     });
   });
 
   if (fbBtn) fbBtn.addEventListener("click", toggleFallback);
-  if (resetBtn) resetBtn.addEventListener("click", function () { setScene(0, true); });
+  if (resetBtn) resetBtn.addEventListener("click", function () { setStageTab("sim"); setScene(0, true); });
   if (autoBtn) {
     autoBtn.addEventListener("click", function () {
+      setStageTab("sim");
       if (autoTimer) {
         stopAuto();
       } else {
-        autoBtn.textContent = "⏸ 暂停自动演示";
+        autoBtn.textContent = "⏸ 暂停";
         runAutoStep(0);
       }
     });
@@ -616,6 +698,7 @@ window.__WT_CFG__ = {
     btn.addEventListener("click", function () {
       var ts = Number(btn.getAttribute("data-vid-seek")) || 0;
       var sIdx = Number(btn.getAttribute("data-sim-nav-sync")) || 0;
+      setStageTab("video");
       setScene(sIdx, true);
       if (videoEl) {
         try {
