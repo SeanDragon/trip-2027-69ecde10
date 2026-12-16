@@ -1,17 +1,35 @@
-const CACHE_NAME = "trip-pwa-494727f7";
-const PRECACHE_URLS = [
-  "./",
-  "./index.html",
+const CACHE_NAME = "trip-pwa-e252b227";
+const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
   "./icon-192.png",
   "./icon-512.png"
 ];
 
+async function fetchFresh(urlStr) {
+  const u = new URL(urlStr, self.location.href);
+  u.searchParams.set("_swv", CACHE_NAME);
+  const resp = await fetch(new Request(u.href, { cache: "no-store" }));
+  if (!resp || !resp.ok) {
+    throw new Error("Precache fetch failed: " + urlStr + " (" + (resp ? resp.status : "no_resp") + ")");
+  }
+  return resp;
+}
+
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS)).then(() => self.skipWaiting())
-  );
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const indexResp = await fetchFresh("./index.html");
+    await cache.put(new URL("./index.html", self.location.href).href, indexResp.clone());
+    await cache.put(new URL("./", self.location.href).href, indexResp.clone());
+    await Promise.all(
+      PRECACHE_ASSETS.map(async (asset) => {
+        const resp = await fetchFresh(asset);
+        await cache.put(new URL(asset, self.location.href).href, resp);
+      })
+    );
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener("activate", (event) => {
@@ -40,8 +58,15 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (reqUrl.pathname.endsWith("/version.json")) {
+  if (reqUrl.pathname.endsWith("/version.json") || reqUrl.searchParams.has("_swv")) {
     event.respondWith(fetch(req, { cache: "no-store" }));
+    return;
+  }
+
+  if (req.mode === "navigate" && reqUrl.searchParams.has("v")) {
+    event.respondWith(
+      fetch(req, { cache: "no-store" }).catch(() => caches.match("./index.html").then((fb) => fb || Response.error()))
+    );
     return;
   }
 
