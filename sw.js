@@ -1,9 +1,20 @@
-const CACHE_NAME = "trip-pwa-70cb7713";
+const CACHE_NAME = "trip-pwa-3cbffcbf";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
   "./icon-192.png",
-  "./icon-512.png"
+  "./icon-512.png",
+  "./guides/p-5.html",
+  "./guides/p-15.html",
+  "./guides/p-24.html",
+  "./guides/p-14.html",
+  "./guides/p-16.html",
+  "./guides/p-17.html",
+  "./guides/p-19.html",
+  "./guides/p-20.html",
+  "./guides/p-22.html",
+  "./guides/p-25.html",
+  "./guides/p-6.html"
 ];
 
 async function fetchFresh(urlStr) {

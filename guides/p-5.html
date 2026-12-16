@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#164E63">
+<link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
+<title>01-02 00:00:00 汇丰 eTicketing 锁旺角 02-10 14:00:00 备用号 · 抢票图文指南</title>
+<style>
+:root{
+  --bg:#F6F4EF;
+  --card:#FFFFFF;
+  --subtle:#ECE8DF;
+  --ink:#182226;
+  --sub:#526066;
+  --muted:#768288;
+  --inv:#FFFFFF;
+  --line:#DBD5C9;
+  --line-s:#B8B0A0;
+  --brand:#164E63;
+  --brand-h:#0F3B4C;
+  --brand-tint:#E6F0F3;
+  --sand:#7A542E;
+  --sand-tint:#F6EFE6;
+  --err:#9E2A2B;
+  --err-tint:#FDF2F2;
+  --ok-bg:#E6F3EC;
+  --ok-ink:#245E3E;
+  --gv-canvas:#FAF8F3;
+  --gv-phone:#233138;
+  --gv-phone-screen:#FFFFFF;
+  --gv-ok-bg:#E6F3EC;
+  --gv-ok-ink:#245E3E;
+  --gv-warn-bg:#FBF2E4;
+  --font-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --font-mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--ink);font-family:var(--font-sans)}
+.sg-wrap{max-width:760px;margin:0 auto;padding:16px 16px 36px;display:flex;flex-direction:column;gap:14px}
+.sg-top-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.sg-top-badges{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.sg-kicker{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--brand);color:var(--inv);font-size:12px;font-weight:700}
+.sg-idx{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--sub);font-family:var(--font-mono);font-size:12px;font-weight:700}
+.sg-cd{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--sand-tint);border:1px solid var(--sand);color:var(--sand);font-family:var(--font-mono);font-size:12px;font-weight:700}
+.sg-home-link{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);font-size:12.5px;font-weight:700;text-decoration:none}
+.sg-home-link:hover{background:var(--brand);color:var(--inv)}
+.sg-title{margin:0;font-size:22px;line-height:1.35;font-weight:800;color:var(--ink)}
+.sg-meta-box{background:var(--sand-tint);border:1px solid var(--line);border-radius:12px;padding:10px 13px;font-size:13.5px;line-height:1.55;color:var(--ink)}
+.sg-meta-box strong{color:var(--sand);display:block;margin-bottom:2px;font-family:var(--font-mono);font-size:13px}
+.sg-eli5{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:11px 14px;font-size:14.5px;line-height:1.6;color:var(--ink)}
+.sg-eli5 strong{color:var(--brand)}
+.sg-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:11px}
+.sg-h2{margin:0;font-size:15px;font-weight:700;color:var(--brand)}
+.sg-pills{display:flex;flex-wrap:wrap;gap:6px}
+.sg-step-pill{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.sg-step-pill.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
+.sg-svg-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--gv-canvas)}
+.sg-svg-frame svg{display:block;width:100%;height:auto}
+.sg-svg-frame[hidden]{display:none}
+.sg-steps-list{display:flex;flex-direction:column;gap:9px}
+.sg-step-card{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px 14px;cursor:pointer;transition:border-color 0.15s ease,background-color 0.15s ease}
+.sg-step-card.is-active{background:var(--brand-tint);border:1.5px solid var(--brand)}
+.sg-step-head{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.sg-step-num{min-width:26px;height:24px;padding:0 7px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.sg-step-title{margin:0;font-size:15.5px;font-weight:700;color:var(--ink)}
+.sg-step-body{margin:0;font-size:14px;line-height:1.62;color:var(--ink)}
+.sg-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.sg-tag{display:inline-flex;align-items:center;padding:2px 8px;border-radius:7px;background:var(--subtle);color:var(--sub);font-family:var(--font-mono);font-size:12px;font-weight:600}
+.sg-avoid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sg-avoid-card{border-radius:12px;padding:11px 13px;border:1px solid var(--line);font-size:13.5px;line-height:1.55}
+.sg-avoid-card.is-bad{background:var(--err-tint);border-color:var(--err)}
+.sg-avoid-card.is-good{background:var(--ok-bg);border-color:var(--ok-ink)}
+.sg-avoid-label{font-size:12.5px;font-weight:700;margin-bottom:4px}
+.sg-avoid-card.is-bad .sg-avoid-label{color:var(--err)}
+.sg-avoid-card.is-good .sg-avoid-label{color:var(--ok-ink)}
+.sg-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
+.sg-nav-link,.sg-nav-primary{display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;border-radius:10px;font-size:13px;font-weight:700;text-decoration:none}
+.sg-nav-link{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.sg-nav-primary{background:var(--brand);border:1px solid var(--brand);color:var(--inv)}
+.sg-nav-muted{font-size:12.5px;color:var(--muted)}
+.gv-bg{fill:var(--gv-canvas);}
+.gv-card{fill:var(--card);stroke:var(--line-s);stroke-width:1.4;}
+.gv-card-active{fill:var(--brand-tint);stroke:var(--brand);stroke-width:2.4;}
+.gv-phone-body{fill:var(--gv-phone);stroke:var(--ink);stroke-width:1.5;}
+.gv-phone-screen{fill:var(--gv-phone-screen);stroke:var(--line);stroke-width:1;}
+.gv-node{fill:var(--card);stroke:var(--line-s);stroke-width:1.8;}
+.gv-node-active{fill:var(--brand);stroke:var(--brand);stroke-width:2.2;}
+.gv-ok{fill:var(--gv-ok-bg);stroke:var(--gv-ok-ink);stroke-width:1.6;}
+.gv-bad{fill:var(--err-tint);stroke:var(--err);stroke-width:1.6;}
+.gv-sand{fill:var(--gv-warn-bg);stroke:var(--sand);stroke-width:1.6;}
+.gv-harbour{fill:var(--brand-tint);stroke:var(--brand);stroke-width:1.8;}
+.gv-line{fill:none;stroke:var(--line-s);stroke-width:2;stroke-linecap:round;}
+.gv-line-dash{fill:none;stroke:var(--sand);stroke-width:2;stroke-dasharray:5 4;stroke-linecap:round;}
+.gv-line-active{fill:none;stroke:var(--brand);stroke-width:2.8;stroke-linecap:round;}
+.gv-text-title{font-family:var(--font-sans);font-size:12.5px;font-weight:700;fill:var(--ink);}
+.gv-text-sub{font-family:var(--font-sans);font-size:11px;font-weight:600;fill:var(--sub);}
+.gv-text-mono{font-family:var(--font-mono);font-size:10.5px;font-weight:700;fill:var(--brand);}
+.gv-text-inv{font-family:var(--font-sans);font-size:12px;font-weight:700;fill:var(--inv);}
+.gv-text-ok{font-family:var(--font-sans);font-size:11px;font-weight:700;fill:var(--gv-ok-ink);}
+.gv-text-bad{font-family:var(--font-sans);font-size:11px;font-weight:700;fill:var(--err);}
+.gv-clickable,[data-step-pick]{cursor:pointer;}
+@media (max-width:600px){
+  .sg-wrap{padding:12px 12px 28px}
+  .sg-title{font-size:19px}
+  .sg-avoid-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="sg-wrap">
+  <div class="sg-top-bar">
+    <div class="sg-top-badges">
+      <span class="sg-kicker">阶段二 · 零点秒抢</span>
+      <span class="sg-idx">01 / 11</span>
+      <span class="sg-cd" id="sg-countdown">计算倒计时...</span>
+    </div>
+    <a class="sg-home-link" href="../index.html#guide=p-5">打开完整手帐 →</a>
+  </div>
+  <h1 class="sg-title">01-02 00:00:00 汇丰 eTicketing 锁旺角 02-10 14:00:00 备用号</h1>
+  <div class="sg-meta-box"><strong>2027-01-02 00:00:00 · 汇丰旺角 eTicketing 首放</strong>提前于 01-01 23:59:30 就位，分双人手机锁 02-10 14:00:00 整点号</div>
+  <div class="sg-eli5"><strong>一句话看懂：</strong>这是汇丰人工兜底号：提前 30 个营业日在 01-02 零点放号，两人各用自己手机锁 02-10 下午 2 点，防止当天数码开户拥堵。</div>
+  <section class="sg-panel">
+    <h2 class="sg-h2">流程示意图与分步切换</h2>
+    <div class="sg-pills" role="tablist" aria-label="切换示意图步骤"><button type="button" class="sg-step-pill is-active" data-step-btn="0" aria-pressed="true">01 · 23:59:30 双人手机预填信息</button><button type="button" class="sg-step-pill" data-step-btn="1" aria-pressed="false">02 · 01-02 00:00:00 抢 14:00:00 整点</button><button type="button" class="sg-step-pill" data-step-btn="2" aria-pressed="false">03 · 存二维码并记牢退改与签到红线</button></div>
+    <div class="sg-svg-wrap"><div class="sg-svg-frame" data-step-frame="0"><svg viewBox="0 0 520 240" role="img" aria-label="步骤交互示意图"><rect x="0" y="0" width="520" height="240" rx="10" class="gv-bg"></rect><line x1="132" y1="52" x2="142" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="0"><rect x="24" y="20" width="108" height="64" rx="9" class="gv-card-active"></rect><text x="78" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-01 23:59:30</text><text x="78" y="64" class="gv-text-title" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">预开页填姓名手机</text></g><line x1="250" y1="52" x2="260" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="1"><rect x="142" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="196" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-02 00:00:00</text><text x="196" y="64" class="gv-text-sub" text-anchor="middle">首放抢 14:00 档</text></g><line x1="368" y1="52" x2="378" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="2"><rect x="260" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="314" y="42" class="gv-text-mono" text-anchor="middle">01-03 / 01-04</text><text x="314" y="64" class="gv-text-sub" text-anchor="middle">批处理顺延复查</text></g><g class="gv-clickable" data-step-pick="3"><rect x="378" y="20" width="108" height="64" rx="9" class="gv-bad"></rect><text x="432" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-10 13:45–14:15</text><text x="432" y="64" class="gv-text-sub" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">法定签到 30 分窗</text></g><g class="gv-clickable" data-step-pick="0"><rect x="18" y="112" width="152" height="110" rx="10" class="gv-card-active"></rect><text x="94" y="134" class="gv-text-title" text-anchor="middle">主手机（本人）</text><text x="94" y="160" class="gv-text-sub" text-anchor="middle">男方本人手机约 1 份</text><text x="94" y="184" class="gv-text-mono" text-anchor="middle">选九龙→旺角(673号)</text></g><g class="gv-clickable" data-step-pick="1"><rect x="184" y="118" width="152" height="98" rx="10" class="gv-sand"></rect><text x="260" y="142" class="gv-text-title" text-anchor="middle">2027-02-10 周三</text><text x="260" y="168" class="gv-text-mono" text-anchor="middle">下午 02:00 (14:00)</text><text x="260" y="192" class="gv-text-sub" text-anchor="middle" textLength="138" lengthAdjust="spacingAndGlyphs">仅 09:00–16:00 8 整点</text></g><g class="gv-clickable" data-step-pick="2"><rect x="350" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="426" y="134" class="gv-text-title" text-anchor="middle">伴侣手机（同步）</text><text x="426" y="160" class="gv-text-sub" text-anchor="middle">女方本人手机约 1 份</text><text x="426" y="184" class="gv-text-mono" text-anchor="middle">截二维码填入记录夹</text></g><line x1="170" y1="167" x2="184" y2="167" class="gv-line-active"></line><line x1="336" y1="167" x2="350" y2="167" class="gv-line-active"></line></svg></div>
+<div class="sg-svg-frame" data-step-frame="1" hidden><svg viewBox="0 0 520 240" role="img" aria-label="步骤交互示意图"><rect x="0" y="0" width="520" height="240" rx="10" class="gv-bg"></rect><line x1="132" y1="52" x2="142" y2="52" class="gv-line-active"></line><g class="gv-clickable" data-step-pick="0"><rect x="24" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="78" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-01 23:59:30</text><text x="78" y="64" class="gv-text-sub" text-anchor="middle">预开页填姓名手机</text></g><line x1="250" y1="52" x2="260" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="1"><rect x="142" y="20" width="108" height="64" rx="9" class="gv-card-active"></rect><text x="196" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-02 00:00:00</text><text x="196" y="64" class="gv-text-title" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">首放抢 14:00 档</text></g><line x1="368" y1="52" x2="378" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="2"><rect x="260" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="314" y="42" class="gv-text-mono" text-anchor="middle">01-03 / 01-04</text><text x="314" y="64" class="gv-text-sub" text-anchor="middle">批处理顺延复查</text></g><g class="gv-clickable" data-step-pick="3"><rect x="378" y="20" width="108" height="64" rx="9" class="gv-bad"></rect><text x="432" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-10 13:45–14:15</text><text x="432" y="64" class="gv-text-sub" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">法定签到 30 分窗</text></g><g class="gv-clickable" data-step-pick="0"><rect x="18" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="94" y="134" class="gv-text-title" text-anchor="middle">主手机（本人）</text><text x="94" y="160" class="gv-text-sub" text-anchor="middle">男方本人手机约 1 份</text><text x="94" y="184" class="gv-text-mono" text-anchor="middle">选九龙→旺角(673号)</text></g><g class="gv-clickable" data-step-pick="1"><rect x="184" y="118" width="152" height="98" rx="10" class="gv-card-active"></rect><text x="260" y="142" class="gv-text-title" text-anchor="middle">2027-02-10 周三</text><text x="260" y="168" class="gv-text-mono" text-anchor="middle">下午 02:00 (14:00)</text><text x="260" y="192" class="gv-text-sub" text-anchor="middle" textLength="138" lengthAdjust="spacingAndGlyphs">仅 09:00–16:00 8 整点</text></g><g class="gv-clickable" data-step-pick="2"><rect x="350" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="426" y="134" class="gv-text-title" text-anchor="middle">伴侣手机（同步）</text><text x="426" y="160" class="gv-text-sub" text-anchor="middle">女方本人手机约 1 份</text><text x="426" y="184" class="gv-text-mono" text-anchor="middle">截二维码填入记录夹</text></g><line x1="170" y1="167" x2="184" y2="167" class="gv-line-active"></line><line x1="336" y1="167" x2="350" y2="167" class="gv-line-active"></line></svg></div>
+<div class="sg-svg-frame" data-step-frame="2" hidden><svg viewBox="0 0 520 240" role="img" aria-label="步骤交互示意图"><rect x="0" y="0" width="520" height="240" rx="10" class="gv-bg"></rect><line x1="132" y1="52" x2="142" y2="52" class="gv-line-active"></line><g class="gv-clickable" data-step-pick="0"><rect x="24" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="78" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-01 23:59:30</text><text x="78" y="64" class="gv-text-sub" text-anchor="middle">预开页填姓名手机</text></g><line x1="250" y1="52" x2="260" y2="52" class="gv-line-active"></line><g class="gv-clickable" data-step-pick="1"><rect x="142" y="20" width="108" height="64" rx="9" class="gv-card"></rect><text x="196" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">01-02 00:00:00</text><text x="196" y="64" class="gv-text-sub" text-anchor="middle">首放抢 14:00 档</text></g><line x1="368" y1="52" x2="378" y2="52" class="gv-line"></line><g class="gv-clickable" data-step-pick="2"><rect x="260" y="20" width="108" height="64" rx="9" class="gv-card-active"></rect><text x="314" y="42" class="gv-text-mono" text-anchor="middle">01-03 / 01-04</text><text x="314" y="64" class="gv-text-title" text-anchor="middle">批处理顺延复查</text></g><g class="gv-clickable" data-step-pick="3"><rect x="378" y="20" width="108" height="64" rx="9" class="gv-bad"></rect><text x="432" y="42" class="gv-text-mono" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">02-10 13:45–14:15</text><text x="432" y="64" class="gv-text-sub" text-anchor="middle" textLength="98" lengthAdjust="spacingAndGlyphs">法定签到 30 分窗</text></g><g class="gv-clickable" data-step-pick="0"><rect x="18" y="112" width="152" height="110" rx="10" class="gv-card"></rect><text x="94" y="134" class="gv-text-title" text-anchor="middle">主手机（本人）</text><text x="94" y="160" class="gv-text-sub" text-anchor="middle">男方本人手机约 1 份</text><text x="94" y="184" class="gv-text-mono" text-anchor="middle">选九龙→旺角(673号)</text></g><g class="gv-clickable" data-step-pick="1"><rect x="184" y="118" width="152" height="98" rx="10" class="gv-sand"></rect><text x="260" y="142" class="gv-text-title" text-anchor="middle">2027-02-10 周三</text><text x="260" y="168" class="gv-text-mono" text-anchor="middle">下午 02:00 (14:00)</text><text x="260" y="192" class="gv-text-sub" text-anchor="middle" textLength="138" lengthAdjust="spacingAndGlyphs">仅 09:00–16:00 8 整点</text></g><g class="gv-clickable" data-step-pick="2"><rect x="350" y="112" width="152" height="110" rx="10" class="gv-card-active"></rect><text x="426" y="134" class="gv-text-title" text-anchor="middle">伴侣手机（同步）</text><text x="426" y="160" class="gv-text-sub" text-anchor="middle">女方本人手机约 1 份</text><text x="426" y="184" class="gv-text-mono" text-anchor="middle">截二维码填入记录夹</text></g><line x1="170" y1="167" x2="184" y2="167" class="gv-line-active"></line><line x1="336" y1="167" x2="350" y2="167" class="gv-line-active"></line></svg></div></div>
+  </section>
+  <section class="sg-panel">
+    <h2 class="sg-h2">操作步骤</h2>
+    <div class="sg-steps-list"><div class="sg-step-card is-active" data-step-card="0" role="button" tabindex="0"><div class="sg-step-head"><span class="sg-step-num">01</span><h3 class="sg-step-title">23:59:30 双人手机预填信息</h3></div><p class="sg-step-body">进入汇丰香港官网 eTicketing 简体预约页，区域选「九龙」、网点选「旺角分行（弥敦道 673 号，分馆编号 84）」、服务选「开户预约服务（编号 12）」，填好已开港澳漫游的内地手机号。</p><div class="sg-tags"><span class="sg-tag">不可一人代两人约</span></div></div><div class="sg-step-card" data-step-card="1" role="button" tabindex="0"><div class="sg-step-head"><span class="sg-step-num">02</span><h3 class="sg-step-title">01-02 00:00:00 抢 14:00:00 整点</h3></div><p class="sg-step-body">日期选 2027-02-10，周三仅开放 09:00–16:00 八个整点档，准点刷新直点「下午 02:00（14:00）」，紧接雅兰中心午餐。若因跨日批处理未放出，顺延于 01-03 00:00 与首个营业日 01-04 09:00 复查。</p><div class="sg-tags"><span class="sg-tag">14:00 满则改抢 15:00</span></div></div><div class="sg-step-card" data-step-card="2" role="button" tabindex="0"><div class="sg-step-head"><span class="sg-step-num">03</span><h3 class="sg-step-title">存二维码并记牢退改与签到红线</h3></div><p class="sg-step-body">提交成功后立即截图保存预约二维码并把确认号填入本页记录夹。最晚可于 02-10 09:00:00（提前 5 小时）免费修改或取消；现场须在 13:45:00–14:15:00 前后 15 分钟内扫码签到。</p><div class="sg-tags"><span class="sg-tag">02-10 09:00 前可取消</span><span class="sg-tag">13:45–14:15 签到</span></div></div></div>
+  </section>
+  <section class="sg-panel"><h2 class="sg-h2">避坑与建议</h2><div class="sg-avoid-grid"><div class="sg-avoid-card is-bad"><div class="sg-avoid-label">✕ 不要这样办</div><div class="sg-avoid-text">一人用同一手机号帮两人连约，或当天迟到超过 14:15:00 导致预约作废。</div></div><div class="sg-avoid-card is-good"><div class="sg-avoid-label">✓ 正确做法</div><div class="sg-avoid-text">双人各自手机独立锁定 14:00:00 整点号，当天 13:45 前提前到 673 号扫码。</div></div></div></section>
+  <nav class="sg-footer" aria-label="窗口导航">
+    <span class="sg-nav-muted">已是第 1 项窗口</span>
+    <a class="sg-nav-primary" href="../index.html#guide=p-5">返回完整行程手帐</a>
+    <a class="sg-nav-link" href="./p-15.html">下一窗口 →</a>
+  </nav>
+</main>
+<script>
+(function () {
+  var targetIso = "2027-01-02T00:00:00+08:00";
+  var cdEl = document.getElementById("sg-countdown");
+  function tickCd() {
+    if (!cdEl) return;
+    var diff = Date.parse(targetIso) - Date.now();
+    if (isNaN(diff)) { cdEl.textContent = "定时提醒"; return; }
+    if (diff <= 0) { cdEl.textContent = "窗口已开启（请查备选或补票）"; return; }
+    var sec = Math.floor(diff / 1000);
+    var d = Math.floor(sec / 86400);
+    var h = Math.floor((sec % 86400) / 3600);
+    var m = Math.floor((sec % 3600) / 60);
+    var s = sec % 60;
+    cdEl.textContent = "距开抢 " + d + " 天 " + String(h).padStart(2, "0") + ":" + String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+  }
+  tickCd();
+  window.setInterval(tickCd, 1000);
+
+  var stepCount = 3;
+  var pills = document.querySelectorAll("[data-step-btn]");
+  var cards = document.querySelectorAll("[data-step-card]");
+  var frames = document.querySelectorAll("[data-step-frame]");
+  function setActiveStep(rawIdx) {
+    var idx = Math.max(0, Math.min(Math.max(0, stepCount - 1), Number(rawIdx) || 0));
+    pills.forEach(function (el) {
+      var act = Number(el.getAttribute("data-step-btn")) === idx;
+      el.classList.toggle("is-active", act);
+      el.setAttribute("aria-pressed", act ? "true" : "false");
+    });
+    cards.forEach(function (el) {
+      var act = Number(el.getAttribute("data-step-card")) === idx;
+      el.classList.toggle("is-active", act);
+    });
+    frames.forEach(function (el) {
+      el.hidden = Number(el.getAttribute("data-step-frame")) !== idx;
+    });
+  }
+  pills.forEach(function (el) {
+    el.addEventListener("click", function () { setActiveStep(el.getAttribute("data-step-btn")); });
+  });
+  cards.forEach(function (el) {
+    el.addEventListener("click", function () { setActiveStep(el.getAttribute("data-step-card")); });
+    el.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        setActiveStep(el.getAttribute("data-step-card"));
+      }
+    });
+  });
+  document.querySelectorAll("[data-step-pick]").forEach(function (el) {
+    el.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      setActiveStep(el.getAttribute("data-step-pick"));
+    });
+  });
+})();
+</script>
+</body>
+</html>

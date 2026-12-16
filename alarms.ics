@@ -21,9 +21,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:trip2027-task-p-5@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270102T000000
 DTEND;TZID=Asia/Shanghai:20270102T001500
@@ -48,8 +48,9 @@ DESCRIPTION:提前于 01-01 23:59:30 就位，分双人手机锁 02-10 14:0
  用同一手机号帮两人连约，或当天迟到超过 14:15:00 导致
  预约作废。\n建议：双人各自手机独立锁定 14:00:00 整点
  号，当天 13:45 前提前到 673 号扫码。\n图文引导：https://s
- eandragon.github.io/trip-2027-69ecde10/#guide=p-5
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-5
+ eandragon.github.io/trip-2027-69ecde10/guides/p-5.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-5.ht
+ ml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -65,9 +66,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-15@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270105T100000
 DTEND;TZID=Asia/Shanghai:20270105T101500
@@ -91,9 +92,10 @@ DESCRIPTION:备选窗口 01-12 10:00:00，锁定 02-11 10:00:00 标准门
  2 月出发前一周才想起来买香港故宫，或者错买成下午场
  耽误圆方午餐和 M+。\n建议：01-05 10:00:00 拿下 02-11 早上 1
  0:00–11:00 场标准票，早上逛故宫、中午圆方吃饭歇脚。\
- n图文引导：https://seandragon.github.io/trip-2027-69ecde10/#guide=p-1
- 5
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-15
+ n图文引导：https://seandragon.github.io/trip-2027-69ecde10/guides/p-1
+ 5.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-15.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -109,9 +111,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-24@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270123T090000
 DTEND;TZID=Asia/Shanghai:20270123T091500
@@ -135,8 +137,9 @@ DESCRIPTION:参考 2026 年提前约 15 天放号节奏；未约可于海
  票的主观赏区门口才发现必须提前线上约码。\n建议：想
  进前排就在 01-23 09:00 约码，不想挤就选外围岸线远观或
  吃罢早休。\n图文引导：https://seandragon.github.io/trip-2027-69e
- cde10/#guide=p-24
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-24
+ cde10/guides/p-24.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-24.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -152,9 +155,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-14@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270123T091500
 DTEND;TZID=Asia/Shanghai:20270123T092500
@@ -177,9 +180,10 @@ DESCRIPTION:提前于 09:14:30 就位；备选 07:58 T5690\n说明：正月
  没分清深圳北 09:15 起售而按早晨 8 点干等，或者误买到
  离市区 20 公里的汕头南却不知情。\n建议：09:15 准点抢
  直达市区汕头站的 T6348，下车打车 4.6 公里即达海润酒店
- 。\n图文引导：https://seandragon.github.io/trip-2027-69ecde10/#guide
- =p-14
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-14
+ 。\n图文引导：https://seandragon.github.io/trip-2027-69ecde10/guides
+ /p-14.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-14.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -195,9 +199,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-16@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270126T083000
 DTEND;TZID=Asia/Shanghai:20270126T084000
@@ -220,8 +224,9 @@ DESCRIPTION:提前于 08:29:30 就位；同窗口备选 10:00 G1176（148
  开 12306，忘了汕头站是早上 08:30:00 就起售。\n建议：08:29
  :30 守在屏幕前同抢 G1176 与 T5689，既稳拿早班又大概率省
   142 元。\n图文引导：https://seandragon.github.io/trip-2027-69ecde1
- 0/#guide=p-16
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-16
+ 0/guides/p-16.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-16.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -237,9 +242,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-17@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270127T080000
 DTEND;TZID=Asia/Shanghai:20270127T141500
@@ -264,8 +269,9 @@ DESCRIPTION:00:00 中银旺角首窗、08:00 西九龙 T5770、14:00 福田
  个下午 14:00 的闹钟，结果错过早上 08:00 西九龙回程放票
  。\n建议：01-27 和 01-28 两天按 08:00（返程）和 14:00（去
  程）四轮全量锁稳。\n图文引导：https://seandragon.github.io/t
- rip-2027-69ecde10/#guide=p-17
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-17
+ rip-2027-69ecde10/guides/p-17.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-17.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -281,9 +287,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-19@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270128T080000
 DTEND;TZID=Asia/Shanghai:20270128T201000
@@ -305,8 +311,9 @@ DESCRIPTION:08:00 抢 T5832、14:00 抢 T5709、20:00 复核 HU7705 起飞
  现带去深圳的伴手礼超重或把充电宝塞进了托运箱。\n建
  议：提前一周按 20kg 托运 + 7kg 手提尺寸分好箱，充电宝
  与香港办卡资料全程随身带。\n图文引导：https://seandragon
- .github.io/trip-2027-69ecde10/#guide=p-19
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-19
+ .github.io/trip-2027-69ecde10/guides/p-19.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-19.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -322,9 +329,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-20@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270129T091500
 DTEND;TZID=Asia/Shanghai:20270129T141500
@@ -348,8 +355,9 @@ DESCRIPTION:09:15:00 深圳北抢 G302/G98（即时候补），14:00:00 福
  者买了兜底票忘了退掉多余候补单。\n建议：09:15 抢/候
  补深圳北，14:00 备福田 T1052，最终确保双人同站同车并
  录入 D7 分支。\n图文引导：https://seandragon.github.io/trip-2027
- -69ecde10/#guide=p-20
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-20
+ -69ecde10/guides/p-20.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-20.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -365,9 +373,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-22@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270130T090000
 DTEND;TZID=Asia/Shanghai:20270130T091500
@@ -392,8 +400,9 @@ DESCRIPTION:提前填妥双人身份证与内地手机号（内馆 16:30:00
  回内地手机号的短信验证码。\n建议：行前开通免费/零
  月租港澳台漫游只收短信，到港后副卡走流量、主卡稳
  收验证码。\n图文引导：https://seandragon.github.io/trip-2027-69e
- cde10/#guide=p-22
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-22
+ cde10/guides/p-22.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-22.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -409,9 +418,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-25@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270202T100000
 DTEND;TZID=Asia/Shanghai:20270202T101500
@@ -436,8 +445,9 @@ DESCRIPTION:提前于 09:59:30 就位约 20:00:00 场次；未约可赴莲
  场核心区，结果门口只认预约码。\n建议：02-02 10:00 约妥
   20:00 场二维码，万一约满就从容在外围或莲花山顶免约
  观赏。\n图文引导：https://seandragon.github.io/trip-2027-69ecde10/
- #guide=p-25
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-25
+ guides/p-25.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-25.h
+ tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -453,9 +463,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-6@chaoshan
-DTSTAMP:20261216T162956Z
-LAST-MODIFIED:20261216T162956Z
-SEQUENCE:1
+DTSTAMP:20261216T163917Z
+LAST-MODIFIED:20261216T163917Z
+SEQUENCE:2
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270204T113000
 DTEND;TZID=Asia/Shanghai:20270204T114500
@@ -477,8 +487,9 @@ DESCRIPTION:02-05 10:30:00 网上停办、10:50:00 首都 T2 托运截载\n
  备选 G97]\n避坑：10:40 才慢悠悠进首都 T2 排队托运，遇春
  节客流极易错过 10:50:00 截载线。\n建议：09:00–09:10 坐独
  享顺风车出发，10:00 前从容到 T2 办理行李托运。\n图文
- 引导：https://seandragon.github.io/trip-2027-69ecde10/#guide=p-6
-URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-6
+ 引导：https://seandragon.github.io/trip-2027-69ecde10/guides/p-6.html
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-6.ht
+ ml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
