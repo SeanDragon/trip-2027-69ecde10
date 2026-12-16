@@ -1,4 +1,4 @@
-const CACHE_NAME = "trip-pwa-50c9d1bf";
+const CACHE_NAME = "trip-pwa-494727f7";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
