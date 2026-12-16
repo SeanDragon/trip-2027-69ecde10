@@ -1,20 +1,33 @@
-const CACHE_NAME = "trip-pwa-3cbffcbf";
+const CACHE_NAME = "trip-pwa-a3c6642b";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
   "./icon-192.png",
   "./icon-512.png",
   "./guides/p-5.html",
+  "./guides/videos/p-5-poster.jpg",
   "./guides/p-15.html",
+  "./guides/videos/p-15-poster.jpg",
   "./guides/p-24.html",
+  "./guides/videos/p-24-poster.jpg",
   "./guides/p-14.html",
+  "./guides/videos/p-14-poster.jpg",
   "./guides/p-16.html",
+  "./guides/videos/p-16-poster.jpg",
   "./guides/p-17.html",
+  "./guides/videos/p-17-poster.jpg",
+  "./guides/p-18.html",
+  "./guides/videos/p-18-poster.jpg",
   "./guides/p-19.html",
+  "./guides/videos/p-19-poster.jpg",
   "./guides/p-20.html",
+  "./guides/videos/p-20-poster.jpg",
   "./guides/p-22.html",
+  "./guides/videos/p-22-poster.jpg",
   "./guides/p-25.html",
-  "./guides/p-6.html"
+  "./guides/videos/p-25-poster.jpg",
+  "./guides/p-6.html",
+  "./guides/videos/p-6-poster.jpg"
 ];
 
 async function fetchFresh(urlStr) {
@@ -69,6 +82,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  if (req.headers.has("range") || reqUrl.pathname.endsWith(".mp4")) {
+    return;
+  }
+
   if (reqUrl.pathname.endsWith("/version.json") || reqUrl.pathname.endsWith("/alarms.ics") || reqUrl.searchParams.has("_swv")) {
     event.respondWith(fetch(req, { cache: "no-store" }));
     return;
@@ -88,7 +105,7 @@ self.addEventListener("fetch", (event) => {
         return caches.match("./index.html").then((fallback) => fallback || fetch(req));
       }
       return fetch(req).then((resp) => {
-        if (resp && resp.ok && resp.type === "basic") {
+        if (resp && resp.status === 200 && resp.type === "basic") {
           const clone = resp.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
         }
