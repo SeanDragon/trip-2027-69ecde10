@@ -1,4 +1,4 @@
-const CACHE_NAME = "trip-pwa-e252b227";
+const CACHE_NAME = "trip-pwa-70cb7713";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
@@ -58,7 +58,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (reqUrl.pathname.endsWith("/version.json") || reqUrl.searchParams.has("_swv")) {
+  if (reqUrl.pathname.endsWith("/version.json") || reqUrl.pathname.endsWith("/alarms.ics") || reqUrl.searchParams.has("_swv")) {
     event.respondWith(fetch(req, { cache: "no-store" }));
     return;
   }

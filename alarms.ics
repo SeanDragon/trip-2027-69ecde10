@@ -1,0 +1,495 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChaoshanTrip2027//GuideSSOT//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:2027春节深潮港抢票闹钟
+X-WR-CALNAME:2027春节深潮港抢票闹钟
+X-WR-CALDESC:2027春节深潮港 11 组抢票与预约窗口自动更新日
+ 历
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:trip2027-task-p-5@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270102T000000
+DTEND;TZID=Asia/Shanghai:20270102T001500
+SUMMARY:2027-01-02 00:00:00 · 汇丰旺角 eTicketing 首放
+DESCRIPTION:提前于 01-01 23:59:30 就位，分双人手机锁 02-10 14:0
+ 0:00 整点号\n说明：这是汇丰人工兜底号：提前 30 个营业
+ 日在 01-02 零点放号，两人各用自己手机锁 02-10 下午 2 点
+ ，防止当天数码开户拥堵。\n操作步骤：\n1. 23:59:30 双人
+ 手机预填信息：进入汇丰香港官网 eTicketing 简体预约页
+ ，区域选「九龙」、网点选「旺角分行（弥敦道 673 号，
+ 分馆编号 84）」、服务选「开户预约服务（编号 12）」
+ ，填好已开港澳漫游的内地手机号。 [不可一人代两人约
+ ]\n2. 01-02 00:00:00 抢 14:00:00 整点：日期选 2027-02-10，周三
+ 仅开放 09:00–16:00 八个整点档，准点刷新直点「下午 02:0
+ 0（14:00）」，紧接雅兰中心午餐。若因跨日批处理未放
+ 出，顺延于 01-03 00:00 与首个营业日 01-04 09:00 复查。 [14:0
+ 0 满则改抢 15:00]\n3. 存二维码并记牢退改与签到红线：提
+ 交成功后立即截图保存预约二维码并把确认号填入本页
+ 记录夹。最晚可于 02-10 09:00:00（提前 5 小时）免费修改
+ 或取消；现场须在 13:45:00–14:15:00 前后 15 分钟内扫码签
+ 到。 [02-10 09:00 前可取消 / 13:45–14:15 签到]\n避坑：一人
+ 用同一手机号帮两人连约，或当天迟到超过 14:15:00 导致
+ 预约作废。\n建议：双人各自手机独立锁定 14:00:00 整点
+ 号，当天 13:45 前提前到 673 号扫码。\n图文引导：https://s
+ eandragon.github.io/trip-2027-69ecde10/#guide=p-5
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-5
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-02 00:00:00 · 汇丰旺角 eT
+ icketing 首放
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-02 00:00:00 · 汇丰旺
+ 角 eTicketing 首放
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-15@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270105T100000
+DTEND;TZID=Asia/Shanghai:20270105T101500
+SUMMARY:2027-01-05 10:00:00 · 香港故宫 D6 展厅 1–7 放票
+DESCRIPTION:备选窗口 01-12 10:00:00，锁定 02-11 10:00:00 标准门
+ 票（HK$70）\n说明：香港故宫门票按月初周二早 10 点放次
+ 月全月票，提前在 01-05 上午 10 点抢初六早上 10 点进场
+ 的基本门票（每人 70 港元），双人共 140 港元。\n操作步
+ 骤：\n1. 09:50 登录双平台准备支付：香港故宫按月初周二
+  10:00:00 公开发售次月各类型门票。09:50 一人登录官网授
+ 权平台 Cityline（备妥 Visa/银联等支付），另一人登录飞
+ 猪授权旗舰店。 [月初周二 10:00 放票]\n2. 10:00:00 锁定 02-1
+ 1 周四 10:00–11:00 场：09:59:30 进入购票日历，10:00:00 刷新
+ 选 2027-02-11 10:00–11:00 入场时段「标准门票（展厅 1 至 7
+ ）」（HK$70/人，两人 HK$140），紧接当日早上 09:50 T5709 抵
+ 港行程。 [周四开放 10:00–18:00]\n3. 电子票存相册 + 若首
+ 周未放或售罄对策：出票后将二维码存手机相册并打印 1
+  份备用。若 01-05 未见放 2 月票则于次周二 01-12 10:00:00 
+ 准点复抢；若标准票售罄可直接买已现售的全馆特别展
+ 览通票（HK$150/人）。 [备 01-12 / 通票 HK$150]\n避坑：等到 
+ 2 月出发前一周才想起来买香港故宫，或者错买成下午场
+ 耽误圆方午餐和 M+。\n建议：01-05 10:00:00 拿下 02-11 早上 1
+ 0:00–11:00 场标准票，早上逛故宫、中午圆方吃饭歇脚。\
+ n图文引导：https://seandragon.github.io/trip-2027-69ecde10/#guide=p-1
+ 5
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-15
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-05 10:00:00 · 香港故宫 D6
+  展厅 1–7 放票
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-05 10:00:00 · 香港故
+ 宫 D6 展厅 1–7 放票
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-24@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270123T090000
+DTEND;TZID=Asia/Shanghai:20270123T091500
+SUMMARY:2027-01-23 09:00:00 · 汕头初二海上焰火约号（自选）
+DESCRIPTION:参考 2026 年提前约 15 天放号节奏；未约可于海
+ 滨路外围免费远观\n说明：大年初二晚上汕头内海湾通常
+ 有盛大海上焰火；想去内场主观赏区就按 01-23 早 9 点抢
+ 免费码，没抢到或嫌人多也能在海滨路免费远观或回酒
+ 店早睡。\n操作步骤：\n1. 01-20 起核对「汕头发布 / 汕头
+ 橄榄台」：参照 2026 年初二焰火晚会提前约 15 天于 09:00:
+ 00 放号规律，先关注「汕头橄榄台」「汕头发布」「汕
+ 头城管」「广东发布」确认 2027 年具体预约通告。 [参考
+ 提前 15 天放号]\n2. 01-23 09:00:00 准点提交：若决定进内场
+ ，08:59:30 进入推文预约入口粘贴双人姓名、身份证号与
+ 手机号，锁定国集码头或珠池港主观赏区并截图核验码
+ （当天 14:30 起检票、20:00–20:30 燃放）。 [1 人 1 码]\n3. 
+ 本项为自选分流，无压力：如果没约到号或担心散场人
+ 流拥挤打车不便，D2 吃完春梅里和豆花直接在海滨路／
+ 南滨路开阔岸线远看一会，或者直接打车 2.2 公里回海润
+ 早睡。 [海滨路外围免约远观]\n避坑：盲目跑去全封闭检
+ 票的主观赏区门口才发现必须提前线上约码。\n建议：想
+ 进前排就在 01-23 09:00 约码，不想挤就选外围岸线远观或
+ 吃罢早休。\n图文引导：https://seandragon.github.io/trip-2027-69e
+ cde10/#guide=p-24
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-24
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-23 09:00:00 · 汕头初二海
+ 上焰火约号（自选）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-23 09:00:00 · 汕头初
+ 二海上焰火约号（自选）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-14@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270123T091500
+DTEND;TZID=Asia/Shanghai:20270123T092500
+SUMMARY:2027-01-23 09:15:00 · 12306 深圳北抢 D1 T6348 赴汕头
+DESCRIPTION:提前于 09:14:30 就位；备选 07:58 T5690\n说明：正月
+ 初一从深圳北去汕头主选上午 11:03 发车的 T6348（睡得足
+ 、直达汕头市区站只打车 4.6 公里），在 01-23 早上 09:15 
+ 深圳北起售时开抢。\n操作步骤：\n1. 09:05 完成 12306「购
+ 票信息预填」：在铁路 12306 官方 App 搜「深圳北 → 汕头
+ 」，日期选 2027-02-06（15 天预售含当日），用顶部「购票
+ 信息预填」锁定 T6348（11:03→13:26，二等座 148 元）及双
+ 人乘车人。 [深圳北 09:15:00 起售]\n2. 09:15:00 双机分头下
+ 单：09:14:30 停留在倒计时页，09:15:00 准点主手机一键提
+ 交预填单；伴侣手机同步盯普通车次列表备抢早班 K7376
+ （08:30→10:45，148 元）或 T5690（07:58→09:35 到汕头南，207 
+ 元＋20km 进城）。 [同单选连座]\n3. 售罄 10 秒内交 12306 
+ 官方候补：若未直接出票，10 秒内交覆盖 T6348 + K7376 的 2
+ 4 小时官方候补单（绝不花钱买第三方平台加速包），出
+ 票后将车厢座位号填进记录夹。 [只用官方候补]\n避坑：
+ 没分清深圳北 09:15 起售而按早晨 8 点干等，或者误买到
+ 离市区 20 公里的汕头南却不知情。\n建议：09:15 准点抢
+ 直达市区汕头站的 T6348，下车打车 4.6 公里即达海润酒店
+ 。\n图文引导：https://seandragon.github.io/trip-2027-69ecde10/#guide
+ =p-14
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-14
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-23 09:15:00 · 12306 深圳北
+ 抢 D1 T6348 赴汕头
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-23 09:15:00 · 12306 深
+ 圳北抢 D1 T6348 赴汕头
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-16@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270126T083000
+DTEND;TZID=Asia/Shanghai:20270126T084000
+SUMMARY:2027-01-26 08:30:00 · 12306 汕头站抢 D4 T5689 返深圳北
+DESCRIPTION:提前于 08:29:30 就位；同窗口备选 10:00 G1176（148 
+ 元/人）\n说明：正月初四早上从汕头坐高铁回深圳北取
+ 冬衣，主选 10:08 发车的 T5689；但同时间早 8 分钟的 G1176 
+ 只要 148 元/人，两人能省 142 块，抢票时两个一起冲。\n
+ 操作步骤：\n1. 08:20 在 12306 预填双车次方案：12306 汕头
+ 站每日 08:30:00 起售。搜 2027-02-09「汕头 → 深圳北」，在
+ 「购票信息预填」中准备好 T5689（10:08→12:10，219 元）和
+ 同窗更便宜的 G1176（10:00→12:03，148 元）。 [汕头站 08:30:
+ 00 起售]\n2. 08:30:00 双机分头抢两班车：一人主点 T5689、
+ 另一人同步点 G1176（同样 2 小时出头抵深圳北，G1176 两
+ 人共省 142 元），若两单都抢到立刻保留一单并全额退掉
+ 另一单。 [G1176 双人省 142 元]\n3. 售罄立即交同窗口官方
+ 候补：初四返程人流大，若未秒出则立刻提交包含 T5689 
+ 和 G1176 两车次的 24 小时官方候补单，出票后填妥记录夹
+ 。 [10:00–12:03 或 10:08–12:10]\n避坑：习惯性按 09:15 才打
+ 开 12306，忘了汕头站是早上 08:30:00 就起售。\n建议：08:29
+ :30 守在屏幕前同抢 G1176 与 T5689，既稳拿早班又大概率省
+  142 元。\n图文引导：https://seandragon.github.io/trip-2027-69ecde1
+ 0/#guide=p-16
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-16
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-26 08:30:00 · 12306 汕头站
+ 抢 D4 T5689 返深圳北
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-26 08:30:00 · 12306 汕
+ 头站抢 D4 T5689 返深圳北
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-17@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270127T080000
+DTEND;TZID=Asia/Shanghai:20270127T141500
+SUMMARY:2027-01-27 00:00:00/08:00:00/14:00:00 · 中银首窗与 D5 跨境
+ 票
+DESCRIPTION:00:00 中银旺角首窗、08:00 西九龙 T5770、14:00 福田
+  T5709\n说明：初五、初六连续两天福田来回西九龙只要 14
+  分钟！注意香港西九龙早上 8 点放票、福田下午 2 点放
+ 票，共分四整点开抢，买时别取纸质票。\n操作步骤：\n1
+ . 记牢西九龙 08:00 与福田 14:00 放票时差：由于 15 天预售
+ 含当日，D5（02-10）和 D6（02-11）的票在 01-27、01-28 分别
+ 开售：每天 08:00:00 抢西九龙返福田（D5 T5770 20:11 / D6 T5832
+  17:37），14:00:00 抢福田去西九龙（T5709 09:50）。 [四轮卡
+ 点 / 二等座 68 元/程]\n2. 务必使用居民身份证下单且不取
+ 纸质票：12306 乘车人证件选「居民身份证」（切勿提前
+ 到车站打印机换取纸质报销凭证，否则影响线上改退）
+ ；单班售罄立即切换前后 15 分钟备选 T5697 / T5688 / T5728。
+  [绝不提前取纸质票]\n3. 守住西九龙发车前 30 分钟退改
+ 大限：跨境车票仅可改签 1 次、改签后不得退票；西九
+ 龙发车最晚前 30 分钟截止线上退改（D5 截止 02-10 19:41:00
+ ，D6 截止 02-11 17:07:00）。 [只可改签 1 次]\n避坑：只定一
+ 个下午 14:00 的闹钟，结果错过早上 08:00 西九龙回程放票
+ 。\n建议：01-27 和 01-28 两天按 08:00（返程）和 14:00（去
+ 程）四轮全量锁稳。\n图文引导：https://seandragon.github.io/t
+ rip-2027-69ecde10/#guide=p-17
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-17
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-27 00:00:00/08:00:00/14:00:00 
+ · 中银首窗与 D5 跨境票
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-27 00:00:00/08:00:00/14:0
+ 0:00 · 中银首窗与 D5 跨境票
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-19@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270128T080000
+DTEND;TZID=Asia/Shanghai:20270128T201000
+SUMMARY:2027-01-28 08:00:00/14:00:00 · D6 西九龙往返与 HU7705 7 天
+ 复核
+DESCRIPTION:08:00 抢 T5832、14:00 抢 T5709、20:00 复核 HU7705 起飞
+ 时刻\n说明：起飞前满一周的晚上花 3 分钟打开海航 App 
+ 看一眼航班时刻和免费行李上限，把 02-04 11:30 抢连座和 
+ 02-05 10:50 截载设好闹钟。\n操作步骤：\n1. 核对双人姓名
+ 身份证号与起飞时刻：01-28 20:00:00 打开海航 App 检查除夕
+  HU7705 订单状态正常、乘机人身份证号零差错、起飞时间
+ 仍为 11:30 首都 T2。 [满 7 天前检视]\n2. 按 20kg / 7kg 尺寸
+ 规格规划箱包：提前称量并确认经济舱免费托运每人 20kg
+ （单件 ≤50kg、≤40×60×100cm），随身背包/登机箱每人限 
+ 1 件 7kg（≤55×40×20cm），重要证件与现金随身不托运。 [
+ 不超重不超寸]\n3. 设好值机与截载双闹钟：在手机日历
+ 确认已设 02-04 11:30:00 抢连座提醒与 02-05 10:00:00 抵首都 T2
+  提醒。 [10:50:00 停止托运]\n避坑：到机场柜台称重才发
+ 现带去深圳的伴手礼超重或把充电宝塞进了托运箱。\n建
+ 议：提前一周按 20kg 托运 + 7kg 手提尺寸分好箱，充电宝
+ 与香港办卡资料全程随身带。\n图文引导：https://seandragon
+ .github.io/trip-2027-69ecde10/#guide=p-19
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-19
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-28 08:00:00/14:00:00 · D6 西
+ 九龙往返与 HU7705 7 天复核
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-28 08:00:00/14:00:00 · D
+ 6 西九龙往返与 HU7705 7 天复核
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-20@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270129T091500
+DTEND;TZID=Asia/Shanghai:20270129T141500
+SUMMARY:2027-01-29 09:15:00 & 14:00:00 · 初七返京双节点锁票
+DESCRIPTION:09:15:00 深圳北抢 G302/G98（即时候补），14:00:00 福
+ 田 T1052 兜底\n说明：正月初七返京最抢手！早上 09:15 在
+ 深圳北抢 G302 和 G98，没出票立刻交官方候补；万一候补
+ 没动，下午 14:00 再去福田站锁 T1052 当保底，最终只留同
+ 一站一班车。\n操作步骤：\n1. 09:15:00 深圳北双机抢 G302 
+ 与 G98：09:05 在 12306 预填「深圳北 → 北京西」G302（07:55
+ →16:27，二等座 1\,107.5 元）；09:15:00 一人抢 G302、另一人
+ 抢午间 G98（周五图 G382，11:41→19:30）。 [深圳北 09:15 起
+ 售]\n2. 10 秒未出立即交 24 小时官方候补：两车均售罄立
+ 即提交覆盖 G302 + G98 的 24 小时 12306 官方候补（同一候补
+ 需求绝不部分兑现，可随时主动终止全额退款）。 [不分
+ 开两张单走]\n3. 14:00:00 福田 T1052 兜底＋只留唯一车次：
+ 若深圳北候补仍未兑现，13:59:30 就位在 14:00:00 抢福田直
+ 发 T1052（06:35→17:58，二等座 960 元）保底；出票确定后
+ 退掉余单并同步切换本页 D7 分支。 [福田 14:00 起售 / 保
+ 底 960 元]\n避坑：买成两张不同车次或不同车站的票，或
+ 者买了兜底票忘了退掉多余候补单。\n建议：09:15 抢/候
+ 补深圳北，14:00 备福田 T1052，最终确保双人同站同车并
+ 录入 D7 分支。\n图文引导：https://seandragon.github.io/trip-2027
+ -69ecde10/#guide=p-20
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-20
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-29 09:15:00 & 14:00:00 · 初
+ 七返京双节点锁票
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-29 09:15:00 & 14:00:00 ·
+  初七返京双节点锁票
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-22@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270130T090000
+DTEND;TZID=Asia/Shanghai:20270130T091500
+SUMMARY:2027-01-30 09:00:00 · 潮博小程序抢初一下午场
+DESCRIPTION:提前填妥双人身份证与内地手机号（内馆 16:30:00
+  停进）\n说明：01-30 早上在小程序把初一潮博免费门票
+ 约好；02-01 到 02-04 开通两张手机卡港澳台漫游、查好近
+ 郊英歌舞表（选方案 A 时）并整理行李。\n操作步骤：\n1
+ . 01-30 与 02-03 锁定潮博初一下午场：微信打开「潮汕历
+ 史文化博览中心」官方小程序，预先在常用联系人填好
+ 双人身份证信息，01-30 09:00:00（兼查 00:00 及 02-03）约 02-0
+ 6 下午场，记住内馆 16:30 停进。 [每单至多加 2 名随行]\n
+ 2. 02-01 至 02-04 开通双主卡港澳漫游收短信：用运营商 App
+  为两部手机的内地主卡开通「港澳台漫游通话与短信功
+ 能」（不买贵价漫游流量包，因为赴港只用物理流量副
+ 卡，主卡关漫游数据专心收银行验证码）。 [收港银短信
+ 验证码]\n3. 按已选 AB 方案跟进英歌舞：选方案 A 则在 01-
+ 28、02-02、02-04 晚刷「汕头本地宝」回复「英歌舞」拉近
+ 郊表并小红书/抖音查最新发布；选方案 B 则无需追村居
+ 排期，只看 D1 潮博专场。 [AB 方案已全站联动]\n避坑：
+ 忘了开内地卡港澳漫游，到旺角汇丰/中银收不到银行发
+ 回内地手机号的短信验证码。\n建议：行前开通免费/零
+ 月租港澳台漫游只收短信，到港后副卡走流量、主卡稳
+ 收验证码。\n图文引导：https://seandragon.github.io/trip-2027-69e
+ cde10/#guide=p-22
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-22
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-01-30 09:00:00 · 潮博小程序
+ 抢初一下午场
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-01-30 09:00:00 · 潮博小
+ 程序抢初一下午场
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-25@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270202T100000
+DTEND;TZID=Asia/Shanghai:20270202T101500
+SUMMARY:2027-02-02 10:00:00 · 「美丽深圳」约 D0 市民广场灯光
+ 秀
+DESCRIPTION:提前于 09:59:30 就位约 20:00:00 场次；未约可赴莲
+ 花山免约观看\n说明：重大节日前 3 天上午 10 点开放预
+ 约！想要进入市民中心广场内场仰看 20:00 灯光秀，就在 
+ 02-02 上午 10 点打开「美丽深圳」约码；不想抢或没抢上
+ ，去莲花山顶或广场外围不用预约也能看。\n操作步骤：
+ \n1. 09:50 进入「美丽深圳」公众号填信息：微信搜索关注
+ 「美丽深圳」公众号，点击底部菜单「便民服务 → 灯光
+ 表演预约」，提前填好两人姓名与身份证号。 [重大节假
+ 日前 3 天 10:00 放号]\n2. 10:00:00 锁定 02-05 20:00:00 场次：09:
+ 59:30 守在页面，10:00:00 准点开团体码选 2 人提交 20:00:00 
+ 场（冬春 11 月至次年 3 月亮灯为 19:00 / 20:00 / 21:00），截
+ 屏保留二维码。 [紧接卓悦中心除夕花市]\n3. 记牢爽约扣
+ 分规则与免约备选：30 天内爽约满 3 次会被停约 30 日，
+ 如临时不去务必开场前提前取消；未约到名额也可在卓
+ 悦花市逛完走过去外围或登莲花山顶免约看。 [莲花山顶
+ 免预约]\n避坑：误以为每天都能当场刷身份证进市民广
+ 场核心区，结果门口只认预约码。\n建议：02-02 10:00 约妥
+  20:00 场二维码，万一约满就从容在外围或莲花山顶免约
+ 观赏。\n图文引导：https://seandragon.github.io/trip-2027-69ecde10/
+ #guide=p-25
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-25
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-02-02 10:00:00 · 「美丽深圳
+ 」约 D0 市民广场灯光秀
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-02-02 10:00:00 · 「美丽
+ 深圳」约 D0 市民广场灯光秀
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip2027-task-p-6@chaoshan
+DTSTAMP:20261216T162956Z
+LAST-MODIFIED:20261216T162956Z
+SEQUENCE:1
+STATUS:CONFIRMED
+DTSTART;TZID=Asia/Shanghai:20270204T113000
+DTEND;TZID=Asia/Shanghai:20270204T114500
+SUMMARY:2027-02-04 11:30:00 · 已购 HU7705 开放网上值机选连座
+DESCRIPTION:02-05 10:30:00 网上停办、10:50:00 首都 T2 托运截载\n
+ 说明：除夕机票已经买好了，只要在起飞前 24 小时即 02-
+ 04 中午 11:30 上去选两个挨着的座位，并记住除夕当天 10:
+ 50 停止托运。\n操作步骤：\n1. 01-28 晚先复核出票与行李
+ 额：距离起飞满 7 天前一晚登录海航 App 核对两人身份证
+ 号无误、经济舱免费托运 20kg、随身手提 1 件 7kg（55×40×
+ 20cm）。 [免费托运 20kg / 手提 7kg]\n2. 02-04 11:30:00 整点抢
+ 选连座：提前把两人绑定在同一海航账户，11:29:30 打开
+ 「值机选座」，11:30:00 整点刷新同时勾选两人锁定宽体
+ 机两侧相邻座位，避开最后一排。 [起飞前 24 小时开放]\
+ n3. 记牢首都 T2 截止线与备选高铁：网上值机于 02-05 10:30
+ :00 停办，首都 T2 人工托运与柜台截载为起飞前 40 分钟
+ 即 10:50:00，务必 10:00 前抵达 T2。如遇极端天气停航，备
+ 选北京西 G97（10:00→17:51，1\,107.5 元）。 [10:50:00 截载 / 
+ 备选 G97]\n避坑：10:40 才慢悠悠进首都 T2 排队托运，遇春
+ 节客流极易错过 10:50:00 截载线。\n建议：09:00–09:10 坐独
+ 享顺风车出发，10:00 前从容到 T2 办理行李托运。\n图文
+ 引导：https://seandragon.github.io/trip-2027-69ecde10/#guide=p-6
+URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/#guide=p-6
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:提前 30 分钟准备：2027-02-04 11:30:00 · 已购 HU7705 
+ 开放网上值机选连座
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2M
+ACTION:DISPLAY
+DESCRIPTION:最后 2 分钟准备刷新：2027-02-04 11:30:00 · 已购 HU7
+ 705 开放网上值机选连座
+END:VALARM
+END:VEVENT
+END:VCALENDAR
