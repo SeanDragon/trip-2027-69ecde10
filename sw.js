@@ -1,9 +1,43 @@
-const CACHE_NAME = "trip-pwa-cc6b50c1";
+const CACHE_NAME = "trip-pwa-c4ccbb2a";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
   "./icon-192.png",
-  "./icon-512.png"
+  "./icon-512.png",
+  "./guides/p-9.html",
+  "./guides/videos/p-9-poster.jpg",
+  "./guides/p-8.html",
+  "./guides/videos/p-8-poster.jpg",
+  "./guides/p-11.html",
+  "./guides/videos/p-11-poster.jpg",
+  "./guides/p-12.html",
+  "./guides/videos/p-12-poster.jpg",
+  "./guides/p-13.html",
+  "./guides/videos/p-13-poster.jpg",
+  "./guides/p-5.html",
+  "./guides/videos/p-5-poster.jpg",
+  "./guides/p-15.html",
+  "./guides/videos/p-15-poster.jpg",
+  "./guides/p-24.html",
+  "./guides/videos/p-24-poster.jpg",
+  "./guides/p-14.html",
+  "./guides/videos/p-14-poster.jpg",
+  "./guides/p-16.html",
+  "./guides/videos/p-16-poster.jpg",
+  "./guides/p-17.html",
+  "./guides/videos/p-17-poster.jpg",
+  "./guides/p-18.html",
+  "./guides/videos/p-18-poster.jpg",
+  "./guides/p-19.html",
+  "./guides/videos/p-19-poster.jpg",
+  "./guides/p-20.html",
+  "./guides/videos/p-20-poster.jpg",
+  "./guides/p-22.html",
+  "./guides/videos/p-22-poster.jpg",
+  "./guides/p-25.html",
+  "./guides/videos/p-25-poster.jpg",
+  "./guides/p-6.html",
+  "./guides/videos/p-6-poster.jpg"
 ];
 
 async function fetchFresh(urlStr, timeoutMs = 12000) {
@@ -95,7 +129,15 @@ self.addEventListener("fetch", (event) => {
     caches.match(req, { ignoreSearch: true }).then((cached) => {
       if (cached) return cached;
       if (req.mode === "navigate") {
-        return caches.match("./index.html").then((fallback) => fallback || fetch(req));
+        return fetch(req)
+          .then((resp) => {
+            if (resp && resp.status === 200 && resp.type === "basic") {
+              const clone = resp.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+            }
+            return resp;
+          })
+          .catch(() => caches.match("./index.html").then((fallback) => fallback || Response.error()));
       }
       return fetch(req).then((resp) => {
         if (resp && resp.status === 200 && resp.type === "basic") {
