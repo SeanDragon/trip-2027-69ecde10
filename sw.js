@@ -1,54 +1,38 @@
-const CACHE_NAME = "trip-pwa-a99d85f3";
+const CACHE_NAME = "trip-pwa-503a0445";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
   "./icon-192.png",
-  "./icon-512.png",
-  "./guides/p-5.html",
-  "./guides/videos/p-5-poster.jpg",
-  "./guides/p-15.html",
-  "./guides/videos/p-15-poster.jpg",
-  "./guides/p-24.html",
-  "./guides/videos/p-24-poster.jpg",
-  "./guides/p-14.html",
-  "./guides/videos/p-14-poster.jpg",
-  "./guides/p-16.html",
-  "./guides/videos/p-16-poster.jpg",
-  "./guides/p-17.html",
-  "./guides/videos/p-17-poster.jpg",
-  "./guides/p-18.html",
-  "./guides/videos/p-18-poster.jpg",
-  "./guides/p-19.html",
-  "./guides/videos/p-19-poster.jpg",
-  "./guides/p-20.html",
-  "./guides/videos/p-20-poster.jpg",
-  "./guides/p-22.html",
-  "./guides/videos/p-22-poster.jpg",
-  "./guides/p-25.html",
-  "./guides/videos/p-25-poster.jpg",
-  "./guides/p-6.html",
-  "./guides/videos/p-6-poster.jpg"
+  "./icon-512.png"
 ];
 
-async function fetchFresh(urlStr) {
+async function fetchFresh(urlStr, timeoutMs = 12000) {
   const u = new URL(urlStr, self.location.href);
   u.searchParams.set("_swv", CACHE_NAME);
-  const resp = await fetch(new Request(u.href, { cache: "no-store" }));
-  if (!resp || !resp.ok) {
-    throw new Error("Precache fetch failed: " + urlStr + " (" + (resp ? resp.status : "no_resp") + ")");
+  const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : 0;
+  try {
+    const opts = { cache: "no-store" };
+    if (ctrl) opts.signal = ctrl.signal;
+    const resp = await fetch(new Request(u.href, opts));
+    if (!resp || !resp.ok) {
+      throw new Error("Precache fetch failed: " + urlStr + " (" + (resp ? resp.status : "no_resp") + ")");
+    }
+    return resp;
+  } finally {
+    if (timer) clearTimeout(timer);
   }
-  return resp;
 }
 
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
-    const indexResp = await fetchFresh("./index.html");
+    const indexResp = await fetchFresh("./index.html", 12000);
     await cache.put(new URL("./index.html", self.location.href).href, indexResp.clone());
     await cache.put(new URL("./", self.location.href).href, indexResp.clone());
-    await Promise.all(
+    await Promise.allSettled(
       PRECACHE_ASSETS.map(async (asset) => {
-        const resp = await fetchFresh(asset);
+        const resp = await fetchFresh(asset, 8000);
         await cache.put(new URL(asset, self.location.href).href, resp);
       })
     );
@@ -93,7 +77,16 @@ self.addEventListener("fetch", (event) => {
 
   if (req.mode === "navigate" && reqUrl.searchParams.has("v")) {
     event.respondWith(
-      fetch(req, { cache: "no-store" }).catch(() => caches.match("./index.html").then((fb) => fb || Response.error()))
+      fetch(req, { cache: "no-store" })
+        .then(async (resp) => {
+          if (resp && resp.ok && resp.type === "basic") {
+            const cache = await caches.open(CACHE_NAME);
+            await cache.put(new URL("./index.html", self.location.href).href, resp.clone());
+            await cache.put(new URL("./", self.location.href).href, resp.clone());
+          }
+          return resp;
+        })
+        .catch(() => caches.match("./index.html").then((fb) => fb || Response.error()))
     );
     return;
   }
