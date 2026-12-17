@@ -21,54 +21,56 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:trip2027-task-p-5@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270102T000000
 DTEND;TZID=Asia/Shanghai:20270102T001500
-SUMMARY:2027-01-02 00:00:00 · 汇丰旺角 eTicketing 首放
-DESCRIPTION:提前于 01-01 23:59:30 就位，分双人手机锁 02-10 14:0
- 0:00 整点号\n说明：这是汇丰人工兜底号：提前 30 个营业
- 日在 01-02 零点放号，两人各用自己手机锁 02-10 下午 2 点
- ，防止当天数码开户拥堵。\n操作步骤：\n1. 23:59:30 双人
- 手机预填信息：进入汇丰香港官网 eTicketing 简体预约页
- ，区域选「九龙」、网点选「旺角分行（弥敦道 673 号，
- 分馆编号 84）」、服务选「开户预约服务（编号 12）」
- ，填好已开港澳漫游的内地手机号。 [不可一人代两人约
- ]\n2. 01-02 00:00:00 抢 14:00:00 整点：日期选 2027-02-10，周三
- 仅开放 09:00–16:00 八个整点档，准点刷新直点「下午 02:0
- 0（14:00）」，紧接雅兰中心午餐。若因跨日批处理未放
- 出，顺延于 01-03 00:00 与首个营业日 01-04 09:00 复查。 [14:0
- 0 满则改抢 15:00]\n3. 存二维码并记牢退改与签到红线：提
- 交成功后立即截图保存预约二维码（供现场扫码）。最
- 晚可于 02-10 09:00:00（提前 5 小时）免费修改或取消；现
- 场须在 13:45:00–14:15:00 前后 15 分钟内扫码签到。 [02-10 09
- :00 前可取消 / 13:45–14:15 签到]\n避坑：一人用同一手机
- 号帮两人连约，或当天迟到超过 14:15:00 导致预约作废。\
- n建议：双人各自手机独立锁定 14:00:00 整点号，当天 13:45
-  前提前到 673 号扫码。\n图文引导：https://seandragon.github.i
- o/trip-2027-69ecde10/guides/p-5.html
+SUMMARY:2027-01-02 00:00:00 · 汇丰旺角 eTicketing 次备号
+DESCRIPTION:汇丰以 App 线上为主，仍各用手机锁 02-10 14:00:00 
+ 次备号兜底\n说明：汇丰本次改走 HSBC HK App 主线上（2026 
+ 年末经验过关最快且免线下资产证明）；01-02 零点仍各
+ 锁 02-10 14:00 旺角备用号，万一 12367 延迟或触发人工复核
+ /领卡可顶上，App 秒批则于 02-10 09:00 前取消放空。\n操作
+ 步骤：\n1. 23:59:30 双人手机预填信息：进入汇丰香港官网
+  eTicketing 简体预约页，区域选「九龙」、网点选「旺角
+ 分行（弥敦道 673 号，分馆编号 84）」、服务选「开户预
+ 约服务（编号 12）」，填好已开港澳漫游的内地手机号
+ 。 [不可一人代两人约]\n2. 01-02 00:00:00 抢 14:00:00 备用号
+ ：日期选 2027-02-10，周三仅开放 09:00–16:00 八个整点档，
+ 准点刷新直点「下午 02:00（14:00）」，紧接雅兰中心午餐
+ 。若因跨日批处理未放出，顺延于 01-03 00:00 与首个营业
+ 日 01-04 09:00 复查。 [14:00 满则改抢 15:00]\n3. 存二维码 · A
+ pp 秒批可退、复核则签到：提交后截图保存预约二维码
+ ：D5 太兴午饭期间先冲 HSBC HK App 线上开户，如直批且无
+ 需立刻领卡，可在 02-10 09:00:00 前在线取消放空；如需复
+ 核或现场拿卡，则于 13:45:00–14:15:00 扫码签到。 [02-10 09:
+ 00 前可取消 / 13:45–14:15 签到]\n避坑：一人用同一手机号
+ 帮两人连约，或过时误了 14:15:00 备用签到窗。\n建议：
+ 双人各自手机备妥 14:00 备用号，线上直开优先、线下 673
+  号安心兜底。\n图文引导：https://seandragon.github.io/trip-2027
+ -69ecde10/guides/p-5.html
 URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-5.ht
  ml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:提前 30 分钟准备：2027-01-02 00:00:00 · 汇丰旺角 eT
- icketing 首放
+ icketing 次备号
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT2M
 ACTION:DISPLAY
 DESCRIPTION:最后 2 分钟准备刷新：2027-01-02 00:00:00 · 汇丰旺
- 角 eTicketing 首放
+ 角 eTicketing 次备号
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-15@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270105T100000
 DTEND;TZID=Asia/Shanghai:20270105T101500
@@ -111,9 +113,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-24@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270123T090000
 DTEND;TZID=Asia/Shanghai:20270123T091500
@@ -155,9 +157,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-14@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270123T091500
 DTEND;TZID=Asia/Shanghai:20270123T092500
@@ -199,9 +201,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-16@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270126T083000
 DTEND;TZID=Asia/Shanghai:20270126T084000
@@ -242,56 +244,56 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-17@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270127T080000
 DTEND;TZID=Asia/Shanghai:20270127T141500
-SUMMARY:2027-01-27 00:00:00/08:00:00/14:00:00 · 中银首窗与 D5 跨境
- 票
-DESCRIPTION:00:00 中银旺角首窗、08:00 西九龙 T5770、14:00 福田
-  T5709\n说明：初五、初六连续两天福田来回西九龙只要 14
-  分钟！注意香港西九龙早上 8 点放票、福田下午 2 点放
- 票，共分四整点开抢，买时别取纸质票。\n操作步骤：\n1
- . 记牢西九龙 08:00 与福田 14:00 放票时差：由于 15 天预售
- 含当日，D5（02-10）和 D6（02-11）的票在 01-27、01-28 分别
- 开售：每天 08:00:00 抢西九龙返福田（D5 T5770 20:11 / D6 T5832
-  17:37），14:00:00 抢福田去西九龙（T5709 09:50）。 [四轮卡
- 点 / 二等座 68 元/程]\n2. 务必使用居民身份证下单且不取
- 纸质票：12306 乘车人证件选「居民身份证」（切勿提前
- 到车站打印机换取纸质报销凭证，否则影响线上改退）
- ；单班售罄立即切换前后 15 分钟备选 T5697 / T5688 / T5728。
-  [绝不提前取纸质票]\n3. 守住西九龙发车前 30 分钟退改
- 大限：跨境车票仅可改签 1 次、改签后不得退票；西九
- 龙发车最晚前 30 分钟截止线上退改（D5 截止 02-10 19:41:00
- ，D6 截止 02-11 17:07:00）。 [只可改签 1 次]\n避坑：只定一
- 个下午 14:00 的闹钟，结果错过早上 08:00 西九龙回程放票
- 。\n建议：01-27 和 01-28 两天按 08:00（返程）和 14:00（去
- 程）四轮全量锁稳。\n图文引导：https://seandragon.github.io/t
- rip-2027-69ecde10/guides/p-17.html\n中银香港旺角预约拟真教程
- 与视频：https://seandragon.github.io/trip-2027-69ecde10/guides/p-18.ht
- ml
+SUMMARY:2027-01-27 00:00:00/08:00:00/14:00:00 · 中银主力首窗与 D5 
+ 跨境票
+DESCRIPTION:00:00 中银旺角 589 号主力窗、08:00 西九龙 T5770、1
+ 4:00 福田 T5709\n说明：初五、初六连续两天福田来回西九
+ 龙只要 14 分钟！注意香港西九龙早上 8 点放票、福田下
+ 午 2 点放票，共分四整点开抢，买时别取纸质票。\n操作
+ 步骤：\n1. 记牢西九龙 08:00 与福田 14:00 放票时差：由于 
+ 15 天预售含当日，D5（02-10）和 D6（02-11）的票在 01-27、01
+ -28 分别开售：每天 08:00:00 抢西九龙返福田（D5 T5770 20:11 
+ / D6 T5832 17:37），14:00:00 抢福田去西九龙（T5709 09:50）。 [
+ 四轮卡点 / 二等座 68 元/程]\n2. 务必使用居民身份证下单
+ 且不取纸质票：12306 乘车人证件选「居民身份证」（切
+ 勿提前到车站打印机换取纸质报销凭证，否则影响线上
+ 改退）；单班售罄立即切换前后 15 分钟备选 T5697 / T5688 /
+  T5728。 [绝不提前取纸质票]\n3. 守住西九龙发车前 30 分
+ 钟退改大限：跨境车票仅可改签 1 次、改签后不得退票
+ ；西九龙发车最晚前 30 分钟截止线上退改（D5 截止 02-10 
+ 19:41:00，D6 截止 02-11 17:07:00）。 [只可改签 1 次]\n避坑：
+ 只定一个下午 14:00 的闹钟，结果错过早上 08:00 西九龙回
+ 程放票。\n建议：01-27 和 01-28 两天按 08:00（返程）和 14:0
+ 0（去程）四轮全量锁稳。\n图文引导：https://seandragon.gith
+ ub.io/trip-2027-69ecde10/guides/p-17.html\n中银香港旺角预约拟真
+ 教程与视频：https://seandragon.github.io/trip-2027-69ecde10/guides/p
+ -18.html
 URL;VALUE=URI:https://seandragon.github.io/trip-2027-69ecde10/guides/p-17.h
  tml
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:提前 30 分钟准备：2027-01-27 00:00:00/08:00:00/14:00:00 
- · 中银首窗与 D5 跨境票
+ · 中银主力首窗与 D5 跨境票
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT2M
 ACTION:DISPLAY
 DESCRIPTION:最后 2 分钟准备刷新：2027-01-27 00:00:00/08:00:00/14:0
- 0:00 · 中银首窗与 D5 跨境票
+ 0:00 · 中银主力首窗与 D5 跨境票
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-19@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270128T080000
 DTEND;TZID=Asia/Shanghai:20270128T201000
@@ -331,9 +333,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-20@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270129T091500
 DTEND;TZID=Asia/Shanghai:20270129T141500
@@ -375,9 +377,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-22@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270130T090000
 DTEND;TZID=Asia/Shanghai:20270130T091500
@@ -420,9 +422,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-25@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270202T100000
 DTEND;TZID=Asia/Shanghai:20270202T101500
@@ -465,9 +467,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trip2027-task-p-6@chaoshan
-DTSTAMP:20261217T140947Z
-LAST-MODIFIED:20261217T140947Z
-SEQUENCE:6
+DTSTAMP:20261217T142604Z
+LAST-MODIFIED:20261217T142604Z
+SEQUENCE:7
 STATUS:CONFIRMED
 DTSTART;TZID=Asia/Shanghai:20270204T113000
 DTEND;TZID=Asia/Shanghai:20270204T114500
