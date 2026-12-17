@@ -1,4 +1,4 @@
-const CACHE_NAME = "trip-pwa-a1ee3c94";
+const CACHE_NAME = "trip-pwa-96ac5e40";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
@@ -98,9 +98,6 @@ self.addEventListener("fetch", (event) => {
   const reqUrl = new URL(req.url);
 
   if (reqUrl.origin !== self.location.origin) {
-    event.respondWith(
-      fetch(req).catch(() => new Response("", { status: 204, statusText: "Offline Cross-Origin Guard" }))
-    );
     return;
   }
 
