@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#164E63">
 <link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
-<title>12306 · 初七返京 G302 · 图文视频指南</title>
+<title>12306 · 初七返京 G302 · 图文与指引</title>
 <style>
 :root{
   --bg:#F6F4EF;
@@ -257,6 +257,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .ui-fb-banner{border:1.5px solid #9E2A2B;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;align-self:flex-start;background:#FFF7F7}
 .ui-fb-card{background:#FFFFFF;border:1px solid #DBD5C9;border-radius:10px;padding:9px 10px;font-size:11.5px;line-height:1.5;color:#182226}
 
+.sg-hero-grid.is-no-stage{grid-template-columns:minmax(0,1fr)}
 .wt-dir-box{position:relative}
 .wt-dir-sum{list-style:none;cursor:pointer;display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:700}
 .wt-dir-sum::-webkit-details-marker{display:none}
@@ -270,6 +271,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-pair-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub);padding-top:2px}
 .wt-pair-link{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);text-decoration:none;font-size:12px;font-weight:700}
 .wt-stage-tabs{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}
+.wt-stage-tabs.is-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .wt-seg-btn{
   border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:10px;
   padding:8px 8px;font-size:12px;font-weight:800;cursor:pointer;font-family:var(--font-sans);text-align:center;white-space:nowrap;
@@ -279,6 +281,70 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-seg-btn.is-warn.is-fallback-on{background:var(--err);border-color:var(--err);color:var(--inv)}
 .wt-pane{display:flex;flex-direction:column;gap:8px}
 .wt-pane[hidden]{display:none}
+.wt-shots-box{display:flex;flex-direction:column;gap:10px}
+.wt-shot-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.wt-shot-pill{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:5px 10px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-shot-pill.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
+.wt-shot-card{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.wt-shot-card[hidden]{display:none}
+.wt-shot-img-wrap{position:relative;cursor:zoom-in;background:#EAE7DF}
+.wt-shot-img-wrap img{display:block;width:100%;height:auto}
+.wt-shot-cap{padding:9px 11px;display:flex;flex-direction:column;gap:4px;background:var(--card);border-top:1px solid var(--line)}
+.wt-shot-cap strong{font-size:13px;color:var(--brand);line-height:1.35}
+.wt-shot-cap p{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink)}
+.wt-shot-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;font-size:11px;color:var(--muted)}
+.wt-zoom-btn,.wt-copy-btn,.wt-track-link,.wt-official-btn,.wt-tap-reset{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  border-radius:8px;font-family:var(--font-sans);font-weight:700;cursor:pointer;text-decoration:none;
+}
+.wt-zoom-btn{border:1px solid var(--brand);background:var(--brand-tint);color:var(--brand);padding:4px 9px;font-size:11.5px}
+.wt-shot-urls{display:flex;flex-wrap:wrap;gap:6px}
+.wt-official-btn{width:100%;border:1px solid var(--brand);background:var(--brand);color:var(--inv);padding:9px 12px;font-size:13px}
+.wt-lb{position:fixed;inset:0;z-index:80;background:rgba(15,23,30,0.86);padding:16px;display:flex;align-items:center;justify-content:center}
+.wt-lb[hidden]{display:none}
+.wt-lb-card{width:100%;max-width:540px;max-height:92vh;background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.wt-lb-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--brand);color:var(--inv);font-size:13px;font-weight:800}
+.wt-lb-close{border:1px solid rgba(255,255,255,0.45);background:transparent;color:var(--inv);border-radius:8px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-lb-body{overflow:auto;background:#182226;display:flex;justify-content:center;padding:8px}
+.wt-lb-body img{max-width:100%;height:auto;display:block;border-radius:6px}
+.wt-lb-cap{margin:0;padding:10px 14px;font-size:12.5px;line-height:1.5;color:var(--ink);background:var(--bg);border-top:1px solid var(--line)}
+.wt-tap-head-tools{display:flex;align-items:center;gap:6px}
+.wt-tap-progress{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--brand-tint);color:var(--brand);font-family:var(--font-mono);font-size:12px;font-weight:700}
+.wt-tap-reset{border:1px solid var(--line-s);background:var(--bg);color:var(--sub);padding:3px 8px;font-size:11.5px}
+.wt-tap-bar{height:6px;border-radius:999px;background:var(--subtle);overflow:hidden}
+.wt-tap-bar i{display:block;height:100%;background:var(--ok-ink);border-radius:999px;transition:width 0.2s ease}
+.wt-tracks-list{display:flex;flex-direction:column;gap:10px}
+.wt-track-card{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:11px 12px;display:flex;flex-direction:column;gap:8px}
+.wt-track-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+.wt-app-badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line-s);color:var(--ink);font-size:12px;font-weight:700}
+.wt-src-badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--sand-tint);border:1px solid var(--sand);color:var(--sand);font-size:11px;font-weight:700}
+.wt-track-title{margin:0;font-size:15.5px;line-height:1.35;font-weight:800;color:var(--ink)}
+.wt-track-actions{display:flex;flex-wrap:wrap;gap:6px}
+.wt-track-actions:empty{display:none}
+.wt-copy-btn{border:1px solid var(--brand);background:var(--brand);color:var(--inv);padding:6px 11px;font-size:12.5px}
+.wt-copy-btn.is-copied{background:var(--ok-ink);border-color:var(--ok-ink)}
+.wt-track-link{border:1px solid var(--brand);background:var(--card);color:var(--brand);padding:6px 11px;font-size:12.5px}
+.wt-tap-steps{display:flex;flex-direction:column;gap:7px}
+.wt-tap-step{display:flex;align-items:flex-start;gap:10px;padding:10px 11px;border-radius:10px;border:1.2px solid var(--line);background:var(--card);cursor:pointer;min-height:48px;transition:background-color 0.15s ease,border-color 0.15s ease}
+.wt-tap-step.is-checked{background:var(--ok-bg);border-color:var(--ok-ink)}
+.wt-tap-chk{width:22px;height:22px;flex-shrink:0;margin:2px 0 0;accent-color:var(--ok-ink);cursor:pointer}
+.wt-tap-step-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.wt-tap-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.wt-tap-num{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:11.5px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.wt-tap-step.is-checked .wt-tap-num{background:var(--ok-ink)}
+.wt-tap-pos{display:inline-flex;align-items:center;padding:2px 8px;border-radius:6px;background:var(--brand-tint);color:var(--brand);font-size:12px;font-weight:700}
+.wt-trail{display:flex;flex-wrap:wrap;align-items:center;gap:5px;line-height:1.4}
+.wt-crumb{display:inline-flex;align-items:center;padding:4px 9px;border-radius:8px;background:var(--bg);border:1.5px solid var(--brand);color:var(--ink);font-size:13.5px;font-weight:800;word-break:break-word}
+.wt-tap-step.is-checked .wt-crumb{background:var(--card);border-color:var(--ok-ink);color:var(--ok-ink)}
+.wt-crumb-sep{color:var(--sand);font-weight:800;font-size:14px}
+.wt-tap-note{font-size:13px;line-height:1.5;color:var(--sub)}
+.wt-trouble{background:var(--sand-tint);border:1px solid var(--sand);border-radius:9px;padding:8px 10px;font-size:12.5px;line-height:1.45;color:var(--ink)}
+.wt-trouble strong{color:var(--sand)}
+.wt-fb-inline{border:1px solid var(--sand);background:var(--sand-tint);border-radius:10px;padding:8px 11px;font-size:12.5px;color:var(--ink)}
+.wt-fb-inline summary{cursor:pointer;font-weight:800;color:var(--sand);list-style:none}
+.wt-fb-inline summary::-webkit-details-marker{display:none}
+.wt-fb-inline p{margin:6px 0 0;line-height:1.5}
+.wt-tap-foot{margin:0;font-size:11.5px;color:var(--muted)}
 .wt-sim-toolbar{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap}
 .wt-sim-actions{display:flex;gap:5px;flex-shrink:0}
 .wt-ctl-btn{border:1px solid var(--line-s);background:var(--bg);color:var(--ink);border-radius:9px;padding:5px 9px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
@@ -351,12 +417,14 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
   <div class="sg-facts"><div class="sg-fact-card"><span class="sg-fact-k">两轮时段</span><strong class="sg-fact-v">09:15 &amp; 14:00</strong><span class="sg-fact-s">深圳北主抢 · 福田兜底</span></div><div class="sg-fact-card"><span class="sg-fact-k">目标车次</span><strong class="sg-fact-v">G302 / G98</strong><span class="sg-fact-s">售罄 10 秒合单候补</span></div><div class="sg-fact-card is-warn"><span class="sg-fact-k">福田保底</span><strong class="sg-fact-v">T1052 · ¥960</strong><span class="sg-fact-s">最终只留同站同班</span></div></div>
   <div class="sg-hero-grid">
     <div class="sg-stage-col"><section class="sg-panel wt-lab" id="wt-lab" data-brand="#1677FF">
-  <div class="wt-stage-tabs" role="tablist" aria-label="切换观看模式">
-    <button type="button" class="wt-seg-btn is-active" id="wt-tab-video" role="tab" aria-selected="true">🎬 12s 视频</button>
-    <button type="button" class="wt-seg-btn" id="wt-tab-sim" role="tab" aria-selected="false">📱 动手演练</button>
+  <div class="wt-stage-tabs is-4" role="tablist" aria-label="切换观看模式">
+    <button type="button" class="wt-seg-btn is-active" id="wt-tab-shots" role="tab" aria-selected="true">🌐 官网原图 (1)</button>
+    <button type="button" class="wt-seg-btn" id="wt-tab-video" role="tab" aria-selected="false">🎬 12s 示意</button>
+    <button type="button" class="wt-seg-btn" id="wt-tab-sim" role="tab" aria-selected="false">📱 动手点</button>
     <button type="button" class="wt-seg-btn is-warn" id="wt-btn-fallback">⚠ 兜底</button>
   </div>
-  <div class="wt-pane" id="wt-pane-video">
+  <div class="wt-pane" id="wt-pane-shots"><div class="wt-shots-box"><figure class="wt-shot-card" data-shot-frame="0"><div class="wt-shot-img-wrap" data-lightbox-src="./shots/rail-12306-shot-1.jpg" data-lightbox-cap="填好出发地、目的地与乘车日；春运放票强烈建议提前 10 分钟在 12306 App 填好「购票信息预填」准点一键提交。" role="button" tabindex="0" aria-label="点击放大查看官网原图"><img src="./shots/rail-12306-shot-1.jpg" alt="12306 官网购票查询台" width="1024" height="824" loading="eager"></div><figcaption class="wt-shot-cap"><strong>🌐 12306 官网购票查询台</strong><p>填好出发地、目的地与乘车日；春运放票强烈建议提前 10 分钟在 12306 App 填好「购票信息预填」准点一键提交。</p><div class="wt-shot-meta"><span>官网截图日期：2026-12-17</span><button type="button" class="wt-zoom-btn" data-lightbox-src="./shots/rail-12306-shot-1.jpg" data-lightbox-cap="填好出发地、目的地与乘车日；春运放票强烈建议提前 10 分钟在 12306 App 填好「购票信息预填」准点一键提交。">🔍 放大看图</button></div></figcaption></figure><div class="wt-shot-urls"><a class="wt-official-btn" href="https://www.12306.cn/index/" target="_blank" rel="noopener noreferrer">🌐 打开官方页面 ↗</a></div><div class="wt-lb" id="wt-lightbox" hidden role="dialog" aria-modal="true" aria-label="官网原图放大"><div class="wt-lb-card"><div class="wt-lb-head"><span>🌐 官网原图放大对照</span><button type="button" class="wt-lb-close" id="wt-lb-close" aria-label="关闭大图">✕ 关闭</button></div><div class="wt-lb-body"><img id="wt-lb-img" src="" alt="官网原图放大"></div><p class="wt-lb-cap" id="wt-lb-cap"></p></div></div></div></div>
+  <div class="wt-pane" id="wt-pane-video" hidden>
     <div class="wt-video-frame">
       <video id="wt-video" controls playsinline muted preload="metadata" width="540" height="960" poster="./videos/p-20-poster.jpg">
         <source src="./videos/p-20.mp4" type="video/mp4">
@@ -389,7 +457,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
       <span id="wt-cap-sub">分抢 G302 与午间 G98 / G382</span>
     </div>
   </div>
-  <p class="wt-disclaimer">拟真教学界面 · 不含证件与手机号（以 2027 官方页面为准）</p>
+  <p class="wt-disclaimer">流程示意动效（非真机录屏），操作请以官网原图与逐按钮口令为准</p>
 </section>
 <script>
 window.__WT_CFG__ = {
@@ -398,10 +466,23 @@ window.__WT_CFG__ = {
 };
 </script></div>
     <div class="sg-guide-col">
+      <section class="sg-panel wt-tap-panel" id="tap-tracks-panel" data-task-id="p-20">
+  <div class="sg-panel-head">
+    <h2 class="sg-h2">手机照着点 · 一步一勾选</h2>
+    <div class="wt-tap-head-tools">
+      <span class="wt-tap-progress" id="wt-tap-progress">已完成 0 / 2 步</span>
+      <button type="button" class="wt-tap-reset" id="wt-tap-reset">清空</button>
+    </div>
+  </div>
+  <div class="wt-tap-bar" aria-hidden="true"><i id="wt-tap-bar-fill" style="width:0%"></i></div>
+  <div class="wt-tracks-list"><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 铁路 12306 App（优先）/ 12306 官网</span><span class="wt-src-badge">🌐 官方网页原图对照</span></div><h3 class="wt-track-title">铁路 12306 App 两轮抢 D7 初七返京（09:15 深圳北 / 14:00 福田）</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="G302" data-copy-label="📋 复制：G302">📋 复制：G302</button><a class="wt-track-link" href="https://www.12306.cn/index/" target="_blank" rel="noopener noreferrer">🌐 官网 ↗</a></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p20-rail-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p20-rail-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">01-29 09:05 预填 → 09:15 抢</span></div><div class="wt-trail"><span class="wt-crumb">深圳北 → 北京西</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">一人抢 G302 (07:55) · 另一人抢 G98 (11:41)</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">10 秒未中合交 G302+G98 24h 官方候补</span></div><div class="wt-tap-note">周五运行图按 G382 对应，同一时段直接搜出勾选</div></div></label><label class="wt-tap-step" data-tap-step="p20-rail-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p20-rail-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">14:00:00 福田兜底 → 只留 1 单</span></div><div class="wt-trail"><span class="wt-crumb">未兑现于 13:59:30 切福田 → 北京西</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">14:00 抢 T1052 (06:35→17:58 · ¥960)</span></div><div class="wt-tap-note">深圳北候补后出兑现再退多余订单，最终只留双人同站同班并核对 D7 当日安排</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>切忌买成两张不同车站的车票或忘了取消多余候补导致重复扣款。</div></article></div>
+  
+  <p class="wt-tap-foot">提示：本页口令不含身份证或手机号；勾选状态自动存于本机浏览器。</p>
+</section>
       <section class="sg-panel sg-steps-panel">
         <div class="sg-panel-head">
-          <h2 class="sg-h2">3 步操作清单</h2>
-          <span class="sg-step-hint">点某步同步高亮演示</span>
+          <h2 class="sg-h2">3 步总览清单</h2>
+          <span class="sg-step-hint">点击展开完整要点</span>
         </div>
         <div class="sg-steps-list"><div class="sg-step-card is-active" data-step-card="0" role="button" tabindex="0"><span class="sg-step-num">01</span><div class="sg-step-main"><h3 class="sg-step-title">09:15 双机分抢深圳北 G302 (07:55) 与 G98</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 09:15:00 深圳北双机抢 G302 与 G98 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">09:05 在 12306 预填「深圳北 → 北京西」G302（07:55→16:27，二等座 1,107.5 元）；09:15:00 一人抢 G302、另一人抢午间 G98（周五图 G382，11:41→19:30）。</p><div class="sg-tags"><span class="sg-tag">深圳北 09:15 起售</span></div></div></details></div></div><div class="sg-step-card" data-step-card="1" role="button" tabindex="0"><span class="sg-step-num">02</span><div class="sg-step-main"><h3 class="sg-step-title">售罄 10 秒合交 G302+G98 官方 24h 候补</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 10 秒未出立即交 24 小时官方候补 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">两车均售罄立即提交覆盖 G302 + G98 的 24 小时 12306 官方候补（同一候补需求绝不部分兑现，可随时主动终止全额退款）。</p><div class="sg-tags"><span class="sg-tag">不分开两张单走</span></div></div></details></div></div><div class="sg-step-card" data-step-card="2" role="button" tabindex="0"><span class="sg-step-num">03</span><div class="sg-step-main"><h3 class="sg-step-title">未兑现于 14:00 抢福田 T1052 兜底 · 只留 1 单</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 14:00:00 福田 T1052 兜底＋只留唯一车次 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">若深圳北候补仍未兑现，13:59:30 就位在 14:00:00 抢福田直发 T1052（06:35→17:58，二等座 960 元）保底；出票确定后退掉余单并同步切换本页 D7 分支。</p><div class="sg-tags"><span class="sg-tag">福田 14:00 起售</span><span class="sg-tag">保底 960 元</span></div></div></details></div></div></div>
       </section>
@@ -498,13 +579,152 @@ window.__WT_CFG__ = {
 <script>
 
 (function () {
+  var shotTabs = document.querySelectorAll("[data-shot-tab]");
+  var shotFrames = document.querySelectorAll("[data-shot-frame]");
+  shotTabs.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var idx = Number(btn.getAttribute("data-shot-tab")) || 0;
+      shotTabs.forEach(function (b) {
+        b.classList.toggle("is-active", Number(b.getAttribute("data-shot-tab")) === idx);
+      });
+      shotFrames.forEach(function (f) {
+        f.hidden = Number(f.getAttribute("data-shot-frame")) !== idx;
+      });
+    });
+  });
+
+  var lb = document.getElementById("wt-lightbox");
+  var lbImg = document.getElementById("wt-lb-img");
+  var lbCap = document.getElementById("wt-lb-cap");
+  var lbClose = document.getElementById("wt-lb-close");
+  function openLb(src, cap) {
+    if (!lb || !lbImg) return;
+    lbImg.src = src || "";
+    if (lbCap) lbCap.textContent = cap || "";
+    lb.hidden = false;
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+  }
+  document.querySelectorAll("[data-lightbox-src]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      openLb(el.getAttribute("data-lightbox-src"), el.getAttribute("data-lightbox-cap"));
+    });
+    el.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        openLb(el.getAttribute("data-lightbox-src"), el.getAttribute("data-lightbox-cap"));
+      }
+    });
+  });
+  if (lbClose) lbClose.addEventListener("click", closeLb);
+  if (lb) {
+    lb.addEventListener("click", function (ev) {
+      if (ev.target === lb) closeLb();
+    });
+  }
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && lb && !lb.hidden) closeLb();
+  });
+
+  document.querySelectorAll("[data-copy-text]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var val = btn.getAttribute("data-copy-text") || "";
+      var orig = btn.getAttribute("data-copy-label") || btn.textContent;
+      function markOk() {
+        btn.classList.add("is-copied");
+        btn.textContent = "已复制：" + val + " ✓";
+        window.setTimeout(function () {
+          btn.classList.remove("is-copied");
+          btn.textContent = orig;
+        }, 1600);
+      }
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(val).then(markOk).catch(function () {
+          var ta = document.createElement("textarea");
+          ta.value = val;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          markOk();
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = val;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        markOk();
+      }
+    });
+  });
+
+  var tapPanel = document.getElementById("tap-tracks-panel");
+  if (tapPanel) {
+    var tid = tapPanel.getAttribute("data-task-id") || "guide";
+    var storeKey = "trip27_tap_" + tid;
+    var chks = tapPanel.querySelectorAll(".wt-tap-chk");
+    var progEl = document.getElementById("wt-tap-progress");
+    var fillEl = document.getElementById("wt-tap-bar-fill");
+    var resetTapBtn = document.getElementById("wt-tap-reset");
+    var savedMap = {};
+    try {
+      var raw = window.localStorage.getItem(storeKey);
+      if (raw) savedMap = JSON.parse(raw) || {};
+    } catch (e) { savedMap = {}; }
+
+    function syncTapUi() {
+      var done = 0;
+      var total = chks.length;
+      chks.forEach(function (chk) {
+        var k = chk.getAttribute("data-tap-chk") || "";
+        var row = chk.closest(".wt-tap-step");
+        if (chk.checked) {
+          done += 1;
+          savedMap[k] = 1;
+        } else {
+          delete savedMap[k];
+        }
+        if (row) row.classList.toggle("is-checked", chk.checked);
+      });
+      if (progEl) progEl.textContent = "已完成 " + done + " / " + total + " 步";
+      if (fillEl) fillEl.style.width = (total > 0 ? Math.round((done * 100) / total) : 0) + "%";
+      try { window.localStorage.setItem(storeKey, JSON.stringify(savedMap)); } catch (e) {}
+    }
+
+    chks.forEach(function (chk) {
+      var k = chk.getAttribute("data-tap-chk") || "";
+      if (savedMap[k]) chk.checked = true;
+      chk.addEventListener("change", syncTapUi);
+    });
+    if (resetTapBtn) {
+      resetTapBtn.addEventListener("click", function () {
+        chks.forEach(function (chk) { chk.checked = false; });
+        syncTapUi();
+      });
+    }
+    syncTapUi();
+  }
+})();
+(function () {
   var cfg = window.__WT_CFG__;
   if (!cfg || !Array.isArray(cfg.scenes) || !cfg.scenes.length) return;
   var curScene = 0;
   var isFallback = false;
   var autoTimer = null;
+  var tabShots = document.getElementById("wt-tab-shots");
   var tabVideo = document.getElementById("wt-tab-video");
   var tabSim = document.getElementById("wt-tab-sim");
+  var paneShots = document.getElementById("wt-pane-shots");
   var paneVideo = document.getElementById("wt-pane-video");
   var paneSim = document.getElementById("wt-pane-sim");
   var states = document.querySelectorAll(".sim-state");
@@ -522,12 +742,19 @@ window.__WT_CFG__ = {
   var offlineEl = document.getElementById("wt-video-offline");
 
   function setStageTab(tab) {
+    var showShots = tab === "shots" && Boolean(paneShots);
     var showSim = tab === "sim";
-    if (paneVideo) paneVideo.hidden = showSim;
+    var showVideo = !showShots && !showSim;
+    if (paneShots) paneShots.hidden = !showShots;
+    if (paneVideo) paneVideo.hidden = !showVideo;
     if (paneSim) paneSim.hidden = !showSim;
+    if (tabShots) {
+      tabShots.classList.toggle("is-active", showShots);
+      tabShots.setAttribute("aria-selected", showShots ? "true" : "false");
+    }
     if (tabVideo) {
-      tabVideo.classList.toggle("is-active", !showSim);
-      tabVideo.setAttribute("aria-selected", showSim ? "false" : "true");
+      tabVideo.classList.toggle("is-active", showVideo);
+      tabVideo.setAttribute("aria-selected", showVideo ? "true" : "false");
     }
     if (tabSim) {
       tabSim.classList.toggle("is-active", showSim);
@@ -654,6 +881,7 @@ window.__WT_CFG__ = {
     }, 850);
   }
 
+  if (tabShots) tabShots.addEventListener("click", function () { setStageTab("shots"); });
   if (tabVideo) tabVideo.addEventListener("click", function () { setStageTab("video"); });
   if (tabSim) tabSim.addEventListener("click", function () { setStageTab("sim"); });
   if (offlineSimBtn) offlineSimBtn.addEventListener("click", function () { setStageTab("sim"); setScene(0, true); });

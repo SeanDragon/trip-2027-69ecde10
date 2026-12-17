@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#164E63">
 <link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
-<title>普通户口径 · 支付宝非货基与资产证明 · 图文视频指南</title>
+<title>普通户口径 · 支付宝非货基与资产证明 · 操作指南</title>
 <style>
 :root{
   --bg:#F6F4EF;
@@ -257,6 +257,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .ui-fb-banner{border:1.5px solid #9E2A2B;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;align-self:flex-start;background:#FFF7F7}
 .ui-fb-card{background:#FFFFFF;border:1px solid #DBD5C9;border-radius:10px;padding:9px 10px;font-size:11.5px;line-height:1.5;color:#182226}
 
+.sg-hero-grid.is-no-stage{grid-template-columns:minmax(0,1fr)}
 .wt-dir-box{position:relative}
 .wt-dir-sum{list-style:none;cursor:pointer;display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:700}
 .wt-dir-sum::-webkit-details-marker{display:none}
@@ -270,6 +271,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-pair-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub);padding-top:2px}
 .wt-pair-link{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);text-decoration:none;font-size:12px;font-weight:700}
 .wt-stage-tabs{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}
+.wt-stage-tabs.is-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .wt-seg-btn{
   border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:10px;
   padding:8px 8px;font-size:12px;font-weight:800;cursor:pointer;font-family:var(--font-sans);text-align:center;white-space:nowrap;
@@ -279,6 +281,70 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-seg-btn.is-warn.is-fallback-on{background:var(--err);border-color:var(--err);color:var(--inv)}
 .wt-pane{display:flex;flex-direction:column;gap:8px}
 .wt-pane[hidden]{display:none}
+.wt-shots-box{display:flex;flex-direction:column;gap:10px}
+.wt-shot-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.wt-shot-pill{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:5px 10px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-shot-pill.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
+.wt-shot-card{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.wt-shot-card[hidden]{display:none}
+.wt-shot-img-wrap{position:relative;cursor:zoom-in;background:#EAE7DF}
+.wt-shot-img-wrap img{display:block;width:100%;height:auto}
+.wt-shot-cap{padding:9px 11px;display:flex;flex-direction:column;gap:4px;background:var(--card);border-top:1px solid var(--line)}
+.wt-shot-cap strong{font-size:13px;color:var(--brand);line-height:1.35}
+.wt-shot-cap p{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink)}
+.wt-shot-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;font-size:11px;color:var(--muted)}
+.wt-zoom-btn,.wt-copy-btn,.wt-track-link,.wt-official-btn,.wt-tap-reset{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  border-radius:8px;font-family:var(--font-sans);font-weight:700;cursor:pointer;text-decoration:none;
+}
+.wt-zoom-btn{border:1px solid var(--brand);background:var(--brand-tint);color:var(--brand);padding:4px 9px;font-size:11.5px}
+.wt-shot-urls{display:flex;flex-wrap:wrap;gap:6px}
+.wt-official-btn{width:100%;border:1px solid var(--brand);background:var(--brand);color:var(--inv);padding:9px 12px;font-size:13px}
+.wt-lb{position:fixed;inset:0;z-index:80;background:rgba(15,23,30,0.86);padding:16px;display:flex;align-items:center;justify-content:center}
+.wt-lb[hidden]{display:none}
+.wt-lb-card{width:100%;max-width:540px;max-height:92vh;background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.wt-lb-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--brand);color:var(--inv);font-size:13px;font-weight:800}
+.wt-lb-close{border:1px solid rgba(255,255,255,0.45);background:transparent;color:var(--inv);border-radius:8px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-lb-body{overflow:auto;background:#182226;display:flex;justify-content:center;padding:8px}
+.wt-lb-body img{max-width:100%;height:auto;display:block;border-radius:6px}
+.wt-lb-cap{margin:0;padding:10px 14px;font-size:12.5px;line-height:1.5;color:var(--ink);background:var(--bg);border-top:1px solid var(--line)}
+.wt-tap-head-tools{display:flex;align-items:center;gap:6px}
+.wt-tap-progress{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--brand-tint);color:var(--brand);font-family:var(--font-mono);font-size:12px;font-weight:700}
+.wt-tap-reset{border:1px solid var(--line-s);background:var(--bg);color:var(--sub);padding:3px 8px;font-size:11.5px}
+.wt-tap-bar{height:6px;border-radius:999px;background:var(--subtle);overflow:hidden}
+.wt-tap-bar i{display:block;height:100%;background:var(--ok-ink);border-radius:999px;transition:width 0.2s ease}
+.wt-tracks-list{display:flex;flex-direction:column;gap:10px}
+.wt-track-card{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:11px 12px;display:flex;flex-direction:column;gap:8px}
+.wt-track-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+.wt-app-badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line-s);color:var(--ink);font-size:12px;font-weight:700}
+.wt-src-badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--sand-tint);border:1px solid var(--sand);color:var(--sand);font-size:11px;font-weight:700}
+.wt-track-title{margin:0;font-size:15.5px;line-height:1.35;font-weight:800;color:var(--ink)}
+.wt-track-actions{display:flex;flex-wrap:wrap;gap:6px}
+.wt-track-actions:empty{display:none}
+.wt-copy-btn{border:1px solid var(--brand);background:var(--brand);color:var(--inv);padding:6px 11px;font-size:12.5px}
+.wt-copy-btn.is-copied{background:var(--ok-ink);border-color:var(--ok-ink)}
+.wt-track-link{border:1px solid var(--brand);background:var(--card);color:var(--brand);padding:6px 11px;font-size:12.5px}
+.wt-tap-steps{display:flex;flex-direction:column;gap:7px}
+.wt-tap-step{display:flex;align-items:flex-start;gap:10px;padding:10px 11px;border-radius:10px;border:1.2px solid var(--line);background:var(--card);cursor:pointer;min-height:48px;transition:background-color 0.15s ease,border-color 0.15s ease}
+.wt-tap-step.is-checked{background:var(--ok-bg);border-color:var(--ok-ink)}
+.wt-tap-chk{width:22px;height:22px;flex-shrink:0;margin:2px 0 0;accent-color:var(--ok-ink);cursor:pointer}
+.wt-tap-step-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.wt-tap-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.wt-tap-num{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:11.5px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.wt-tap-step.is-checked .wt-tap-num{background:var(--ok-ink)}
+.wt-tap-pos{display:inline-flex;align-items:center;padding:2px 8px;border-radius:6px;background:var(--brand-tint);color:var(--brand);font-size:12px;font-weight:700}
+.wt-trail{display:flex;flex-wrap:wrap;align-items:center;gap:5px;line-height:1.4}
+.wt-crumb{display:inline-flex;align-items:center;padding:4px 9px;border-radius:8px;background:var(--bg);border:1.5px solid var(--brand);color:var(--ink);font-size:13.5px;font-weight:800;word-break:break-word}
+.wt-tap-step.is-checked .wt-crumb{background:var(--card);border-color:var(--ok-ink);color:var(--ok-ink)}
+.wt-crumb-sep{color:var(--sand);font-weight:800;font-size:14px}
+.wt-tap-note{font-size:13px;line-height:1.5;color:var(--sub)}
+.wt-trouble{background:var(--sand-tint);border:1px solid var(--sand);border-radius:9px;padding:8px 10px;font-size:12.5px;line-height:1.45;color:var(--ink)}
+.wt-trouble strong{color:var(--sand)}
+.wt-fb-inline{border:1px solid var(--sand);background:var(--sand-tint);border-radius:10px;padding:8px 11px;font-size:12.5px;color:var(--ink)}
+.wt-fb-inline summary{cursor:pointer;font-weight:800;color:var(--sand);list-style:none}
+.wt-fb-inline summary::-webkit-details-marker{display:none}
+.wt-fb-inline p{margin:6px 0 0;line-height:1.5}
+.wt-tap-foot{margin:0;font-size:11.5px;color:var(--muted)}
 .wt-sim-toolbar{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap}
 .wt-sim-actions{display:flex;gap:5px;flex-shrink:0}
 .wt-ctl-btn{border:1px solid var(--line-s);background:var(--bg);color:var(--ink);border-radius:9px;padding:5px 9px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
@@ -340,7 +406,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
   <div class="sg-top-bar">
     <div class="sg-top-badges">
       <span class="sg-kicker">03 / 17</span>
-      <span class="sg-cd" id="sg-countdown">行前备料 · 图文+视频</span>
+      <span class="sg-cd" id="sg-countdown">行前备料 · 逐按钮勾选</span>
     </div>
     <div class="sg-top-actions">
       <details class="wt-dir-box"><summary class="wt-dir-sum">17 教程目录 ▾</summary><div class="wt-dir-grid"><div class="wt-dir-row"><span class="wt-dir-grp">香港开户备料</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-9.html">住址证明 · 信用卡/备选</a><a class="wt-dir-pill" href="./p-8.html">工资流水 · 个税社保</a><a class="wt-dir-pill is-cur" href="./p-11.html">非货基 · 资产证明</a><a class="wt-dir-pill" href="./p-12.html">港币小钞 · 存现八达通</a><a class="wt-dir-pill" href="./p-13.html">港卡 · App · 12367</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">香港双银行预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-5.html">汇丰 · 旺角 673 号</a><a class="wt-dir-pill" href="./p-18.html">中银 · 旺角分行</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">微信小程序预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-24.html">初二海上焰火</a><a class="wt-dir-pill" href="./p-22.html">潮博免费票＋漫游</a><a class="wt-dir-pill" href="./p-25.html">美丽深圳灯光秀</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">跨境票与高铁值机</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-15.html">香港故宫门票</a><a class="wt-dir-pill" href="./p-14.html">D1 深汕 T6348</a><a class="wt-dir-pill" href="./p-16.html">D4 汕深比价抢</a><a class="wt-dir-pill" href="./p-17.html">深港四轮 ¥68</a><a class="wt-dir-pill" href="./p-19.html">HU7705 满 7 天复核</a><a class="wt-dir-pill" href="./p-20.html">D7 返京 G302 / 兜底</a><a class="wt-dir-pill" href="./p-6.html">HU7705 值机连座</a></div></div></div></details>
@@ -349,59 +415,26 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
   </div>
   <h1 class="sg-title">普通户口径 · 支付宝非货基与资产证明</h1>
   <div class="sg-facts"><div class="sg-fact-card"><span class="sg-fact-k">中银策略</span><strong class="sg-fact-v">普通储蓄综合户</strong><span class="sg-fact-s">绕开投资专户追查</span></div><div class="sg-fact-card"><span class="sg-fact-k">重点材料</span><strong class="sg-fact-v">非货基近 3 月</strong><span class="sg-fact-s">股/指/混/债基记录</span></div><div class="sg-fact-card is-warn"><span class="sg-fact-k">严格禁区</span><strong class="sg-fact-v">余额宝不认</strong><span class="sg-fact-s">货币基金不算投资</span></div></div>
-  <div class="sg-hero-grid">
-    <div class="sg-stage-col"><section class="sg-panel wt-lab" id="wt-lab" data-brand="#1677FF">
-  <div class="wt-stage-tabs" role="tablist" aria-label="切换观看模式">
-    <button type="button" class="wt-seg-btn is-active" id="wt-tab-video" role="tab" aria-selected="true">🎬 16s 视频</button>
-    <button type="button" class="wt-seg-btn" id="wt-tab-sim" role="tab" aria-selected="false">📱 动手演练</button>
-    <button type="button" class="wt-seg-btn is-warn" id="wt-btn-fallback">⚠ 兜底</button>
-  </div>
-  <div class="wt-pane" id="wt-pane-video">
-    <div class="wt-video-frame">
-      <video id="wt-video" controls playsinline muted preload="metadata" width="540" height="960" poster="./videos/p-11-poster.jpg">
-        <source src="./videos/p-11.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="wt-video-offline" id="wt-video-offline" hidden>
-      <span>离线未加载视频，可直接点下方按钮动手演练：</span>
-      <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-offline-sim">切到离线动手演练 →</button>
-    </div>
-    <div class="wt-chap-list" id="wt-chap-list"><button type="button" class="wt-chap-btn is-active" data-vid-seek="0.0" data-sim-nav-sync="0" title="00:00">1 普通储蓄口径</button><button type="button" class="wt-chap-btn" data-vid-seek="3.8" data-sim-nav-sync="1" title="00:03">2 选非货币基金</button><button type="button" class="wt-chap-btn" data-vid-seek="7.88" data-sim-nav-sync="2" title="00:07">3 申请资产证明</button><button type="button" class="wt-chap-btn" data-vid-seek="11.96" data-sim-nav-sync="3" title="00:11">4 分袋备审</button></div>
-  </div>
-  <div class="wt-pane" id="wt-pane-sim" hidden>
-    <div class="wt-sim-toolbar">
-      <div class="wt-scene-pills" id="wt-scene-pills"><button type="button" class="wt-scene-pill is-active" data-sim-nav="0">1 普通储蓄口径</button><button type="button" class="wt-scene-pill" data-sim-nav="1">2 选非货币基金</button><button type="button" class="wt-scene-pill" data-sim-nav="2">3 申请资产证明</button><button type="button" class="wt-scene-pill" data-sim-nav="3">4 分袋备审</button></div>
-      <div class="wt-sim-actions">
-        <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-autoplay">▶ 自动</button>
-        <button type="button" class="wt-ctl-btn" id="wt-btn-reset" hidden>↺</button>
-      </div>
-    </div>
-    <div class="wt-phone-shell" id="wt-phone-shell">
-      <div class="wt-phone-notch"></div>
-      <div class="wt-phone-url">支付宝 → 理财与总资产 → 资产证明</div>
-      <div class="wt-phone-screen" id="wt-phone-screen">
-        <div class="sim-state" data-sim-scene="0" data-sim-phase="pre"><div class="ui-app-head" style="background:#1677FF">中银柜台 · 账户类型与用途</div><div class="ui-note-pill">专设投资户常加查境外收入与高门槛券商交割单</div><div class="ui-row-card is-target"><div><div class="ui-card-t">普通储蓄 / 综合户</div><div class="ui-card-s">港元外币定存＋旅游消费＋资金管理</div></div><span class="ui-pill-tag">推荐</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">专属投资 / 证券户</div><div class="ui-card-s">易触发境外收入说明与交割单严审</div></div><span class="ui-pill-tag">避开</span></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#1677FF" data-sim-hotspot="1">锁定普通储蓄综合户口径</button></div><div class="sim-state" data-sim-scene="0" data-sim-phase="post" hidden><div class="ui-app-head" style="background:#1677FF">中银柜台 · 账户类型与用途</div><div class="ui-note-pill">专设投资户常加查境外收入与高门槛券商交割单</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">普通储蓄 / 综合户</div><div class="ui-card-s">港元外币定存＋旅游消费＋资金管理</div></div><span class="ui-pill-tag">已办 ✓</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">专属投资 / 证券户</div><div class="ui-card-s">易触发境外收入说明与交割单严审</div></div><span class="ui-pill-tag">避开</span></div><button type="button" class="ui-btn is-done" style="--btn-bg:#1677FF">开户口径已对齐 ✓</button></div><div class="sim-state" data-sim-scene="1" data-sim-phase="pre" hidden><div class="ui-app-head" style="background:#1677FF">支付宝 · 理财 → 基金</div><div class="ui-alert-strip">余额宝与货币基金不计入投资证明！</div><div class="ui-row-card is-target"><div><div class="ui-card-t">股/指/混/债型非货基</div><div class="ui-card-s">留存持仓＋近 3 月买入/定投页</div></div><span class="ui-pill-tag">认可</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">A 股/ETF 券商交割单</div><div class="ui-card-s">如有则手机留底，无则靠非货基</div></div><span class="ui-pill-tag">加分</span></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#1677FF" data-sim-hotspot="1">保存非货基近 3 月记录</button></div><div class="sim-state" data-sim-scene="1" data-sim-phase="post" hidden><div class="ui-app-head" style="background:#1677FF">支付宝 · 理财 → 基金</div><div class="ui-alert-strip">余额宝与货币基金不计入投资证明！</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">股/指/混/债型非货基</div><div class="ui-card-s">留存持仓＋近 3 月买入/定投页</div></div><span class="ui-pill-tag">已办 ✓</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">A 股/ETF 券商交割单</div><div class="ui-card-s">如有则手机留底，无则靠非货基</div></div><span class="ui-pill-tag">加分</span></div><button type="button" class="ui-btn is-done" style="--btn-bg:#1677FF">非货基记录已留底 ✓</button></div><div class="sim-state" data-sim-scene="2" data-sim-phase="pre" hidden><div class="ui-app-head" style="background:#1677FF">支付宝 · 我的 → 总资产 → 资产证明</div><div class="ui-field"><span class="ui-lbl">涵盖范畴</span><div class="ui-select">余额/基金持仓官方汇总与验真码</div></div><div class="ui-field"><span class="ui-lbl">协同展示</span><div class="ui-select">配本人手机银行存款/理财页</div></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#1677FF" data-sim-hotspot="1">生成带验真码《资产证明》</button></div><div class="sim-state" data-sim-scene="2" data-sim-phase="post" hidden><div class="ui-app-head" style="background:#1677FF">支付宝 · 我的 → 总资产 → 资产证明</div><div class="ui-field"><span class="ui-lbl">涵盖范畴</span><div class="ui-select is-hi">余额/基金持仓官方汇总与验真码</div></div><div class="ui-field"><span class="ui-lbl">协同展示</span><div class="ui-select is-hi">配本人手机银行存款/理财页</div></div><button type="button" class="ui-btn is-done" style="--btn-bg:#1677FF">官方证明已打印 ✓</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="pre" hidden><div class="ui-done-banner" style="background:#1677FF">非货基与《资产证明》 · 已备妥</div><div class="ui-kv-list"><div class="ui-kv"><span>柜台申办类型</span><strong>普通储蓄/综合户（非专门投资户）</strong></div><div class="ui-kv"><span>纸本证明</span><strong>支付宝可验真《资产证明》A4</strong></div><div class="ui-kv"><span>手机留底</span><strong>非货基近 3 月定投/买入＋存款页</strong></div></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#1677FF" data-sim-hotspot="1">完成双人资产证明整备</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="post" hidden><div class="ui-done-banner" style="background:#1677FF">非货基与《资产证明》 · 已备妥</div><div class="ui-kv-list"><div class="ui-kv"><span>柜台申办类型</span><strong>普通储蓄/综合户（非专门投资户）</strong></div><div class="ui-kv"><span>纸本证明</span><strong>支付宝可验真《资产证明》A4</strong></div><div class="ui-kv"><span>手机留底</span><strong>非货基近 3 月定投/买入＋存款页</strong></div></div><button type="button" class="ui-btn is-done" style="--btn-bg:#1677FF">资产材料已就绪 ✓</button></div><div class="sim-state" data-sim-scene="fallback" data-sim-phase="fallback" hidden><div class="ui-fb-banner" style="border-color:#1677FF;color:#1677FF">口径调整 · 非货基配合</div><div class="ui-h3">被问到投资经历或股票交割单</div><div class="ui-fb-card">1. 重申办理普通储蓄/综合户，以港元外币储蓄及旅游消费为主；2. 若有券商 A 股/ETF 交割单即在手机展示，同时递上支付宝非货基近 3 月买入记录与可验真《资产证明》A4。</div><div class="ui-note-pill">切回上方「正常备料主线」可继续点击每步演练</div></div>
-        <div class="wt-finger" id="wt-finger" aria-hidden="true"></div>
-      </div>
-    </div>
-    <div class="wt-caption-bar" id="wt-caption-bar">
-      <strong id="wt-cap-title">① 明确申办「普通储蓄/综合户」</strong>
-      <span id="wt-cap-sub">储蓄定存 ＋ 旅游消费 ＋ 日常跨境管理</span>
-    </div>
-  </div>
-  <p class="wt-disclaimer">拟真教学界面 · 不含证件与手机号（以 2027 官方页面为准）</p>
-</section>
-<script>
-window.__WT_CFG__ = {
-  scenes: [{"caption": "① 明确申办「普通储蓄/综合户」", "subcap": "储蓄定存 ＋ 旅游消费 ＋ 日常跨境管理", "stepIdx": 0, "ts": 0.0}, {"caption": "② 截存「非货币基金」持仓＋近 3 月买入", "subcap": "余额宝/货基常被认定为活期现金管理", "stepIdx": 1, "ts": 3.8}, {"caption": "③ 支付宝「总资产 → 资产证明」导 PDF", "subcap": "官方出具含在线验真二维码 · A4 打印", "stepIdx": 2, "ts": 7.88}, {"caption": "④ 各自装入独立袋 · 问及再亮证", "subcap": "汇丰线上免交，中银柜台备审用", "stepIdx": 2, "ts": 11.96}],
-  fallbackCaption: "先说明申办普通储蓄/综合户，再展示支付宝非货基近 3 月买入、手机银行存款及可验真《资产证明》"
-};
-</script></div>
+  <div class="sg-hero-grid is-no-stage">
+    
     <div class="sg-guide-col">
+      <section class="sg-panel wt-tap-panel" id="tap-tracks-panel" data-task-id="p-11">
+  <div class="sg-panel-head">
+    <h2 class="sg-h2">手机照着点 · 一步一勾选</h2>
+    <div class="wt-tap-head-tools">
+      <span class="wt-tap-progress" id="wt-tap-progress">已完成 0 / 6 步</span>
+      <button type="button" class="wt-tap-reset" id="wt-tap-reset">清空</button>
+    </div>
+  </div>
+  <div class="wt-tap-bar" aria-hidden="true"><i id="wt-tap-bar-fill" style="width:0%"></i></div>
+  <div class="wt-tracks-list"><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 中银香港 589 号普通柜台现场回答</span><span class="wt-src-badge">🧭 精准按钮口令 · 无伪造界面</span></div><h3 class="wt-track-title">锁定中银 589 柜台开户种类与问答口径</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="个人港元及外币储蓄定存、赴港旅游消费及日常跨境资金管理" data-copy-label="📋 复制：个人港元及外币储蓄定存、赴港旅游消费及日常跨境资金管理">📋 复制：个人港元及外币储蓄定存、赴港旅游消费及日常跨境资金管理</button></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p11-type-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p11-type-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">向柜员报开户类别</span></div><div class="wt-trail"><span class="wt-crumb">申办「普通储蓄 / 综合户」</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">不主开口申专门投资账户</span></div><div class="wt-tap-note">绕开专设投资户对境外收入来源与券商交割单的高门槛追查</div></div></label><label class="wt-tap-step" data-tap-step="p11-type-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p11-type-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">被问开户目的</span></div><div class="wt-trail"><span class="wt-crumb">答「个人港元及外币储蓄定存、赴港旅游消费及日常跨境资金管理」</span></div><div class="wt-tap-note">点上方复制按钮先读顺口；汇丰以 App 线上为主且通常免交纸质资产证明</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>切忌开口就说要开美港股投资专户，容易立即引出额外境外资产与完税追问。</div></article><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 支付宝 App（理财 / 基金）</span><span class="wt-src-badge">🧭 精准按钮口令 · 无伪造界面</span></div><h3 class="wt-track-title">支付宝「非货币基金」持仓＋近 3 月买入/定投</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="基金" data-copy-label="📋 复制：基金">📋 复制：基金</button></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p11-fund-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p11-fund-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">进入非货币基金页</span></div><div class="wt-trail"><span class="wt-crumb">首页点【理财】→ 右下角【持有】</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">或点【总资产 → 基金】</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">点开股票/指数/混合/债券型基金</span></div><div class="wt-tap-note">严格避开余额宝与货币基金（港银不认作有效投资记录）</div></div></label><label class="wt-tap-step" data-tap-step="p11-fund-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p11-fund-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">保留持仓与近 3 月买入</span></div><div class="wt-trail"><span class="wt-crumb">单只基金页点【历史交易记录】</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">或【我的 → 账单 → 筛选「理财/基金」】</span></div><div class="wt-tap-note">截图保存手机相册；如名下有券商近 3 月 A 股/ETF 交割单也可同步留底手机中</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>柜员若未追问投资经历，优先展示工资流水与手机银行存款即可，问及再配合出示本页材料。</div></article><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 支付宝 App（总资产 → 资产证明）</span><span class="wt-src-badge">🧭 精准按钮口令 · 无伪造界面</span></div><h3 class="wt-track-title">开具支付宝官方可验真《资产证明》并 A4 打印</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="资产证明" data-copy-label="📋 复制：资产证明">📋 复制：资产证明</button></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p11-cert-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p11-cert-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">右下角【我的】</span></div><div class="wt-trail"><span class="wt-crumb">我的</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">上方【总资产】</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">右上角【服务】</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">【资产证明】</span></div><div class="wt-tap-note">找不到按钮时，直接在支付宝首页最顶部白色搜索栏搜【资产证明】</div></div></label><label class="wt-tap-step" data-tap-step="p11-cert-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p11-cert-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">填邮箱并验证出证</span></div><div class="wt-trail"><span class="wt-crumb">选【理财资产证明】</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">填接收邮箱</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">输身份证号 ＋ 支付密码</span></div><div class="wt-tap-note">几秒收到带电子签章与在线验真二维码的 PDF，两人各用本人账户印 1 份装独立袋</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>打开《资产证明》若只有零星余额？开具前确保非货基已确认份额并选【理财资产证明】汇总持仓。</div></article></div>
+  <details class="wt-fb-inline"><summary>⚠ 若柜员要求看交割单</summary><p>先说明申办普通储蓄/综合户，再展示支付宝非货基近 3 月买入、手机银行存款及可验真《资产证明》</p></details>
+  <p class="wt-tap-foot">提示：本页口令不含身份证或手机号；勾选状态自动存于本机浏览器。</p>
+</section>
       <section class="sg-panel sg-steps-panel">
         <div class="sg-panel-head">
-          <h2 class="sg-h2">3 步操作清单</h2>
-          <span class="sg-step-hint">点某步同步高亮演示</span>
+          <h2 class="sg-h2">3 步总览清单</h2>
+          <span class="sg-step-hint">点击展开完整要点</span>
         </div>
         <div class="sg-steps-list"><div class="sg-step-card is-active" data-step-card="0" role="button" tabindex="0"><span class="sg-step-num">01</span><div class="sg-step-main"><h3 class="sg-step-title">中银选申「普通储蓄/综合户」＋统一储蓄消费口径</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 定好中银「普通储蓄/综合户」开户口径 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">在汇丰以 App 线上为主；去中银柜台申办「普通储蓄/综合户」，用途统一回答「个人港元及外币储蓄定存、赴港旅游消费及日常跨境资金管理」，避免触发专门投资账户的高门槛加查。</p><div class="sg-tags"><span class="sg-tag">普通储蓄综合户</span><span class="sg-tag">统一用途口径</span></div></div></details></div></div><div class="sg-step-card" data-step-card="1" role="button" tabindex="0"><span class="sg-step-num">02</span><div class="sg-step-main"><h3 class="sg-step-title">支付宝截存非货币基金持仓＋近 3 月买入/定投记录</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 备妥支付宝「非货币基金」持仓与近 3 月买入/定投记录 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">打开支付宝「理财 → 基金」，整理股票型、指数型、混合型或债券型等非货币基金当前持仓，以及最近 3 个月买入／定投交易流水（切勿用余额宝或货币基金截图顶替；若本人另有券商近 3 月 A 股/ETF 交割单亦可留底手机中）。</p><div class="sg-tags"><span class="sg-tag">非货基近 3 月买入</span><span class="sg-tag">禁用余额宝充数</span></div></div></details></div></div><div class="sg-step-card" data-step-card="2" role="button" tabindex="0"><span class="sg-step-num">03</span><div class="sg-step-main"><h3 class="sg-step-title">申请支付宝官方可验真《资产证明》并 A4 打印</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 生成可在线验真《资产证明》A4 印妥，配手机银行余额 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">各自打开本人支付宝「我的 → 总资产 → 资产证明」，申请生成带官方在线验真码的电子 PDF 并 A4 打印，连同手机银行存款/理财页面一并备好，仅在柜员问及资金状况时从容出示。</p><div class="sg-tags"><span class="sg-tag">自带在线验真码</span><span class="sg-tag">一人一份独立装袋</span></div></div></details></div></div></div>
       </section>
@@ -496,13 +529,152 @@ window.__WT_CFG__ = {
 <script>
 
 (function () {
+  var shotTabs = document.querySelectorAll("[data-shot-tab]");
+  var shotFrames = document.querySelectorAll("[data-shot-frame]");
+  shotTabs.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var idx = Number(btn.getAttribute("data-shot-tab")) || 0;
+      shotTabs.forEach(function (b) {
+        b.classList.toggle("is-active", Number(b.getAttribute("data-shot-tab")) === idx);
+      });
+      shotFrames.forEach(function (f) {
+        f.hidden = Number(f.getAttribute("data-shot-frame")) !== idx;
+      });
+    });
+  });
+
+  var lb = document.getElementById("wt-lightbox");
+  var lbImg = document.getElementById("wt-lb-img");
+  var lbCap = document.getElementById("wt-lb-cap");
+  var lbClose = document.getElementById("wt-lb-close");
+  function openLb(src, cap) {
+    if (!lb || !lbImg) return;
+    lbImg.src = src || "";
+    if (lbCap) lbCap.textContent = cap || "";
+    lb.hidden = false;
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+  }
+  document.querySelectorAll("[data-lightbox-src]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      openLb(el.getAttribute("data-lightbox-src"), el.getAttribute("data-lightbox-cap"));
+    });
+    el.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        openLb(el.getAttribute("data-lightbox-src"), el.getAttribute("data-lightbox-cap"));
+      }
+    });
+  });
+  if (lbClose) lbClose.addEventListener("click", closeLb);
+  if (lb) {
+    lb.addEventListener("click", function (ev) {
+      if (ev.target === lb) closeLb();
+    });
+  }
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && lb && !lb.hidden) closeLb();
+  });
+
+  document.querySelectorAll("[data-copy-text]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var val = btn.getAttribute("data-copy-text") || "";
+      var orig = btn.getAttribute("data-copy-label") || btn.textContent;
+      function markOk() {
+        btn.classList.add("is-copied");
+        btn.textContent = "已复制：" + val + " ✓";
+        window.setTimeout(function () {
+          btn.classList.remove("is-copied");
+          btn.textContent = orig;
+        }, 1600);
+      }
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(val).then(markOk).catch(function () {
+          var ta = document.createElement("textarea");
+          ta.value = val;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          markOk();
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = val;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        markOk();
+      }
+    });
+  });
+
+  var tapPanel = document.getElementById("tap-tracks-panel");
+  if (tapPanel) {
+    var tid = tapPanel.getAttribute("data-task-id") || "guide";
+    var storeKey = "trip27_tap_" + tid;
+    var chks = tapPanel.querySelectorAll(".wt-tap-chk");
+    var progEl = document.getElementById("wt-tap-progress");
+    var fillEl = document.getElementById("wt-tap-bar-fill");
+    var resetTapBtn = document.getElementById("wt-tap-reset");
+    var savedMap = {};
+    try {
+      var raw = window.localStorage.getItem(storeKey);
+      if (raw) savedMap = JSON.parse(raw) || {};
+    } catch (e) { savedMap = {}; }
+
+    function syncTapUi() {
+      var done = 0;
+      var total = chks.length;
+      chks.forEach(function (chk) {
+        var k = chk.getAttribute("data-tap-chk") || "";
+        var row = chk.closest(".wt-tap-step");
+        if (chk.checked) {
+          done += 1;
+          savedMap[k] = 1;
+        } else {
+          delete savedMap[k];
+        }
+        if (row) row.classList.toggle("is-checked", chk.checked);
+      });
+      if (progEl) progEl.textContent = "已完成 " + done + " / " + total + " 步";
+      if (fillEl) fillEl.style.width = (total > 0 ? Math.round((done * 100) / total) : 0) + "%";
+      try { window.localStorage.setItem(storeKey, JSON.stringify(savedMap)); } catch (e) {}
+    }
+
+    chks.forEach(function (chk) {
+      var k = chk.getAttribute("data-tap-chk") || "";
+      if (savedMap[k]) chk.checked = true;
+      chk.addEventListener("change", syncTapUi);
+    });
+    if (resetTapBtn) {
+      resetTapBtn.addEventListener("click", function () {
+        chks.forEach(function (chk) { chk.checked = false; });
+        syncTapUi();
+      });
+    }
+    syncTapUi();
+  }
+})();
+(function () {
   var cfg = window.__WT_CFG__;
   if (!cfg || !Array.isArray(cfg.scenes) || !cfg.scenes.length) return;
   var curScene = 0;
   var isFallback = false;
   var autoTimer = null;
+  var tabShots = document.getElementById("wt-tab-shots");
   var tabVideo = document.getElementById("wt-tab-video");
   var tabSim = document.getElementById("wt-tab-sim");
+  var paneShots = document.getElementById("wt-pane-shots");
   var paneVideo = document.getElementById("wt-pane-video");
   var paneSim = document.getElementById("wt-pane-sim");
   var states = document.querySelectorAll(".sim-state");
@@ -520,12 +692,19 @@ window.__WT_CFG__ = {
   var offlineEl = document.getElementById("wt-video-offline");
 
   function setStageTab(tab) {
+    var showShots = tab === "shots" && Boolean(paneShots);
     var showSim = tab === "sim";
-    if (paneVideo) paneVideo.hidden = showSim;
+    var showVideo = !showShots && !showSim;
+    if (paneShots) paneShots.hidden = !showShots;
+    if (paneVideo) paneVideo.hidden = !showVideo;
     if (paneSim) paneSim.hidden = !showSim;
+    if (tabShots) {
+      tabShots.classList.toggle("is-active", showShots);
+      tabShots.setAttribute("aria-selected", showShots ? "true" : "false");
+    }
     if (tabVideo) {
-      tabVideo.classList.toggle("is-active", !showSim);
-      tabVideo.setAttribute("aria-selected", showSim ? "false" : "true");
+      tabVideo.classList.toggle("is-active", showVideo);
+      tabVideo.setAttribute("aria-selected", showVideo ? "true" : "false");
     }
     if (tabSim) {
       tabSim.classList.toggle("is-active", showSim);
@@ -652,6 +831,7 @@ window.__WT_CFG__ = {
     }, 850);
   }
 
+  if (tabShots) tabShots.addEventListener("click", function () { setStageTab("shots"); });
   if (tabVideo) tabVideo.addEventListener("click", function () { setStageTab("video"); });
   if (tabSim) tabSim.addEventListener("click", function () { setStageTab("sim"); });
   if (offlineSimBtn) offlineSimBtn.addEventListener("click", function () { setStageTab("sim"); setScene(0, true); });

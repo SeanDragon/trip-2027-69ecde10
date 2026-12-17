@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#164E63">
 <link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
-<title>住址证明 · 信用卡带章 PDF 与备选 · 图文视频指南</title>
+<title>住址证明 · 信用卡带章 PDF 与备选 · 操作指南</title>
 <style>
 :root{
   --bg:#F6F4EF;
@@ -257,6 +257,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .ui-fb-banner{border:1.5px solid #9E2A2B;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;align-self:flex-start;background:#FFF7F7}
 .ui-fb-card{background:#FFFFFF;border:1px solid #DBD5C9;border-radius:10px;padding:9px 10px;font-size:11.5px;line-height:1.5;color:#182226}
 
+.sg-hero-grid.is-no-stage{grid-template-columns:minmax(0,1fr)}
 .wt-dir-box{position:relative}
 .wt-dir-sum{list-style:none;cursor:pointer;display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:700}
 .wt-dir-sum::-webkit-details-marker{display:none}
@@ -270,6 +271,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-pair-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub);padding-top:2px}
 .wt-pair-link{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:var(--brand-tint);border:1px solid var(--brand);color:var(--brand);text-decoration:none;font-size:12px;font-weight:700}
 .wt-stage-tabs{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}
+.wt-stage-tabs.is-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .wt-seg-btn{
   border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:10px;
   padding:8px 8px;font-size:12px;font-weight:800;cursor:pointer;font-family:var(--font-sans);text-align:center;white-space:nowrap;
@@ -279,6 +281,70 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
 .wt-seg-btn.is-warn.is-fallback-on{background:var(--err);border-color:var(--err);color:var(--inv)}
 .wt-pane{display:flex;flex-direction:column;gap:8px}
 .wt-pane[hidden]{display:none}
+.wt-shots-box{display:flex;flex-direction:column;gap:10px}
+.wt-shot-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.wt-shot-pill{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:5px 10px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-shot-pill.is-active{background:var(--brand);border-color:var(--brand);color:var(--inv)}
+.wt-shot-card{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.wt-shot-card[hidden]{display:none}
+.wt-shot-img-wrap{position:relative;cursor:zoom-in;background:#EAE7DF}
+.wt-shot-img-wrap img{display:block;width:100%;height:auto}
+.wt-shot-cap{padding:9px 11px;display:flex;flex-direction:column;gap:4px;background:var(--card);border-top:1px solid var(--line)}
+.wt-shot-cap strong{font-size:13px;color:var(--brand);line-height:1.35}
+.wt-shot-cap p{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink)}
+.wt-shot-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;font-size:11px;color:var(--muted)}
+.wt-zoom-btn,.wt-copy-btn,.wt-track-link,.wt-official-btn,.wt-tap-reset{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  border-radius:8px;font-family:var(--font-sans);font-weight:700;cursor:pointer;text-decoration:none;
+}
+.wt-zoom-btn{border:1px solid var(--brand);background:var(--brand-tint);color:var(--brand);padding:4px 9px;font-size:11.5px}
+.wt-shot-urls{display:flex;flex-wrap:wrap;gap:6px}
+.wt-official-btn{width:100%;border:1px solid var(--brand);background:var(--brand);color:var(--inv);padding:9px 12px;font-size:13px}
+.wt-lb{position:fixed;inset:0;z-index:80;background:rgba(15,23,30,0.86);padding:16px;display:flex;align-items:center;justify-content:center}
+.wt-lb[hidden]{display:none}
+.wt-lb-card{width:100%;max-width:540px;max-height:92vh;background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.wt-lb-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--brand);color:var(--inv);font-size:13px;font-weight:800}
+.wt-lb-close{border:1px solid rgba(255,255,255,0.45);background:transparent;color:var(--inv);border-radius:8px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
+.wt-lb-body{overflow:auto;background:#182226;display:flex;justify-content:center;padding:8px}
+.wt-lb-body img{max-width:100%;height:auto;display:block;border-radius:6px}
+.wt-lb-cap{margin:0;padding:10px 14px;font-size:12.5px;line-height:1.5;color:var(--ink);background:var(--bg);border-top:1px solid var(--line)}
+.wt-tap-head-tools{display:flex;align-items:center;gap:6px}
+.wt-tap-progress{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--brand-tint);color:var(--brand);font-family:var(--font-mono);font-size:12px;font-weight:700}
+.wt-tap-reset{border:1px solid var(--line-s);background:var(--bg);color:var(--sub);padding:3px 8px;font-size:11.5px}
+.wt-tap-bar{height:6px;border-radius:999px;background:var(--subtle);overflow:hidden}
+.wt-tap-bar i{display:block;height:100%;background:var(--ok-ink);border-radius:999px;transition:width 0.2s ease}
+.wt-tracks-list{display:flex;flex-direction:column;gap:10px}
+.wt-track-card{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:11px 12px;display:flex;flex-direction:column;gap:8px}
+.wt-track-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+.wt-app-badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line-s);color:var(--ink);font-size:12px;font-weight:700}
+.wt-src-badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--sand-tint);border:1px solid var(--sand);color:var(--sand);font-size:11px;font-weight:700}
+.wt-track-title{margin:0;font-size:15.5px;line-height:1.35;font-weight:800;color:var(--ink)}
+.wt-track-actions{display:flex;flex-wrap:wrap;gap:6px}
+.wt-track-actions:empty{display:none}
+.wt-copy-btn{border:1px solid var(--brand);background:var(--brand);color:var(--inv);padding:6px 11px;font-size:12.5px}
+.wt-copy-btn.is-copied{background:var(--ok-ink);border-color:var(--ok-ink)}
+.wt-track-link{border:1px solid var(--brand);background:var(--card);color:var(--brand);padding:6px 11px;font-size:12.5px}
+.wt-tap-steps{display:flex;flex-direction:column;gap:7px}
+.wt-tap-step{display:flex;align-items:flex-start;gap:10px;padding:10px 11px;border-radius:10px;border:1.2px solid var(--line);background:var(--card);cursor:pointer;min-height:48px;transition:background-color 0.15s ease,border-color 0.15s ease}
+.wt-tap-step.is-checked{background:var(--ok-bg);border-color:var(--ok-ink)}
+.wt-tap-chk{width:22px;height:22px;flex-shrink:0;margin:2px 0 0;accent-color:var(--ok-ink);cursor:pointer}
+.wt-tap-step-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.wt-tap-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.wt-tap-num{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--brand);color:var(--inv);font-family:var(--font-mono);font-size:11.5px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.wt-tap-step.is-checked .wt-tap-num{background:var(--ok-ink)}
+.wt-tap-pos{display:inline-flex;align-items:center;padding:2px 8px;border-radius:6px;background:var(--brand-tint);color:var(--brand);font-size:12px;font-weight:700}
+.wt-trail{display:flex;flex-wrap:wrap;align-items:center;gap:5px;line-height:1.4}
+.wt-crumb{display:inline-flex;align-items:center;padding:4px 9px;border-radius:8px;background:var(--bg);border:1.5px solid var(--brand);color:var(--ink);font-size:13.5px;font-weight:800;word-break:break-word}
+.wt-tap-step.is-checked .wt-crumb{background:var(--card);border-color:var(--ok-ink);color:var(--ok-ink)}
+.wt-crumb-sep{color:var(--sand);font-weight:800;font-size:14px}
+.wt-tap-note{font-size:13px;line-height:1.5;color:var(--sub)}
+.wt-trouble{background:var(--sand-tint);border:1px solid var(--sand);border-radius:9px;padding:8px 10px;font-size:12.5px;line-height:1.45;color:var(--ink)}
+.wt-trouble strong{color:var(--sand)}
+.wt-fb-inline{border:1px solid var(--sand);background:var(--sand-tint);border-radius:10px;padding:8px 11px;font-size:12.5px;color:var(--ink)}
+.wt-fb-inline summary{cursor:pointer;font-weight:800;color:var(--sand);list-style:none}
+.wt-fb-inline summary::-webkit-details-marker{display:none}
+.wt-fb-inline p{margin:6px 0 0;line-height:1.5}
+.wt-tap-foot{margin:0;font-size:11.5px;color:var(--muted)}
 .wt-sim-toolbar{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap}
 .wt-sim-actions{display:flex;gap:5px;flex-shrink:0}
 .wt-ctl-btn{border:1px solid var(--line-s);background:var(--bg);color:var(--ink);border-radius:9px;padding:5px 9px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
@@ -340,7 +406,7 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
   <div class="sg-top-bar">
     <div class="sg-top-badges">
       <span class="sg-kicker">01 / 17</span>
-      <span class="sg-cd" id="sg-countdown">行前备料 · 图文+视频</span>
+      <span class="sg-cd" id="sg-countdown">行前备料 · 逐按钮勾选</span>
     </div>
     <div class="sg-top-actions">
       <details class="wt-dir-box"><summary class="wt-dir-sum">17 教程目录 ▾</summary><div class="wt-dir-grid"><div class="wt-dir-row"><span class="wt-dir-grp">香港开户备料</span><div class="wt-dir-links"><a class="wt-dir-pill is-cur" href="./p-9.html">住址证明 · 信用卡/备选</a><a class="wt-dir-pill" href="./p-8.html">工资流水 · 个税社保</a><a class="wt-dir-pill" href="./p-11.html">非货基 · 资产证明</a><a class="wt-dir-pill" href="./p-12.html">港币小钞 · 存现八达通</a><a class="wt-dir-pill" href="./p-13.html">港卡 · App · 12367</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">香港双银行预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-5.html">汇丰 · 旺角 673 号</a><a class="wt-dir-pill" href="./p-18.html">中银 · 旺角分行</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">微信小程序预约</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-24.html">初二海上焰火</a><a class="wt-dir-pill" href="./p-22.html">潮博免费票＋漫游</a><a class="wt-dir-pill" href="./p-25.html">美丽深圳灯光秀</a></div></div><div class="wt-dir-row"><span class="wt-dir-grp">跨境票与高铁值机</span><div class="wt-dir-links"><a class="wt-dir-pill" href="./p-15.html">香港故宫门票</a><a class="wt-dir-pill" href="./p-14.html">D1 深汕 T6348</a><a class="wt-dir-pill" href="./p-16.html">D4 汕深比价抢</a><a class="wt-dir-pill" href="./p-17.html">深港四轮 ¥68</a><a class="wt-dir-pill" href="./p-19.html">HU7705 满 7 天复核</a><a class="wt-dir-pill" href="./p-20.html">D7 返京 G302 / 兜底</a><a class="wt-dir-pill" href="./p-6.html">HU7705 值机连座</a></div></div></div></details>
@@ -349,59 +415,26 @@ html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--in
   </div>
   <h1 class="sg-title">住址证明 · 信用卡带章 PDF 与备选</h1>
   <div class="sg-facts"><div class="sg-fact-card"><span class="sg-fact-k">首选凭证</span><strong class="sg-fact-v">信用卡带章 PDF</strong><span class="sg-fact-s">掌上生活账单补寄</span></div><div class="sg-fact-card"><span class="sg-fact-k">避坑铁律</span><strong class="sg-fact-v">一卡通流水无址</strong><span class="sg-fact-s">勿拿借记流水凑数</span></div><div class="sg-fact-card is-warn"><span class="sg-fact-k">无卡备选</span><strong class="sg-fact-v">运营商盖章账单</strong><span class="sg-fact-s">营业厅打印加盖公章</span></div></div>
-  <div class="sg-hero-grid">
-    <div class="sg-stage-col"><section class="sg-panel wt-lab" id="wt-lab" data-brand="#164E63">
-  <div class="wt-stage-tabs" role="tablist" aria-label="切换观看模式">
-    <button type="button" class="wt-seg-btn is-active" id="wt-tab-video" role="tab" aria-selected="true">🎬 16s 视频</button>
-    <button type="button" class="wt-seg-btn" id="wt-tab-sim" role="tab" aria-selected="false">📱 动手演练</button>
-    <button type="button" class="wt-seg-btn is-warn" id="wt-btn-fallback">⚠ 兜底</button>
-  </div>
-  <div class="wt-pane" id="wt-pane-video">
-    <div class="wt-video-frame">
-      <video id="wt-video" controls playsinline muted preload="metadata" width="540" height="960" poster="./videos/p-9-poster.jpg">
-        <source src="./videos/p-9.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="wt-video-offline" id="wt-video-offline" hidden>
-      <span>离线未加载视频，可直接点下方按钮动手演练：</span>
-      <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-offline-sim">切到离线动手演练 →</button>
-    </div>
-    <div class="wt-chap-list" id="wt-chap-list"><button type="button" class="wt-chap-btn is-active" data-vid-seek="0.0" data-sim-nav-sync="0" title="00:00">1 避坑与改址</button><button type="button" class="wt-chap-btn" data-vid-seek="3.8" data-sim-nav-sync="1" title="00:03">2 账单补寄PDF</button><button type="button" class="wt-chap-btn" data-vid-seek="7.88" data-sim-nav-sync="2" title="00:07">3 他行与营业厅</button><button type="button" class="wt-chap-btn" data-vid-seek="11.96" data-sim-nav-sync="3" title="00:11">4 核对三要素</button></div>
-  </div>
-  <div class="wt-pane" id="wt-pane-sim" hidden>
-    <div class="wt-sim-toolbar">
-      <div class="wt-scene-pills" id="wt-scene-pills"><button type="button" class="wt-scene-pill is-active" data-sim-nav="0">1 避坑与改址</button><button type="button" class="wt-scene-pill" data-sim-nav="1">2 账单补寄PDF</button><button type="button" class="wt-scene-pill" data-sim-nav="2">3 他行与营业厅</button><button type="button" class="wt-scene-pill" data-sim-nav="3">4 核对三要素</button></div>
-      <div class="wt-sim-actions">
-        <button type="button" class="wt-ctl-btn is-primary" id="wt-btn-autoplay">▶ 自动</button>
-        <button type="button" class="wt-ctl-btn" id="wt-btn-reset" hidden>↺</button>
-      </div>
-    </div>
-    <div class="wt-phone-shell" id="wt-phone-shell">
-      <div class="wt-phone-notch"></div>
-      <div class="wt-phone-url">掌上生活 · 账单补寄（PDF 带盖章）</div>
-      <div class="wt-phone-screen" id="wt-phone-screen">
-        <div class="sim-state" data-sim-scene="0" data-sim-phase="pre"><div class="ui-app-head" style="background:#164E63">掌上生活 · 资料管理</div><div class="ui-alert-strip">避坑：招行一卡通普通交易流水通常无住址！</div><div class="ui-field"><span class="ui-lbl">账单/居住地址</span><div class="ui-select">省市区 + 街道小区 + 楼栋单元室</div></div><div class="ui-field"><span class="ui-lbl">严禁填写</span><div class="ui-select">集体户口 / 公司地址 / 邮政信箱</div></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#164E63" data-sim-hotspot="1">改妥现居住宅门牌</button></div><div class="sim-state" data-sim-scene="0" data-sim-phase="post" hidden><div class="ui-app-head" style="background:#164E63">掌上生活 · 资料管理</div><div class="ui-alert-strip">避坑：招行一卡通普通交易流水通常无住址！</div><div class="ui-field"><span class="ui-lbl">账单/居住地址</span><div class="ui-select is-hi">省市区 + 街道小区 + 楼栋单元室</div></div><div class="ui-field"><span class="ui-lbl">严禁填写</span><div class="ui-select is-hi">集体户口 / 公司地址 / 邮政信箱</div></div><button type="button" class="ui-btn is-done" style="--btn-bg:#164E63">住宅门牌已保存 ✓</button></div><div class="sim-state" data-sim-scene="1" data-sim-phase="pre" hidden><div class="ui-app-head" style="background:#164E63">掌上生活 · 电子账单补寄</div><div class="ui-note-pill">改址跨账单日后申请近 3 个月内最新一期</div><div class="ui-row-card is-muted"><div><div class="ui-card-t">发送方式</div><div class="ui-card-s">电邮发送至个人邮箱</div></div><span class="ui-pill-tag">必选</span></div><div class="ui-row-card is-target"><div><div class="ui-card-t">文件格式</div><div class="ui-card-s">PDF（带盖章）电子公章版</div></div><span class="ui-pill-tag">核心</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">普通截图</div><div class="ui-card-s">首页无章账单截图（退回风险）</div></div><span class="ui-pill-tag">禁用</span></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#164E63" data-sim-hotspot="1">选择「PDF（带盖章）」提交</button></div><div class="sim-state" data-sim-scene="1" data-sim-phase="post" hidden><div class="ui-app-head" style="background:#164E63">掌上生活 · 电子账单补寄</div><div class="ui-note-pill">改址跨账单日后申请近 3 个月内最新一期</div><div class="ui-row-card is-muted"><div><div class="ui-card-t">发送方式</div><div class="ui-card-s">电邮发送至个人邮箱</div></div><span class="ui-pill-tag">必选</span></div><div class="ui-row-card is-selected"><div><div class="ui-card-t">文件格式</div><div class="ui-card-s">PDF（带盖章）电子公章版</div></div><span class="ui-pill-tag">已办 ✓</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">普通截图</div><div class="ui-card-s">首页无章账单截图（退回风险）</div></div><span class="ui-pill-tag">禁用</span></div><button type="button" class="ui-btn is-done" style="--btn-bg:#164E63">已寄出带章 PDF ✓</button></div><div class="sim-state" data-sim-scene="2" data-sim-phase="pre" hidden><div class="ui-app-head" style="background:#164E63">无招行信用卡 · 合规平替</div><div class="ui-row-card is-target"><div><div class="ui-card-t">中行/广发/民生卡</div><div class="ui-card-s">带电子章综合账单 PDF 打印</div></div><span class="ui-pill-tag">最稳</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">三大运营商</div><div class="ui-card-s">营业厅打印加盖公章近 3 月话费单</div></div><span class="ui-pill-tag">备选</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">水电煤 / 无章截图</div><div class="ui-card-s">常缺个人姓名或公章（易拒）</div></div><span class="ui-pill-tag">避开</span></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#164E63" data-sim-hotspot="1">选用本人可用合规通道</button></div><div class="sim-state" data-sim-scene="2" data-sim-phase="post" hidden><div class="ui-app-head" style="background:#164E63">无招行信用卡 · 合规平替</div><div class="ui-row-card is-selected"><div><div class="ui-card-t">中行/广发/民生卡</div><div class="ui-card-s">带电子章综合账单 PDF 打印</div></div><span class="ui-pill-tag">已办 ✓</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">三大运营商</div><div class="ui-card-s">营业厅打印加盖公章近 3 月话费单</div></div><span class="ui-pill-tag">备选</span></div><div class="ui-row-card is-muted"><div><div class="ui-card-t">水电煤 / 无章截图</div><div class="ui-card-s">常缺个人姓名或公章（易拒）</div></div><span class="ui-pill-tag">避开</span></div><button type="button" class="ui-btn is-done" style="--btn-bg:#164E63">备选渠道已确认 ✓</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="pre" hidden><div class="ui-done-banner" style="background:#164E63">近 3 月合规住址证明 · 已就绪</div><div class="ui-summary-strip">黑白或彩色 A4 打印清晰即可，距开户 ≤ 90 天</div><div class="ui-kv-list"><div class="ui-kv"><span>抬头姓名</span><strong>与身份证及港澳通行证完全相同</strong></div><div class="ui-kv"><span>住宅门牌</span><strong>精确至楼栋单元室（非集体户）</strong></div><div class="ui-kv"><span>机构背书</span><strong>银行电子章或营业厅业务红章</strong></div><div class="ui-kv"><span>装袋份数</span><strong>每人独立备 2 份（绝不混袋）</strong></div></div><button type="button" class="ui-btn is-hot" style="--btn-bg:#164E63" data-sim-hotspot="1">核对完毕印 2 份装袋</button></div><div class="sim-state" data-sim-scene="3" data-sim-phase="post" hidden><div class="ui-done-banner" style="background:#164E63">近 3 月合规住址证明 · 已就绪</div><div class="ui-summary-strip">黑白或彩色 A4 打印清晰即可，距开户 ≤ 90 天</div><div class="ui-kv-list"><div class="ui-kv"><span>抬头姓名</span><strong>与身份证及港澳通行证完全相同</strong></div><div class="ui-kv"><span>住宅门牌</span><strong>精确至楼栋单元室（非集体户）</strong></div><div class="ui-kv"><span>机构背书</span><strong>银行电子章或营业厅业务红章</strong></div><div class="ui-kv"><span>装袋份数</span><strong>每人独立备 2 份（绝不混袋）</strong></div></div><button type="button" class="ui-btn is-done" style="--btn-bg:#164E63">住址证明已装袋 ✓</button></div><div class="sim-state" data-sim-scene="fallback" data-sim-phase="fallback" hidden><div class="ui-fb-banner" style="border-color:#164E63;color:#164E63">备选 · 他行卡 / 营业厅</div><div class="ui-h3">一卡通流水无地址或无招行信用卡</div><div class="ui-fb-card">1. 名下任一他行信用卡在官方 App 补寄「带公章/综合账单 PDF」；2. 或改好运营商登记址后携身份证赴官方营业厅打印加盖业务公章的近 3 个月话费/宽带纸质账单。</div><div class="ui-note-pill">切回上方「正常备料主线」可继续点击每步演练</div></div>
-        <div class="wt-finger" id="wt-finger" aria-hidden="true"></div>
-      </div>
-    </div>
-    <div class="wt-caption-bar" id="wt-caption-bar">
-      <strong id="wt-cap-title">① 认清一卡通无址，先改信用卡门牌</strong>
-      <span id="wt-cap-sub">掌上生活 → 资料管理 → 地址信息</span>
-    </div>
-  </div>
-  <p class="wt-disclaimer">拟真教学界面 · 不含证件与手机号（以 2027 官方页面为准）</p>
-</section>
-<script>
-window.__WT_CFG__ = {
-  scenes: [{"caption": "① 认清一卡通无址，先改信用卡门牌", "subcap": "掌上生活 → 资料管理 → 地址信息", "stepIdx": 0, "ts": 0.0}, {"caption": "② 搜「账单补寄」选 PDF（带盖章）", "subcap": "发至邮箱 · 无章网页截图无效", "stepIdx": 1, "ts": 3.8}, {"caption": "③ 无招行卡：他行带章单 / 营业厅盖章", "subcap": "伴侣可用本人名下他行卡或话费单", "stepIdx": 1, "ts": 7.88}, {"caption": "④ 核对姓名＋门牌＋公章 → A4 印 2 份", "subcap": "中银 589 线下必查 · 两行线上免交", "stepIdx": 2, "ts": 11.96}],
-  fallbackCaption: "优先用本人名下他行信用卡带章综合账单；均无卡则赴运营商官方营业厅打盖章近 3 月话费/宽带单"
-};
-</script></div>
+  <div class="sg-hero-grid is-no-stage">
+    
     <div class="sg-guide-col">
+      <section class="sg-panel wt-tap-panel" id="tap-tracks-panel" data-task-id="p-9">
+  <div class="sg-panel-head">
+    <h2 class="sg-h2">手机照着点 · 一步一勾选</h2>
+    <div class="wt-tap-head-tools">
+      <span class="wt-tap-progress" id="wt-tap-progress">已完成 0 / 7 步</span>
+      <button type="button" class="wt-tap-reset" id="wt-tap-reset">清空</button>
+    </div>
+  </div>
+  <div class="wt-tap-bar" aria-hidden="true"><i id="wt-tap-bar-fill" style="width:0%"></i></div>
+  <div class="wt-tracks-list"><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 掌上生活 App（招行信用卡）</span><span class="wt-src-badge">🧭 精准按钮口令 · 无伪造界面</span></div><h3 class="wt-track-title">招行「掌上生活」改址＋补寄带章 PDF（首选）</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="账单补寄" data-copy-label="📋 复制：账单补寄">📋 复制：账单补寄</button></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p9-cmb-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-cmb-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">右下角 → 设置</span></div><div class="wt-trail"><span class="wt-crumb">我的</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">设置与资料管理</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">资料管理</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">地址信息</span></div><div class="wt-tap-note">改成当前住宅完整楼栋单元门牌（回完整手帐可一键复制），严禁填集体户或公司址</div></div></label><label class="wt-tap-step" data-tap-step="p9-cmb-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-cmb-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">首页顶部白色搜索框</span></div><div class="wt-trail"><span class="wt-crumb">搜索：账单补寄</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">电子账单补寄</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">选个人消费卡账户</span></div><div class="wt-tap-note">改址跨账单日后申请近 3 个月内最新一期；搜不到点【查账 → 更多服务 → 账单补寄】</div></div></label><label class="wt-tap-step" data-tap-step="p9-cmb-2"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-cmb-2"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">3</span><span class="wt-tap-pos">发送方式（核心）</span></div><div class="wt-trail"><span class="wt-crumb">电邮发送</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">账单类型选「PDF（带盖章）」</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">选近 3 月提交</span></div><div class="wt-tap-note">邮箱收带电子公章 PDF 后 A4 印 2 份装独立袋；无章首页截图不认</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>一卡通借记卡普通交易流水通常没有个人住址，绝不能代替信用卡带章月结单；伴侣若无招行卡看下方平替。</div></article><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 中行缤纷生活 / 广发发现精彩 / 民生全民生活</span><span class="wt-src-badge">🧭 精准按钮口令 · 无伪造界面</span></div><h3 class="wt-track-title">他行信用卡带章 PDF（无招行卡最稳平替）</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="账单补制" data-copy-label="📋 复制：账单补制">📋 复制：账单补制</button></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p9-othercc-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-othercc-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">中行「缤纷生活」</span></div><div class="wt-trail"><span class="wt-crumb">顶搜：账单补制</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">选「综合账单」</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">填邮箱收 PDF</span></div><div class="wt-tap-note">确认本人名下住宅门牌已维护且账单抬头含姓名、门牌与电子印章</div></div></label><label class="wt-tap-step" data-tap-step="p9-othercc-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-othercc-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">广发「发现精彩」/ 民生</span></div><div class="wt-trail"><span class="wt-crumb">顶搜：补寄电子账单 / 账单补制</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">勾选「加盖公章的账单」</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">A4 印 2 份</span></div><div class="wt-tap-note">出单日期须距 02-10 在 3 个月以内</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>先在各银行信用卡 App【我的 → 资料管理】更新现居门牌再申请补寄，避免印出旧地址。</div></article><article class="wt-track-card"><div class="wt-track-top"><span class="wt-app-badge">📱 中国移动 / 联通 / 电信 App ＋ 自营营业厅</span><span class="wt-src-badge">🧭 精准按钮口令 · 无伪造界面</span></div><h3 class="wt-track-title">无信用卡备选：运营商官方营业厅盖章话费/宽带单</h3><div class="wt-track-actions"><button type="button" class="wt-copy-btn" data-copy-text="账单地址" data-copy-label="📋 复制：账单地址">📋 复制：账单地址</button></div><div class="wt-tap-steps"><label class="wt-tap-step" data-tap-step="p9-carrier-0"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-carrier-0"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">1</span><span class="wt-tap-pos">App 先改登记址</span></div><div class="wt-trail"><span class="wt-crumb">运营商 App → 我的/设置</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">更新登记联系地址为住宅门牌</span></div><div class="wt-tap-note">先在线改好门牌后再开具近 3 月内月结单</div></div></label><label class="wt-tap-step" data-tap-step="p9-carrier-1"><input type="checkbox" class="wt-tap-chk" data-tap-chk="p9-carrier-1"><div class="wt-tap-step-body"><div class="wt-tap-meta"><span class="wt-tap-num">2</span><span class="wt-tap-pos">持身份证赴官方自营厅</span></div><div class="wt-trail"><span class="wt-crumb">带身份证赴官方营业厅</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">打近 3 月话费或宽带纸质账单</span><span class="wt-crumb-sep">›</span><span class="wt-crumb">加盖业务红章 2 份</span></div><div class="wt-tap-note">北京水电煤常缺个人姓名、手机截图无红章，均不可用</div></div></label></div><div class="wt-trouble"><strong>❓ 找不到 / 异常：</strong>街边授权代办点常无公章权限，在官方 App 提前查好【自营营业厅】再出门。</div></article></div>
+  <details class="wt-fb-inline"><summary>⚠ 无招行信用卡怎么办</summary><p>优先用本人名下他行信用卡带章综合账单；均无卡则赴运营商官方营业厅打盖章近 3 月话费/宽带单</p></details>
+  <p class="wt-tap-foot">提示：本页口令不含身份证或手机号；勾选状态自动存于本机浏览器。</p>
+</section>
       <section class="sg-panel sg-steps-panel">
         <div class="sg-panel-head">
-          <h2 class="sg-h2">3 步操作清单</h2>
-          <span class="sg-step-hint">点某步同步高亮演示</span>
+          <h2 class="sg-h2">3 步总览清单</h2>
+          <span class="sg-step-hint">点击展开完整要点</span>
         </div>
         <div class="sg-steps-list"><div class="sg-step-card is-active" data-step-card="0" role="button" tabindex="0"><span class="sg-step-num">01</span><div class="sg-step-main"><h3 class="sg-step-title">避坑＋改址：一卡通流水无住址，提前改妥现居住宅门牌</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 先改妥信用卡或运营商现居门牌（避开一卡通流水无址误区） ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">招行一卡通普通交易流水与柜台打印件通常不含住宅门牌，不能直接用作港银住址证明；持信用卡者先打开「掌上生活 → 我的 → 资料管理 → 地址信息」（或其他持卡行 App）改成当前私人住宅完整门牌，严禁填集体户或公司址。</p><div class="sg-tags"><span class="sg-tag">一卡通流水通常无地址</span><span class="sg-tag">提前改住宅门牌</span></div></div></details></div></div><div class="sg-step-card" data-step-card="1" role="button" tabindex="0"><span class="sg-step-num">02</span><div class="sg-step-main"><h3 class="sg-step-title">导出带章 PDF：掌上生活「账单补寄→PDF（带盖章）」或他行/营业厅</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 导出带电子章 PDF 账单，或选用三大靠谱备选 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">掌上生活首页搜「账单补寄 / 电子账单补寄」，选「电邮发送」＋「PDF（带盖章）」获取近 3 月账单。若伴侣名下无招行信用卡，可用：① 名下任一内地信用卡带章账单（如中行缤纷生活「账单补制→综合账单」、广发发现精彩「带公章账单」、民生全民生活等）；② 先改运营商登记址后持身份证赴官方营业厅打印加盖业务公章的近 3 月话费/宽带账单（北京水电煤常无个人姓名且 App 截图无章，不可用）。</p><div class="sg-tags"><span class="sg-tag">电邮 PDF（带盖章）</span><span class="sg-tag">他行信用卡/营业厅盖章备选</span></div></div></details></div></div><div class="sg-step-card" data-step-card="2" role="button" tabindex="0"><span class="sg-step-num">03</span><div class="sg-step-main"><h3 class="sg-step-title">核对打印：确认姓名＋完整门牌＋公章在 3 月内，各印 2 份分袋</h3><details class="sg-step-more"><summary class="sg-step-more-sum">完整步骤 · 核对三要素与 90 天时效，A4 各印 2 份独立装袋 ▾</summary><div class="sg-step-more-body"><p class="sg-step-body">打开文件核对：① 本人姓名 ② 完整楼栋单元门牌号 ③ 银行电子章或营业厅红色业务公章 ④ 出单日期距开户在 3 个月内。黑白或彩色 A4 打印各 2 份，两人各自装袋绝不共用。</p><div class="sg-tags"><span class="sg-tag">姓名＋门牌＋公章</span><span class="sg-tag">≤3 个月 · 两人各 2 份</span></div></div></details></div></div></div>
       </section>
@@ -496,13 +529,152 @@ window.__WT_CFG__ = {
 <script>
 
 (function () {
+  var shotTabs = document.querySelectorAll("[data-shot-tab]");
+  var shotFrames = document.querySelectorAll("[data-shot-frame]");
+  shotTabs.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var idx = Number(btn.getAttribute("data-shot-tab")) || 0;
+      shotTabs.forEach(function (b) {
+        b.classList.toggle("is-active", Number(b.getAttribute("data-shot-tab")) === idx);
+      });
+      shotFrames.forEach(function (f) {
+        f.hidden = Number(f.getAttribute("data-shot-frame")) !== idx;
+      });
+    });
+  });
+
+  var lb = document.getElementById("wt-lightbox");
+  var lbImg = document.getElementById("wt-lb-img");
+  var lbCap = document.getElementById("wt-lb-cap");
+  var lbClose = document.getElementById("wt-lb-close");
+  function openLb(src, cap) {
+    if (!lb || !lbImg) return;
+    lbImg.src = src || "";
+    if (lbCap) lbCap.textContent = cap || "";
+    lb.hidden = false;
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+  }
+  document.querySelectorAll("[data-lightbox-src]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      openLb(el.getAttribute("data-lightbox-src"), el.getAttribute("data-lightbox-cap"));
+    });
+    el.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        openLb(el.getAttribute("data-lightbox-src"), el.getAttribute("data-lightbox-cap"));
+      }
+    });
+  });
+  if (lbClose) lbClose.addEventListener("click", closeLb);
+  if (lb) {
+    lb.addEventListener("click", function (ev) {
+      if (ev.target === lb) closeLb();
+    });
+  }
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && lb && !lb.hidden) closeLb();
+  });
+
+  document.querySelectorAll("[data-copy-text]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var val = btn.getAttribute("data-copy-text") || "";
+      var orig = btn.getAttribute("data-copy-label") || btn.textContent;
+      function markOk() {
+        btn.classList.add("is-copied");
+        btn.textContent = "已复制：" + val + " ✓";
+        window.setTimeout(function () {
+          btn.classList.remove("is-copied");
+          btn.textContent = orig;
+        }, 1600);
+      }
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(val).then(markOk).catch(function () {
+          var ta = document.createElement("textarea");
+          ta.value = val;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          markOk();
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = val;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        markOk();
+      }
+    });
+  });
+
+  var tapPanel = document.getElementById("tap-tracks-panel");
+  if (tapPanel) {
+    var tid = tapPanel.getAttribute("data-task-id") || "guide";
+    var storeKey = "trip27_tap_" + tid;
+    var chks = tapPanel.querySelectorAll(".wt-tap-chk");
+    var progEl = document.getElementById("wt-tap-progress");
+    var fillEl = document.getElementById("wt-tap-bar-fill");
+    var resetTapBtn = document.getElementById("wt-tap-reset");
+    var savedMap = {};
+    try {
+      var raw = window.localStorage.getItem(storeKey);
+      if (raw) savedMap = JSON.parse(raw) || {};
+    } catch (e) { savedMap = {}; }
+
+    function syncTapUi() {
+      var done = 0;
+      var total = chks.length;
+      chks.forEach(function (chk) {
+        var k = chk.getAttribute("data-tap-chk") || "";
+        var row = chk.closest(".wt-tap-step");
+        if (chk.checked) {
+          done += 1;
+          savedMap[k] = 1;
+        } else {
+          delete savedMap[k];
+        }
+        if (row) row.classList.toggle("is-checked", chk.checked);
+      });
+      if (progEl) progEl.textContent = "已完成 " + done + " / " + total + " 步";
+      if (fillEl) fillEl.style.width = (total > 0 ? Math.round((done * 100) / total) : 0) + "%";
+      try { window.localStorage.setItem(storeKey, JSON.stringify(savedMap)); } catch (e) {}
+    }
+
+    chks.forEach(function (chk) {
+      var k = chk.getAttribute("data-tap-chk") || "";
+      if (savedMap[k]) chk.checked = true;
+      chk.addEventListener("change", syncTapUi);
+    });
+    if (resetTapBtn) {
+      resetTapBtn.addEventListener("click", function () {
+        chks.forEach(function (chk) { chk.checked = false; });
+        syncTapUi();
+      });
+    }
+    syncTapUi();
+  }
+})();
+(function () {
   var cfg = window.__WT_CFG__;
   if (!cfg || !Array.isArray(cfg.scenes) || !cfg.scenes.length) return;
   var curScene = 0;
   var isFallback = false;
   var autoTimer = null;
+  var tabShots = document.getElementById("wt-tab-shots");
   var tabVideo = document.getElementById("wt-tab-video");
   var tabSim = document.getElementById("wt-tab-sim");
+  var paneShots = document.getElementById("wt-pane-shots");
   var paneVideo = document.getElementById("wt-pane-video");
   var paneSim = document.getElementById("wt-pane-sim");
   var states = document.querySelectorAll(".sim-state");
@@ -520,12 +692,19 @@ window.__WT_CFG__ = {
   var offlineEl = document.getElementById("wt-video-offline");
 
   function setStageTab(tab) {
+    var showShots = tab === "shots" && Boolean(paneShots);
     var showSim = tab === "sim";
-    if (paneVideo) paneVideo.hidden = showSim;
+    var showVideo = !showShots && !showSim;
+    if (paneShots) paneShots.hidden = !showShots;
+    if (paneVideo) paneVideo.hidden = !showVideo;
     if (paneSim) paneSim.hidden = !showSim;
+    if (tabShots) {
+      tabShots.classList.toggle("is-active", showShots);
+      tabShots.setAttribute("aria-selected", showShots ? "true" : "false");
+    }
     if (tabVideo) {
-      tabVideo.classList.toggle("is-active", !showSim);
-      tabVideo.setAttribute("aria-selected", showSim ? "false" : "true");
+      tabVideo.classList.toggle("is-active", showVideo);
+      tabVideo.setAttribute("aria-selected", showVideo ? "true" : "false");
     }
     if (tabSim) {
       tabSim.classList.toggle("is-active", showSim);
@@ -652,6 +831,7 @@ window.__WT_CFG__ = {
     }, 850);
   }
 
+  if (tabShots) tabShots.addEventListener("click", function () { setStageTab("shots"); });
   if (tabVideo) tabVideo.addEventListener("click", function () { setStageTab("video"); });
   if (tabSim) tabSim.addEventListener("click", function () { setStageTab("sim"); });
   if (offlineSimBtn) offlineSimBtn.addEventListener("click", function () { setStageTab("sim"); setScene(0, true); });
