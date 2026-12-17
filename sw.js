@@ -1,4 +1,4 @@
-const CACHE_NAME = "trip-pwa-1e79754b";
+const CACHE_NAME = "trip-pwa-e277e34e";
 const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./icon-180.png",
@@ -14,10 +14,15 @@ const PRECACHE_ASSETS = [
   "./guides/shots/p-5-shot-3.jpg",
   "./guides/shots/rail-12306-shot-1.jpg",
   "./guides/p-9.html",
+  "./guides/videos/p-9-poster.jpg",
   "./guides/p-8.html",
+  "./guides/videos/p-8-poster.jpg",
   "./guides/p-11.html",
+  "./guides/videos/p-11-poster.jpg",
   "./guides/p-12.html",
+  "./guides/videos/p-12-poster.jpg",
   "./guides/p-13.html",
+  "./guides/videos/p-13-poster.jpg",
   "./guides/p-5.html",
   "./guides/videos/p-5-poster.jpg",
   "./guides/p-15.html",
